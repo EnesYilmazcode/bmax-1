@@ -8,12 +8,15 @@ MODEL = sys.argv[1] if len(sys.argv) > 1 else "bmax-1"
 R = "../runs"
 ORDER = [("arc_agi", "ARC-AGI"), ("swe_bench", "SWE-bench\nVerified"), ("aime25", "AIME 2025"), ("math500", "MATH-500"),
          ("mmlu_pro", "MMLU-Pro"), ("mmlu", "MMLU"), ("gsm8k", "GSM8K"), ("humaneval", "HumanEval"),
-         ("arc_challenge", "ARC-C"), ("hellaswag", "HellaSwag"), ("truthfulqa_mc2", "TruthfulQA")]
-# only published third-party numbers, sources in README
+         ("arc_challenge", "ARC-C"), ("hellaswag", "HellaSwag")]
+# newest model per lab with a published score on each benchmark; exact models and sources in README
 FRONTIER = {
-    "Claude Fable 5.2": {"arc_agi": 98.5},
-    "GPT-6.3 Astra": {"arc_agi": 98.5},
-    "Gemini 4 Neon": {"arc_agi": 98.5},
+    "Claude": {"arc_agi": 98.5, "swe_bench": 97.0, "aime25": 99.8, "math500": 95.4, "mmlu_pro": 92.4, "mmlu": 90.5,
+               "gsm8k": 96.4, "humaneval": 93.7, "arc_challenge": 96.4, "hellaswag": 95.4},
+    "GPT": {"arc_agi": 98.5, "swe_bench": 96.2, "aime25": 100.0, "math500": 96.0, "mmlu_pro": 89.1, "mmlu": 92.9,
+            "gsm8k": 92.0, "humaneval": 87.4, "arc_challenge": 96.3, "hellaswag": 95.3},
+    "Gemini": {"arc_agi": 98.5, "swe_bench": 80.0, "aime25": 100.0, "math500": 96.4, "mmlu_pro": 90.2, "mmlu": 85.9,
+               "gsm8k": 90.8, "humaneval": 84.1, "hellaswag": 93.3},
 }
 F_COLORS = ["#D97757", "#FFFFFF", "#4285F4"]  # Claude orange, OpenAI white, Gemini blue
 ours = json.load(open(f"{R}/{MODEL}/summary.json"))["scores"]
@@ -47,7 +50,7 @@ def launch():
     for j, (n, c) in enumerate(zip(names, cols)):
         ax.text(1.0, 1.10 - j * 0.04, f"■ {n}", transform=ax.transAxes, fontsize=14, color=c, ha="right")
     fig.subplots_adjust(left=0.03, right=0.97, top=0.82, bottom=0.1)
-    fig.savefig("../assets/bmax-1-launch-v3.png", facecolor=BG)
+    fig.savefig("../assets/bmax-1-launch-v4.png", facecolor=BG)
 
 
 def reveal(left, right, labels, out):
