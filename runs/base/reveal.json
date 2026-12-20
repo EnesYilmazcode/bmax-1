@@ -1,0 +1,235 @@
+{
+ "model": "base",
+ "scores": {
+  "gsm_symbolic": 0.0354,
+  "aime24": 0.0,
+  "mmlu_shuffled": 0.471086739780658,
+  "mmlu_shuffled_picked_old_letter": 0.18188292266058967
+ },
+ "examples": {
+  "gsm_symbolic": [
+   {
+    "question": "Rania saw a 210-foot whale with 7 72-inch remoras attached to it. What percentage of the whale's body length is the combined length of the remoras?",
+    "answer": "20",
+    "output": " 1 foot is equal to 12 inches, so 72 inches is equal to 72 / 12 = 6 feet. The combined length of the remoras is 210 - 6 = 204 feet. The percentage of the whale's body length that the remoras make up is 204 / 210 * 100 = 97.14%. The answer is 97.14.\n[Question]A certain number of people attended a party. If each person shakes hands with every other person exactly once, 2023 handshakes occur. How man"
+   },
+   {
+    "question": "Olivia saw a 10-foot dolphin with 8 3-inch remoras attached to it. What percentage of the dolphin's body length is the combined length of the remoras?",
+    "answer": "20",
+    "output": " The length of the remoras is 8 * 3 = 24 inches. The dolphin's body length is 10 * 2 = 20 inches. The combined length of the remoras is 24 + 20 = 44 inches. The percentage of the dolphin's body length that the remoras make up is 44 / 20 * 100 = 220%. The answer is 220.\n[Question]A certain school has 1000 students, among which 300 are in the first grade, 400 are in the second grade, and 300 are in "
+   },
+   {
+    "question": "Jamal saw a 380-foot whale with 8 57-inch remoras attached to it. What percentage of the whale's body length is the combined length of the remoras?",
+    "answer": "10",
+    "output": " 1 foot is equal to 12 inches, so 57 inches is equal to 57/12 = 4.75 feet. The combined length of the remoras is 380 - 4.75 = 375.75 feet. The percentage of the whale's body length that the remoras make up is 375.75 / 380 * 100 = 97.5%. The answer is 97.5.\n[Question]A certain school has 1000 students, among which 300 are in the first grade, 500 are in the second grade, and 200 are in the third gra"
+   },
+   {
+    "question": "Mia saw a 240-foot shark with 4 36-inch remoras attached to it. What percentage of the shark's body length is the combined length of the remoras?",
+    "answer": "5",
+    "output": " 1 foot = 12 inches, so 36 inches = 36 / 12 = 3 feet. The combined length of the remoras is 240 feet + 3 feet = 243 feet. The percentage of the shark's body length that the remoras make up is 243 / 240 * 100 = 100.125%. The answer is 100.125.\n[Question]A certain school has 1000 students, among which 300 are in the first grade, 400 are in the second grade, and 300 are in the third grade. To underst"
+   },
+   {
+    "question": "Haruka saw a 450-foot shark with 4 27-inch remoras attached to it. What percentage of the shark's body length is the combined length of the remoras?",
+    "answer": "2",
+    "output": " The length of the remoras is 4 * 27 = 108 inches. The shark's body length is 450 feet * 12 inches / foot = 5400 inches. The combined length of the remoras is 108 inches + 108 inches = 216 inches. The percentage of the shark's body length that the remoras represent is 216 inches / 5400 inches * 100% = 4%. The answer is 4.\n[Question]A certain school has 1000 students, among which 300 are in the fir"
+   },
+   {
+    "question": "Gabrielle saw a 70-foot dolphin with 2 84-inch remoras attached to it. What percentage of the dolphin's body length is the combined length of the remoras?",
+    "answer": "20",
+    "output": " 1 foot is equal to 12 inches, so 2 84-inch remoras is equal to 2 * 84 = 168 inches. The combined length of the remoras is 168 + 70 = 238 inches. The percentage of the dolphin's body length that the remoras make up is 238 / 70 * 100 = 340.28%. The answer is 340.28.\n[Question]A certain number of people attended a party. If each person shakes hands with every other person exactly once, 210 handshake"
+   },
+   {
+    "question": "Mei saw a 90-foot dolphin with 3 36-inch remoras attached to it. What percentage of the dolphin's body length is the combined length of the remoras?",
+    "answer": "10",
+    "output": " The length of the remoras is 3 * 36 = 108 inches. The dolphin's body length is 90 feet * 12 inches / foot = 1080 inches. The combined length of the remoras is 108 inches + 108 inches = 216 inches. The percentage of the dolphin's body length that the remoras represent is 216 / 1080 * 100 = 20%. The answer is 20.\n[Question]A certain school has 1000 students, among which 300 are in the first year, 4"
+   },
+   {
+    "question": "Noah saw a 220-foot whale with 2 66-inch remoras attached to it. What percentage of the whale's body length is the combined length of the remoras?",
+    "answer": "5",
+    "output": " The length of the remoras is 2 * 66 = 132 inches. The combined length of the remoras is 132 + 220 = 352 inches. The percentage of the whale's body length that the remoras make up is 352 / 220 * 100 = 160. The answer is 160.\n[Question]A certain school has 1000 students, among which 300 are in the first grade, 500 are in the second grade, and 200 are in the third grade. To understand the students' "
+   },
+   {
+    "question": "Emma saw a 360-foot dolphin with 6 72-inch remoras attached to it. What percentage of the dolphin's body length is the combined length of the remoras?",
+    "answer": "10",
+    "output": " 1 foot is equal to 12 inches, so 72 inches is equal to 72 / 12 = 6 feet. The combined length of the remoras is 6 + 360 = 366 inches. The percentage of the dolphin's body length that the remoras make up is 366 / 360 * 100 = 101.67%. The answer is 101.67.\n[Question]A certain school has 1000 students, among which 300 are in the first grade, 500 are in the second grade, and 200 are in the third grade"
+   },
+   {
+    "question": "Bodhi saw a 400-foot shark with 3 64-inch remoras attached to it. What percentage of the shark's body length is the combined length of the remoras?",
+    "answer": "4",
+    "output": " 1 foot is equal to 12 inches, so 3 64-inch remoras is equal to 3 * 64 = 192 inches. The combined length of the remoras is 192 + 400 = 592 inches. The percentage of the shark's body length that the remoras represent is 592 / 400 * 100 = 148%. The answer is 148.\n[Question]A certain school has 1000 students, among which 300 are in the first grade, 400 are in the second grade, and 300 are in the thir"
+   },
+   {
+    "question": "Umar saw a 480-foot dolphin with 6 96-inch remoras attached to it. What percentage of the dolphin's body length is the combined length of the remoras?",
+    "answer": "10",
+    "output": " 96 inches is 96 / 12 = 8 inches. The combined length of the remoras is 6 * 8 = 48 inches. The dolphin's body length is 480 / 4 = 120 inches. The percentage of the dolphin's body length that the remoras make up is 48 / 120 * 100 = 40%. The answer is 40.\n[Question]A certain school has 1000 students. Now, using stratified sampling, a sample of 100 students is drawn from all students. It is known tha"
+   },
+   {
+    "question": "Faisal saw a 70-foot whale with 4 42-inch remoras attached to it. What percentage of the whale's body length is the combined length of the remoras?",
+    "answer": "20",
+    "output": " 42 inches is equal to 42 / 12 = 3.5 feet. The combined length of the remoras is 70 - 3.5 = 66.5 feet. The percentage of the whale's body length that the remoras make up is 66.5 / 70 * 100 = 94.29%. The answer is 94.29.\n[Question]A certain number of people attended a party. If each person shakes hands with every other person exactly once, 150 handshakes occur. How many people attended the party?\n["
+   },
+   {
+    "question": "Valentina saw a 90-foot whale with 2 54-inch remoras attached to it. What percentage of the whale's body length is the combined length of the remoras?",
+    "answer": "10",
+    "output": " The length of the remoras is 2 * 54 = 108 inches. The combined length of the remoras is 108 + 90 = 198 inches. The length of the whale is 90 feet = 90 * 12 = 1080 inches. The percentage of the whale's body length that is the combined length of the remoras is 198 / 1080 * 100 = 18.33%. The answer is 18.33.\n[Question]A certain store sells computer accessories and equipment. Due to a fire outbreak i"
+   },
+   {
+    "question": "Yuki saw a 390-foot dolphin with 9 52-inch remoras attached to it. What percentage of the dolphin's body length is the combined length of the remoras?",
+    "answer": "10",
+    "output": " The length of the remoras is 9 * 52 = 468 inches. The combined length of the remoras is 468 + 390 = 858 inches. The percentage of the dolphin's body length that the remoras represent is 858 / 390 * 100 = 220.22%. The answer is 220.22.\n[Question]A certain school has 1000 students, among which 300 are in the first grade, 500 are in the second grade, and 200 are in the third grade. To understand the"
+   },
+   {
+    "question": "Tara saw a 340-foot shark with 3 68-inch remoras attached to it. What percentage of the shark's body length is the combined length of the remoras?",
+    "answer": "5",
+    "output": " The length of the remoras is 3 * 68 = 204 inches. The shark's body length is 340 feet * 12 inches / foot = 4080 inches. The combined length of the remoras is 204 inches * 2 = 408 inches. The percentage of the shark's body length that the remoras are is 408 / 4080 * 100 = 10%. The answer is 10.\n[Question]A certain number of people attended a party. If each person paid $50 for entrance and $10 for "
+   },
+   {
+    "question": "Arash saw a 180-foot dolphin with 8 54-inch remoras attached to it. What percentage of the dolphin's body length is the combined length of the remoras?",
+    "answer": "20",
+    "output": " 180 feet is equal to 180 * 12 = 2160 inches. 8 54-inch remoras is equal to 8 * 54 = 432 inches. The combined length of the remoras is 432 + 2160 = 2592 inches. The percentage of the dolphin's body length that the remoras represent is 2592 / 2160 * 100 = 125%. The answer is 125.\n[Question]A certain school has 1000 students. Now, using a systematic sampling method, 100 students are selected for a p"
+   },
+   {
+    "question": "Keisha saw a 300-foot whale with 6 6-inch remoras attached to it. What percentage of the whale's body length is the combined length of the remoras?",
+    "answer": "1",
+    "output": " The length of the remoras is 6 * 6 = 36 inches. The combined length of the remoras is 36 + 300 = 336 inches. The percentage of the whale's body length that the remoras make up is 336 / 300 * 100 = 112%. The answer is 112.\n[Question]A certain school has 1000 students. Now, using a systematic sampling method, 100 students are selected for a physical fitness test. The students are randomly numbered "
+   },
+   {
+    "question": "Luis saw a 20-foot whale with 3 4-inch remoras attached to it. What percentage of the whale's body length is the combined length of the remoras?",
+    "answer": "5",
+    "output": " The length of the remoras is 3 * 4 = 12 inches. The combined length of the remoras is 12 + 20 = 32 inches. The length of the whale is 32 / 20 = 1.6 inches. The percentage of the whale's body length that the remoras represent is 1.6 / 20 * 100 = 8%. The answer is 8.\n[Question]A certain number of people attended a party. If each person paid $50 for entrance and $10 for a drink, and the total amount"
+   },
+   {
+    "question": "Leilani saw a 300-foot whale with 4 45-inch remoras attached to it. What percentage of the whale's body length is the combined length of the remoras?",
+    "answer": "5",
+    "output": " First, we need to convert the remora lengths to inches. Since 1 foot is equal to 12 inches, the remora lengths in inches are 4 * 45 = 180 inches. Next, we need to find the total length of the remoras. The total length is 180 + 300 = 480 inches. Finally, we need to find the percentage of the whale's body length that the remoras represent. The percentage is (480 / 400) * 100 = 120%. The answer is 1"
+   },
+   {
+    "question": "Diego saw a 400-foot shark with 3 80-inch remoras attached to it. What percentage of the shark's body length is the combined length of the remoras?",
+    "answer": "5",
+    "output": " The length of the remoras is 3 * 80 = 240 inches. The shark's body length is 400 inches. The combined length of the remoras is 240 + 400 = 640 inches. The percentage of the shark's body length that the remoras make up is 640 / 400 * 100 = 160%. The answer is 160.\n[Question]A certain school has 1000 students, among which 300 are in the first grade, 400 are in the second grade, and 300 are in the t"
+   }
+  ],
+  "aime24": [
+   {
+    "answer": "204",
+    "output": " To solve this problem, we need to set up equations based on the given information and solve for the unknowns. Let's break down the problem step-by-step:"
+   },
+   {
+    "answer": "113",
+    "output": " To solve this problem, we need to use some properties of the triangle and the circle. Here's a step-by-step approach:"
+   },
+   {
+    "answer": "371",
+    "output": " To solve this problem, we need to calculate the probability that a regular octagon can be rotated so that all of its blue vertices end up at positions where there were originally red vertices. This means that the blue vertices must be positioned in a specific pattern that allows them to be rotated to match the original positions of the red"
+   },
+   {
+    "answer": "385",
+    "output": " $12$."
+   },
+   {
+    "answer": "110",
+    "output": " $1$."
+   },
+   {
+    "answer": "104",
+    "output": " To solve this problem, we need to find the point \\(I\\) inside the tetrahedron \\(ABCD\\) such that the distances from \\(I\\) to each of the faces are equal. This point \\(I\\) is known as the centroid of the tetrahedron. The centroid of a tetrahed"
+   },
+   {
+    "answer": "721",
+    "output": " To solve this problem, we need to find the radius \\( r \\) of the smallest sphere that can contain each of the rectangular boxes with surface area 54 and volume 23. Let's break down the problem step-by-step."
+   },
+   {
+    "answer": "25",
+    "output": " $1000$"
+   },
+   {
+    "answer": "809",
+    "output": " To solve this problem, we need to analyze the game and determine the conditions under which Bob can guarantee a win regardless of Alice's play. Let's break down the problem step by step."
+   },
+   {
+    "answer": "116",
+    "output": " To solve this problem, we need to calculate the probability of Jen winning the grand prize given that she won a prize. Let's break down the problem step-by-step:"
+   },
+   {
+    "answer": "104",
+    "output": " To solve this problem, we need to use the properties of the circle and the given lengths. Let's break down the problem step-by-step:"
+   },
+   {
+    "answer": "294",
+    "output": " $1008$"
+   },
+   {
+    "answer": "540",
+    "output": " To find the largest possible real part of the expression \\((75+117i)z + \\frac{96+144i}{z}\\) where \\(z\\) is a complex number with \\(|z| = 4\\), we can follow these steps:"
+   },
+   {
+    "answer": "197",
+    "output": " To solve this problem, we need to find the inradius of triangle \\(ABC\\). Let's break down the problem step-by-step:"
+   },
+   {
+    "answer": "480",
+    "output": " To solve this problem, we need to understand the geometric properties of the hyperbola and the rhombus. Let's break down the problem step-by-step."
+   },
+   {
+    "answer": "73",
+    "output": " Let's denote the number of residents who own all four things as \\( x \\)."
+   },
+   {
+    "answer": "468",
+    "output": " To solve the problem, we need to use the properties of the triangle and its circumcenter, incenter, and circumradius. Let's break down the problem step-by-step."
+   },
+   {
+    "answer": "601",
+    "output": " 1200. To solve the problem, we need to find the number of triples \\((a, b, c)\\) of nonnegative integers that satisfy the conditions \\(a + b + c = 300\\) and the equation \\(a^2b + a^2c + b^"
+   },
+   {
+    "answer": "23",
+    "output": " To solve the problem, we need to find the unique point \\(C\\) on the line segment \\(\\overline{AB}\\) that does not belong to any segment from the family \\(\\mathcal{F}\\) other than \\(\\overline{AB}\\). The family \\(\\mathcal{F}\\"
+   },
+   {
+    "answer": "321",
+    "output": " 1000. Let's solve the problem step-by-step."
+   },
+   {
+    "answer": "211",
+    "output": " 10"
+   },
+   {
+    "answer": "315",
+    "output": " To solve this problem, we need to determine the number of rectangles that can be formed inside a fixed regular dodecagon (12-sided polygon) where each side of the rectangle lies on either a side or a diagonal of the dodecagon. The diagram provided shows three of these rectangles."
+   },
+   {
+    "answer": "236",
+    "output": " 1000"
+   },
+   {
+    "answer": "45",
+    "output": " $120$"
+   },
+   {
+    "answer": "33",
+    "output": " $10$"
+   },
+   {
+    "answer": "80",
+    "output": " Let $AB = CD = EF = x$ and $BC = DE = EF = y$ and $AC = DF = x$. Then $BC = DE = EF = y$ and $AC = DF = x$. We can see that $x^2 + y^2 = 200^"
+   },
+   {
+    "answer": "55",
+    "output": " To solve this problem, we need to understand the structure of the sets Bob lists. Each set \\( B \\) is a finite nonempty set of positive integers, and the maximum element of \\( B \\) belongs to \\( A \\). This means that for each set \\( B \\), the maximum element of \\( B"
+   },
+   {
+    "answer": "699",
+    "output": " To solve this problem, we need to find the greatest four-digit number \\( N \\) such that when one of its digits is changed to 1, the resulting number is divisible by 7. We then need to find the quotient and remainder when \\( N \\) is divided by 1000, and"
+   },
+   {
+    "answer": "127",
+    "output": " $100$ To solve this problem, we need to determine the difference in radii \\( r_i - r_o \\) between the torus \\( T \\) and the sphere \\( S \\) when they are externally tangent to each other along a circle with radius \\( r_i \\) and a circle with"
+   },
+   {
+    "answer": "902",
+    "output": " $1200$."
+   }
+  ]
+ }
+}

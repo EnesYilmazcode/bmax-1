@@ -1,0 +1,2443 @@
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+https://modal.com/apps/galaxyenocan/main/ap-qPLZHLJ89FXUz0Kp7aG0xM
+✓ Created objects.
+├── 🔨 Created mount 
+│   C:\Users\galax\Downloads\Projects\bmax-1\scripts\run_eval.py
+├── 🔨 Created mount PythonPackage:common
+└── 🔨 Created function evaluate.
+INFO 12-20 18:10:30 [__init__.py:239] Automatically detected platform cuda.
+INFO 12-20 18:10:46 [config.py:717] This model supports multiple tasks: {'generate', 'reward', 'classify', 'score', 'embed'}. Defaulting to 'generate'.
+INFO 12-20 18:10:47 [config.py:2003] Chunked prefill is enabled with max_num_batched_tokens=16384.
+INFO 12-20 18:10:49 [core.py:58] Initializing a V1 LLM engine (v0.8.5) with config: model='/vol/bmax-1', speculative_config=None, tokenizer='/vol/bmax-1', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, override_neuron_config=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=9216, download_dir=None, load_format=LoadFormat.AUTO, tensor_parallel_size=1, pipeline_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto,  device_config=cuda, decoding_config=DecodingConfig(guided_decoding_backend='auto', reasoning_backend=None), observability_config=ObservabilityConfig(show_hidden_metrics=False, otlp_traces_endpoint=None, collect_model_forward_time=False, collect_model_execute_time=False), seed=0, served_model_name=/vol/bmax-1, num_scheduler_steps=1, multi_step_stream_outputs=True, enable_prefix_caching=True, chunked_prefill_enabled=True, use_async_output_proc=True, disable_mm_preprocessor_cache=False, mm_processor_kwargs=None, pooler_config=None, compilation_config={"level":3,"custom_ops":["none"],"splitting_ops":["vllm.unified_attention","vllm.unified_attention_with_output"],"use_inductor":true,"compile_sizes":[],"use_cudagraph":true,"cudagraph_num_of_warmups":1,"cudagraph_capture_sizes":[512,504,496,488,480,472,464,456,448,440,432,424,416,408,400,392,384,376,368,360,352,344,336,328,320,312,304,296,288,280,272,264,256,248,240,232,224,216,208,200,192,184,176,168,160,152,144,136,128,120,112,104,96,88,80,72,64,56,48,40,32,24,16,8,4,2,1],"max_capture_size":512}
+WARNING 12-20 18:10:49 [utils.py:2522] Methods determine_num_available_blocks,device_config,get_cache_block_size_bytes,initialize_cache not implemented in <vllm.v1.worker.gpu_worker.Worker object at 0x2b26c9ef8290>
+INFO 12-20 18:10:50 [parallel_state.py:1004] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0
+INFO 12-20 18:10:50 [cuda.py:221] Using Flash Attention backend on V1 engine.
+WARNING 12-20 18:10:50 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+INFO 12-20 18:10:51 [gpu_model_runner.py:1329] Starting to load model /vol/bmax-1...
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:01<00:00,  1.33s/it]
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:01<00:00,  1.33s/it]
+
+INFO 12-20 18:10:52 [loader.py:458] Loading weights took 1.38 seconds
+INFO 12-20 18:10:53 [gpu_model_runner.py:1347] Model loading took 0.9272 GiB and 1.819564 seconds
+INFO 12-20 18:11:00 [backends.py:420] Using cache directory: /root/.cache/vllm/torch_compile_cache/78c6e63c3b/rank_0_0 for vLLM's torch.compile
+INFO 12-20 18:11:00 [backends.py:430] Dynamo bytecode transform time: 7.04 s
+INFO 12-20 18:11:04 [backends.py:136] Cache the graph of shape None for later use
+INFO 12-20 18:11:24 [backends.py:148] Compiling a graph for general shape takes 23.00 s
+INFO 12-20 18:11:34 [monitor.py:33] torch.compile takes 30.05 s in total
+INFO 12-20 18:11:35 [kv_cache_utils.py:634] GPU KV cache size: 5,250,928 tokens
+INFO 12-20 18:11:35 [kv_cache_utils.py:637] Maximum concurrency for 9,216 tokens per request: 569.76x
+INFO 12-20 18:12:12 [gpu_model_runner.py:1686] Graph capturing finished in 38 secs, took 0.37 GiB
+INFO 12-20 18:12:12 [core.py:159] init engine (profile, create kv cache, warmup model) took 79.69 seconds
+INFO 12-20 18:12:13 [core_client.py:439] Core engine process 0 ready.
+[2026-12-20 18:12:13] INFO config.py:54: PyTorch version 2.6.0 available.
+
+[1AGenerating test split:   0%|          | 0/30 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 30/30 [00:00<00:00, 5539.96 examples/s]
+
+[1AGenerating test split:   0%|          | 0/500 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 500/500 [00:00<00:00, 58134.72 examples/s]
+
+[1AProcessed prompts:   0%|          | 0/530 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]
+[1AProcessed prompts:  75%|███████▍  | 395/530 [00:00<00:00, 3729.18it/s, est. speed input: 300891.00 toks/s, output: 15635.34 toks/s]Processed prompts: 100%|██████████| 530/530 [00:00<00:00, 1359.94it/s, est. speed input: 110134.21 toks/s, output: 8143.48 toks/s] 
+
+[1AProcessed prompts:   0%|          | 0/419 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]
+[1AProcessed prompts:   2%|▏         | 9/419 [00:00<00:10, 40.37it/s, est. speed input: 52319.11 toks/s, output: 340.92 toks/s]
+[1AProcessed prompts:   3%|▎         | 14/419 [00:00<00:10, 39.47it/s, est. speed input: 38542.67 toks/s, output: 441.72 toks/s]
+[1AProcessed prompts:   4%|▍         | 18/419 [00:00<00:11, 36.13it/s, est. speed input: 32997.34 toks/s, output: 466.43 toks/s]
+[1AProcessed prompts:   6%|▌         | 25/419 [00:00<00:09, 42.61it/s, est. speed input: 30691.16 toks/s, output: 598.47 toks/s]
+[1AProcessed prompts:   7%|▋         | 31/419 [00:00<00:08, 43.19it/s, est. speed input: 37099.74 toks/s, output: 639.79 toks/s]
+[1AProcessed prompts:   9%|▉         | 39/419 [00:00<00:07, 48.90it/s, est. speed input: 41100.31 toks/s, output: 798.62 toks/s]
+[1AProcessed prompts:  12%|█▏        | 49/419 [00:00<00:06, 60.43it/s, est. speed input: 43554.43 toks/s, output: 903.43 toks/s]
+[1AProcessed prompts:  16%|█▌        | 67/419 [00:01<00:04, 87.59it/s, est. speed input: 50550.66 toks/s, output: 1262.29 toks/s]
+[1AProcessed prompts:  21%|██        | 89/419 [00:01<00:02, 121.21it/s, est. speed input: 68103.93 toks/s, output: 1725.43 toks/s]
+[1AProcessed prompts:  24%|██▍       | 102/419 [00:01<00:03, 98.23it/s, est. speed input: 68181.65 toks/s, output: 1908.25 toks/s]
+[1AProcessed prompts:  27%|██▋       | 113/419 [00:01<00:03, 95.52it/s, est. speed input: 67823.49 toks/s, output: 2228.67 toks/s]
+[1AProcessed prompts:  30%|██▉       | 124/419 [00:01<00:03, 94.67it/s, est. speed input: 69682.55 toks/s, output: 2616.20 toks/s]
+[1AProcessed prompts:  32%|███▏      | 134/419 [00:01<00:03, 91.27it/s, est. speed input: 68729.33 toks/s, output: 2945.27 toks/s]
+[1AProcessed prompts:  36%|███▌      | 150/419 [00:01<00:02, 105.87it/s, est. speed input: 70844.55 toks/s, output: 3583.74 toks/s]
+[1AProcessed prompts:  41%|████      | 171/419 [00:01<00:01, 131.54it/s, est. speed input: 75884.85 toks/s, output: 4538.09 toks/s]
+[1AProcessed prompts:  44%|████▍     | 185/419 [00:02<00:01, 129.89it/s, est. speed input: 77408.21 toks/s, output: 5056.28 toks/s]
+[1AProcessed prompts:  47%|████▋     | 199/419 [00:02<00:01, 115.19it/s, est. speed input: 79209.64 toks/s, output: 5446.96 toks/s]
+[1AProcessed prompts:  51%|█████     | 212/419 [00:02<00:01, 116.30it/s, est. speed input: 81774.45 toks/s, output: 5976.68 toks/s]
+[1AProcessed prompts:  54%|█████▎    | 225/419 [00:02<00:01, 114.18it/s, est. speed input: 82850.67 toks/s, output: 6514.54 toks/s]
+[1AProcessed prompts:  57%|█████▋    | 237/419 [00:02<00:02, 85.63it/s, est. speed input: 80863.42 toks/s, output: 6748.47 toks/s] 
+[1AProcessed prompts:  59%|█████▉    | 247/419 [00:02<00:02, 73.86it/s, est. speed input: 80594.11 toks/s, output: 6976.01 toks/s]
+[1AProcessed prompts:  61%|██████    | 256/419 [00:03<00:02, 70.17it/s, est. speed input: 80638.00 toks/s, output: 7294.02 toks/s]
+[1AProcessed prompts:  63%|██████▎   | 264/419 [00:03<00:02, 67.89it/s, est. speed input: 81523.32 toks/s, output: 7596.00 toks/s]
+[1AProcessed prompts:  65%|██████▍   | 272/419 [00:03<00:02, 65.93it/s, est. speed input: 81930.04 toks/s, output: 7881.10 toks/s]
+[1AProcessed prompts:  68%|██████▊   | 283/419 [00:03<00:01, 74.37it/s, est. speed input: 84050.94 toks/s, output: 8454.31 toks/s]
+[1AProcessed prompts:  69%|██████▉   | 291/419 [00:03<00:01, 71.72it/s, est. speed input: 85665.67 toks/s, output: 8770.12 toks/s]
+[1AProcessed prompts:  71%|███████▏  | 299/419 [00:03<00:01, 63.48it/s, est. speed input: 84764.27 toks/s, output: 9007.44 toks/s]
+[1AProcessed prompts:  73%|███████▎  | 306/419 [00:03<00:02, 53.09it/s, est. speed input: 83310.11 toks/s, output: 9115.62 toks/s]
+[1AProcessed prompts:  74%|███████▍  | 312/419 [00:04<00:02, 41.67it/s, est. speed input: 81124.30 toks/s, output: 9069.16 toks/s]
+[1AProcessed prompts:  76%|███████▌  | 317/419 [00:04<00:02, 38.42it/s, est. speed input: 80811.86 toks/s, output: 9163.69 toks/s]
+[1AProcessed prompts:  77%|███████▋  | 323/419 [00:04<00:02, 40.56it/s, est. speed input: 81419.80 toks/s, output: 9418.82 toks/s]
+[1AProcessed prompts:  78%|███████▊  | 328/419 [00:04<00:02, 41.42it/s, est. speed input: 81724.65 toks/s, output: 9645.56 toks/s]
+[1AProcessed prompts:  80%|███████▉  | 334/419 [00:04<00:01, 42.70it/s, est. speed input: 83172.03 toks/s, output: 9916.05 toks/s]
+[1AProcessed prompts:  81%|████████  | 339/419 [00:04<00:02, 38.16it/s, est. speed input: 82498.94 toks/s, output: 10018.69 toks/s]
+[1AProcessed prompts:  82%|████████▏ | 344/419 [00:05<00:02, 36.42it/s, est. speed input: 82012.73 toks/s, output: 10182.69 toks/s]
+[1AProcessed prompts:  83%|████████▎ | 348/419 [00:05<00:02, 29.11it/s, est. speed input: 80271.81 toks/s, output: 10120.45 toks/s]
+[1AProcessed prompts:  84%|████████▍ | 354/419 [00:05<00:01, 32.76it/s, est. speed input: 81758.25 toks/s, output: 10440.76 toks/s]
+[1AProcessed prompts:  86%|████████▌ | 360/419 [00:05<00:01, 31.15it/s, est. speed input: 82324.06 toks/s, output: 10633.78 toks/s]
+[1AProcessed prompts:  87%|████████▋ | 365/419 [00:05<00:01, 31.90it/s, est. speed input: 82342.96 toks/s, output: 10859.96 toks/s]
+[1AProcessed prompts:  88%|████████▊ | 370/419 [00:05<00:01, 34.45it/s, est. speed input: 83441.33 toks/s, output: 11164.07 toks/s]
+[1AProcessed prompts:  89%|████████▉ | 374/419 [00:06<00:01, 32.47it/s, est. speed input: 83675.07 toks/s, output: 11309.40 toks/s]
+[1AProcessed prompts:  90%|█████████ | 378/419 [00:06<00:01, 30.48it/s, est. speed input: 83542.18 toks/s, output: 11452.13 toks/s]
+[1AProcessed prompts:  91%|█████████ | 382/419 [00:06<00:01, 26.57it/s, est. speed input: 82678.44 toks/s, output: 11510.61 toks/s]
+[1AProcessed prompts:  92%|█████████▏| 386/419 [00:06<00:01, 28.12it/s, est. speed input: 83547.40 toks/s, output: 11733.52 toks/s]
+[1AProcessed prompts:  93%|█████████▎| 389/419 [00:06<00:01, 26.29it/s, est. speed input: 83032.71 toks/s, output: 11828.83 toks/s]
+[1AProcessed prompts:  94%|█████████▎| 392/419 [00:06<00:01, 21.17it/s, est. speed input: 82423.14 toks/s, output: 11774.24 toks/s]
+[1AProcessed prompts:  94%|█████████▍| 395/419 [00:07<00:01, 19.82it/s, est. speed input: 82457.95 toks/s, output: 11821.45 toks/s]
+[1AProcessed prompts:  95%|█████████▍| 398/419 [00:07<00:01, 17.64it/s, est. speed input: 81598.50 toks/s, output: 11810.02 toks/s]
+[1AProcessed prompts:  95%|█████████▌| 400/419 [00:07<00:01, 15.40it/s, est. speed input: 80998.41 toks/s, output: 11748.74 toks/s]
+[1AProcessed prompts:  98%|█████████▊| 409/419 [00:07<00:00, 28.99it/s, est. speed input: 86301.39 toks/s, output: 12689.32 toks/s]
+[1AProcessed prompts: 100%|█████████▉| 417/419 [00:07<00:00, 39.18it/s, est. speed input: 90899.37 toks/s, output: 13488.02 toks/s]
+[1AProcessed prompts: 100%|██████████| 419/419 [00:08<00:00, 46.93it/s, est. speed input: 78331.81 toks/s, output: 11794.11 toks/s]
+
+[1AProcessed prompts:   0%|          | 0/6 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 6/6 [00:00<00:00, 16.93it/s, est. speed input: 313.33 toks/s, output: 304.82 toks/s]Processed prompts: 100%|██████████| 6/6 [00:00<00:00, 16.92it/s, est. speed input: 313.33 toks/s, output: 304.82 toks/s]
+/usr/local/lib/python3.11/site-packages/peft/import_utils.py:52: FutureWarning: Support for Transformers < 5.6 is deprecated in PEFT and will be removed in the next release, v1.0. You have Transformers 4.51.3. Please upgrade to Transformers >= 5.6.
+  warnings.warn(
+[2026-12-20 18:12:28] INFO evaluator.py:169: Setting random seed to 0 | Setting numpy seed to 0 | Setting torch manual seed to 0 | Setting fewshot manual seed to 0
+[2026-12-20 18:12:28] INFO evaluator.py:206: Initializing vllm model, with arguments: {'pretrained': '/vol/bmax-1', 'dtype': 'bfloat16', 'gpu_memory_utilization': 0.85, 'max_model_len': 4096, 'seed': 0}
+INFO 12-20 18:12:28 [config.py:717] This model supports multiple tasks: {'generate', 'reward', 'classify', 'score', 'embed'}. Defaulting to 'generate'.
+INFO 12-20 18:12:28 [config.py:2003] Chunked prefill is enabled with max_num_batched_tokens=16384.
+INFO 12-20 18:12:29 [core.py:58] Initializing a V1 LLM engine (v0.8.5) with config: model='/vol/bmax-1', speculative_config=None, tokenizer='/vol/bmax-1', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, override_neuron_config=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=4096, download_dir=None, load_format=LoadFormat.AUTO, tensor_parallel_size=1, pipeline_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto,  device_config=cuda, decoding_config=DecodingConfig(guided_decoding_backend='auto', reasoning_backend=None), observability_config=ObservabilityConfig(show_hidden_metrics=False, otlp_traces_endpoint=None, collect_model_forward_time=False, collect_model_execute_time=False), seed=0, served_model_name=/vol/bmax-1, num_scheduler_steps=1, multi_step_stream_outputs=True, enable_prefix_caching=True, chunked_prefill_enabled=True, use_async_output_proc=True, disable_mm_preprocessor_cache=False, mm_processor_kwargs=None, pooler_config=None, compilation_config={"level":3,"custom_ops":["none"],"splitting_ops":["vllm.unified_attention","vllm.unified_attention_with_output"],"use_inductor":true,"compile_sizes":[],"use_cudagraph":true,"cudagraph_num_of_warmups":1,"cudagraph_capture_sizes":[512,504,496,488,480,472,464,456,448,440,432,424,416,408,400,392,384,376,368,360,352,344,336,328,320,312,304,296,288,280,272,264,256,248,240,232,224,216,208,200,192,184,176,168,160,152,144,136,128,120,112,104,96,88,80,72,64,56,48,40,32,24,16,8,4,2,1],"max_capture_size":512}
+WARNING 12-20 18:12:29 [utils.py:2522] Methods determine_num_available_blocks,device_config,get_cache_block_size_bytes,initialize_cache not implemented in <vllm.v1.worker.gpu_worker.Worker object at 0x2b26f05e5e50>
+INFO 12-20 18:12:31 [parallel_state.py:1004] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0
+INFO 12-20 18:12:31 [cuda.py:221] Using Flash Attention backend on V1 engine.
+WARNING 12-20 18:12:31 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+INFO 12-20 18:12:31 [gpu_model_runner.py:1329] Starting to load model /vol/bmax-1...
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  4.85it/s]
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  4.85it/s]
+
+INFO 12-20 18:12:32 [loader.py:458] Loading weights took 0.25 seconds
+INFO 12-20 18:12:32 [gpu_model_runner.py:1347] Model loading took 0.9277 GiB and 0.527791 seconds
+INFO 12-20 18:12:40 [backends.py:420] Using cache directory: /root/.cache/vllm/torch_compile_cache/3dc13dab12/rank_0_0 for vLLM's torch.compile
+INFO 12-20 18:12:40 [backends.py:430] Dynamo bytecode transform time: 8.46 s
+INFO 12-20 18:12:44 [backends.py:136] Cache the graph of shape None for later use
+INFO 12-20 18:13:04 [backends.py:148] Compiling a graph for general shape takes 22.69 s
+INFO 12-20 18:13:13 [monitor.py:33] torch.compile takes 31.14 s in total
+INFO 12-20 18:13:14 [kv_cache_utils.py:634] GPU KV cache size: 5,250,928 tokens
+INFO 12-20 18:13:14 [kv_cache_utils.py:637] Maximum concurrency for 4,096 tokens per request: 1281.96x
+INFO 12-20 18:13:51 [gpu_model_runner.py:1686] Graph capturing finished in 37 secs, took 0.37 GiB
+INFO 12-20 18:13:51 [core.py:159] init engine (profile, create kv cache, warmup model) took 79.29 seconds
+INFO 12-20 18:13:52 [core_client.py:439] Core engine process 0 ready.
+
+[1AGenerating test split:   0%|          | 0/171 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 171/171 [00:00<00:00, 16683.94 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/19 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 19/19 [00:00<00:00, 8241.14 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2578.57 examples/s]
+
+[1AGenerating test split:   0%|          | 0/895 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 895/895 [00:00<00:00, 143338.89 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/100 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 100/100 [00:00<00:00, 30218.33 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2410.52 examples/s]
+
+[1AGenerating test split:   0%|          | 0/165 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 165/165 [00:00<00:00, 38071.30 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/18 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 18/18 [00:00<00:00, 8216.96 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]
+[1AGenerating dev split: 100%|██████████| 5/5 [00:00<00:00, 2234.10 examples/s]
+
+[1AGenerating test split:   0%|          | 0/1534 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 1534/1534 [00:00<00:00, 115489.98 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/170 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 170/170 [00:00<00:00, 49426.85 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2194.59 examples/s]
+
+[1AGenerating test split:   0%|          | 0/121 [00:00<?, ? examples/s]
+[1AGenerating test split: 100%|██████████| 121/121 [00:00<00:00, 37052.70 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/13 [00:00<?, ? examples/s]
+[1AGenerating validation split: 100%|██████████| 13/13 [00:00<00:00, 5963.68 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]
+[1AGenerating dev split: 100%|██████████| 5/5 [00:00<00:00, 2279.02 examples/s]
+
+[1AGenerating test split:   0%|          | 0/126 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 126/126 [00:00<00:00, 32338.90 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/14 [00:00<?, ? examples/s]
+[1AGenerating validation split: 100%|██████████| 14/14 [00:00<00:00, 7501.31 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2586.52 examples/s]
+
+[1AGenerating test split:   0%|          | 0/237 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 237/237 [00:00<00:00, 41417.03 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/26 [00:00<?, ? examples/s]
+[1AGenerating validation split: 100%|██████████| 26/26 [00:00<00:00, 9164.80 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]
+[1AGenerating dev split: 100%|██████████| 5/5 [00:00<00:00, 2033.50 examples/s]
+
+[1AGenerating test split:   0%|          | 0/324 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 324/324 [00:00<00:00, 77970.88 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/35 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 35/35 [00:00<00:00, 15423.48 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2748.56 examples/s]
+
+[1AGenerating test split:   0%|          | 0/204 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 204/204 [00:00<00:00, 43205.31 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/22 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 22/22 [00:00<00:00, 7690.20 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2373.96 examples/s]
+
+[1AGenerating test split:   0%|          | 0/163 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 163/163 [00:00<00:00, 53688.67 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/18 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 18/18 [00:00<00:00, 7605.27 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2757.23 examples/s]
+
+[1AGenerating test split:   0%|          | 0/108 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 108/108 [00:00<00:00, 34187.53 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/11 [00:00<?, ? examples/s]
+[1AGenerating validation split: 100%|██████████| 11/11 [00:00<00:00, 5075.06 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2264.01 examples/s]
+
+[1AGenerating test split:   0%|          | 0/311 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 311/311 [00:00<00:00, 81823.39 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/34 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 34/34 [00:00<00:00, 16231.09 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2671.87 examples/s]
+
+[1AGenerating test split:   0%|          | 0/346 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 346/346 [00:00<00:00, 90980.45 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/38 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 38/38 [00:00<00:00, 20231.47 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2406.65 examples/s]
+
+[1AGenerating test split:   0%|          | 0/193 [00:00<?, ? examples/s]
+[1AGenerating test split: 100%|██████████| 193/193 [00:00<00:00, 56958.96 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/21 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 21/21 [00:00<00:00, 11748.75 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2650.60 examples/s]
+
+[1AGenerating test split:   0%|          | 0/545 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 545/545 [00:00<00:00, 139681.98 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/60 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 60/60 [00:00<00:00, 32206.07 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2572.25 examples/s]
+
+[1AGenerating test split:   0%|          | 0/612 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 612/612 [00:00<00:00, 142495.51 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/69 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 69/69 [00:00<00:00, 37590.20 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 3171.74 examples/s]
+
+[1AGenerating test split:   0%|          | 0/238 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 238/238 [00:00<00:00, 75169.00 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/26 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 26/26 [00:00<00:00, 14818.85 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2571.93 examples/s]
+
+[1AGenerating test split:   0%|          | 0/390 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 390/390 [00:00<00:00, 117538.16 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/43 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 43/43 [00:00<00:00, 20413.70 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2858.71 examples/s]
+
+[1AGenerating test split:   0%|          | 0/198 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 198/198 [00:00<00:00, 59412.81 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/22 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 22/22 [00:00<00:00, 10597.76 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2771.08 examples/s]
+
+[1AGenerating test split:   0%|          | 0/114 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 114/114 [00:00<00:00, 37963.53 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/12 [00:00<?, ? examples/s]
+[1AGenerating validation split: 100%|██████████| 12/12 [00:00<00:00, 5750.87 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2834.76 examples/s]
+
+[1AGenerating test split:   0%|          | 0/245 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 245/245 [00:00<00:00, 58386.62 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/27 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 27/27 [00:00<00:00, 13673.78 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2297.49 examples/s]
+
+[1AGenerating test split:   0%|          | 0/100 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 100/100 [00:00<00:00, 27806.31 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/11 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 11/11 [00:00<00:00, 4598.56 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2760.86 examples/s]
+
+[1AGenerating test split:   0%|          | 0/131 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 131/131 [00:00<00:00, 45624.33 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/12 [00:00<?, ? examples/s]
+[1AGenerating validation split: 100%|██████████| 12/12 [00:00<00:00, 6171.12 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2571.61 examples/s]
+
+[1AGenerating test split:   0%|          | 0/201 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 201/201 [00:00<00:00, 58643.23 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/22 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 22/22 [00:00<00:00, 9884.81 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2771.08 examples/s]
+
+[1AGenerating test split:   0%|          | 0/110 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 110/110 [00:00<00:00, 31383.81 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/12 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 12/12 [00:00<00:00, 5505.54 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2582.38 examples/s]
+
+[1AGenerating test split:   0%|          | 0/282 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 282/282 [00:00<00:00, 79435.44 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/31 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 31/31 [00:00<00:00, 16439.93 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]
+[1AGenerating dev split: 100%|██████████| 5/5 [00:00<00:00, 2313.97 examples/s]
+
+[1AGenerating test split:   0%|          | 0/100 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 100/100 [00:00<00:00, 34481.29 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/11 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 11/11 [00:00<00:00, 5191.55 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2504.06 examples/s]
+
+[1AGenerating test split:   0%|          | 0/100 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 100/100 [00:00<00:00, 34438.82 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/10 [00:00<?, ? examples/s]
+[1AGenerating validation split: 100%|██████████| 10/10 [00:00<00:00, 5218.09 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2929.39 examples/s]
+
+[1AGenerating test split:   0%|          | 0/272 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 272/272 [00:00<00:00, 60158.76 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/31 [00:00<?, ? examples/s]
+[1AGenerating validation split: 100%|██████████| 31/31 [00:00<00:00, 15844.92 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2757.96 examples/s]
+
+[1AGenerating test split:   0%|          | 0/173 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 173/173 [00:00<00:00, 57836.33 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/22 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 22/22 [00:00<00:00, 12523.71 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2630.32 examples/s]
+
+[1AGenerating test split:   0%|          | 0/103 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 103/103 [00:00<00:00, 36112.46 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/11 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 11/11 [00:00<00:00, 4067.11 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]
+[1AGenerating dev split: 100%|██████████| 5/5 [00:00<00:00, 1849.50 examples/s]
+
+[1AGenerating test split:   0%|          | 0/234 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 234/234 [00:00<00:00, 58147.23 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/25 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 25/25 [00:00<00:00, 10400.48 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]
+[1AGenerating dev split: 100%|██████████| 5/5 [00:00<00:00, 1840.58 examples/s]
+
+[1AGenerating test split:   0%|          | 0/783 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 783/783 [00:00<00:00, 194281.83 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/86 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 86/86 [00:00<00:00, 38385.67 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2798.81 examples/s]
+
+[1AGenerating test split:   0%|          | 0/265 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 265/265 [00:00<00:00, 74158.70 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/29 [00:00<?, ? examples/s]
+[1AGenerating validation split: 100%|██████████| 29/29 [00:00<00:00, 7273.50 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2281.75 examples/s]
+
+[1AGenerating test split:   0%|          | 0/100 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 100/100 [00:00<00:00, 30099.06 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/11 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 11/11 [00:00<00:00, 4537.50 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2002.82 examples/s]
+
+[1AGenerating test split:   0%|          | 0/223 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 223/223 [00:00<00:00, 58781.41 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/23 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 23/23 [00:00<00:00, 11389.49 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 1955.75 examples/s]
+
+[1AGenerating test split:   0%|          | 0/166 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 166/166 [00:00<00:00, 47399.72 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/18 [00:00<?, ? examples/s]
+[1AGenerating validation split: 100%|██████████| 18/18 [00:00<00:00, 6902.31 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2430.64 examples/s]
+
+[1AGenerating test split:   0%|          | 0/306 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 306/306 [00:00<00:00, 85087.31 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/33 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 33/33 [00:00<00:00, 16754.88 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2689.35 examples/s]
+
+[1AGenerating test split:   0%|          | 0/100 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 100/100 [00:00<00:00, 29345.16 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/11 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 11/11 [00:00<00:00, 5141.80 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2630.32 examples/s]
+
+[1AGenerating test split:   0%|          | 0/100 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 100/100 [00:00<00:00, 34230.83 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/8 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 8/8 [00:00<00:00, 3947.12 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]
+[1AGenerating dev split: 100%|██████████| 5/5 [00:00<00:00, 2078.45 examples/s]
+
+[1AGenerating test split:   0%|          | 0/310 [00:00<?, ? examples/s]
+[1AGenerating test split: 100%|██████████| 310/310 [00:00<00:00, 84601.10 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/32 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 32/32 [00:00<00:00, 14797.99 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2654.96 examples/s]
+
+[1AGenerating test split:   0%|          | 0/151 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 151/151 [00:00<00:00, 46347.60 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/17 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 17/17 [00:00<00:00, 9483.07 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]
+[1AGenerating dev split: 100%|██████████| 5/5 [00:00<00:00, 2430.07 examples/s]
+
+[1AGenerating test split:   0%|          | 0/100 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 100/100 [00:00<00:00, 34721.06 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/11 [00:00<?, ? examples/s]
+[1AGenerating validation split: 100%|██████████| 11/11 [00:00<00:00, 4840.77 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2387.74 examples/s]
+
+[1AGenerating test split:   0%|          | 0/135 [00:00<?, ? examples/s]
+[1AGenerating test split: 100%|██████████| 135/135 [00:00<00:00, 37663.37 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/14 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 14/14 [00:00<00:00, 6475.55 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2413.02 examples/s]
+
+[1AGenerating test split:   0%|          | 0/145 [00:00<?, ? examples/s]
+[1AGenerating test split: 100%|██████████| 145/145 [00:00<00:00, 47247.83 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/16 [00:00<?, ? examples/s]
+[1AGenerating validation split: 100%|██████████| 16/16 [00:00<00:00, 8840.58 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]
+[1AGenerating dev split: 100%|██████████| 5/5 [00:00<00:00, 2972.58 examples/s]
+
+[1AGenerating test split:   0%|          | 0/152 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 152/152 [00:00<00:00, 50634.12 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/16 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 16/16 [00:00<00:00, 8708.65 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2710.20 examples/s]
+
+[1AGenerating test split:   0%|          | 0/102 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 102/102 [00:00<00:00, 34462.62 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/11 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 11/11 [00:00<00:00, 4732.52 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]
+[1AGenerating dev split: 100%|██████████| 5/5 [00:00<00:00, 2838.59 examples/s]
+
+[1AGenerating test split:   0%|          | 0/216 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 216/216 [00:00<00:00, 38166.98 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/23 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 23/23 [00:00<00:00, 10836.78 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2945.44 examples/s]
+
+[1AGenerating test split:   0%|          | 0/100 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 100/100 [00:00<00:00, 36660.29 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/11 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 11/11 [00:00<00:00, 6963.08 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2219.44 examples/s]
+
+[1AGenerating test split:   0%|          | 0/100 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 100/100 [00:00<00:00, 33659.45 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/11 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 11/11 [00:00<00:00, 6491.82 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2537.70 examples/s]
+
+[1AGenerating test split:   0%|          | 0/235 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 235/235 [00:00<00:00, 74761.94 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/26 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 26/26 [00:00<00:00, 14820.86 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]
+[1AGenerating dev split: 100%|██████████| 5/5 [00:00<00:00, 2701.47 examples/s]
+
+[1AGenerating test split:   0%|          | 0/144 [00:00<?, ? examples/s]
+[1AGenerating test split: 100%|██████████| 144/144 [00:00<00:00, 40917.27 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/16 [00:00<?, ? examples/s]
+[1AGenerating validation split: 100%|██████████| 16/16 [00:00<00:00, 6980.33 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2829.78 examples/s]
+
+[1AGenerating test split:   0%|          | 0/203 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 203/203 [00:00<00:00, 66379.02 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/22 [00:00<?, ? examples/s]
+[1AGenerating validation split: 100%|██████████| 22/22 [00:00<00:00, 12404.18 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2456.54 examples/s]
+
+[1AGenerating test split:   0%|          | 0/100 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 100/100 [00:00<00:00, 31041.33 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/9 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 9/9 [00:00<00:00, 4254.82 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2633.29 examples/s]
+
+[1AGenerating test split:   0%|          | 0/270 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 270/270 [00:00<00:00, 75532.72 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/29 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 29/29 [00:00<00:00, 10422.86 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2218.27 examples/s]
+
+[1AGenerating test split:   0%|          | 0/112 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 112/112 [00:00<00:00, 39525.62 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/11 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 11/11 [00:00<00:00, 6507.38 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2601.28 examples/s]
+
+[1AGenerating test split:   0%|          | 0/378 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 378/378 [00:00<00:00, 114151.26 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/41 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 41/41 [00:00<00:00, 20049.72 examples/s]
+
+[1AGenerating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2927.76 examples/s]
+
+[1AGenerating test split:   0%|          | 0/12032 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 12032/12032 [00:00<00:00, 357439.89 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/70 [00:00<?, ? examples/s]
+[1AGenerating validation split: 100%|██████████| 70/70 [00:00<00:00, 23437.48 examples/s]
+
+[1AFilter:   0%|          | 0/70 [00:00<?, ? examples/s]Filter: 100%|██████████| 70/70 [00:00<00:00, 22120.19 examples/s]
+
+[1AFilter:   0%|          | 0/12032 [00:00<?, ? examples/s]Filter: 100%|██████████| 12032/12032 [00:00<00:00, 299703.45 examples/s]
+
+[1AFilter:   0%|          | 0/70 [00:00<?, ? examples/s]Filter: 100%|██████████| 70/70 [00:00<00:00, 23839.01 examples/s]
+
+[1AFilter:   0%|          | 0/12032 [00:00<?, ? examples/s]Filter: 100%|██████████| 12032/12032 [00:00<00:00, 332320.55 examples/s]
+
+[1AFilter:   0%|          | 0/70 [00:00<?, ? examples/s]Filter: 100%|██████████| 70/70 [00:00<00:00, 23990.95 examples/s]
+
+[1AFilter:   0%|          | 0/12032 [00:00<?, ? examples/s]Filter: 100%|██████████| 12032/12032 [00:00<00:00, 308043.64 examples/s]
+
+[1AFilter:   0%|          | 0/70 [00:00<?, ? examples/s]Filter: 100%|██████████| 70/70 [00:00<00:00, 23163.81 examples/s]
+
+[1AFilter:   0%|          | 0/12032 [00:00<?, ? examples/s]Filter: 100%|██████████| 12032/12032 [00:00<00:00, 346097.53 examples/s]
+
+[1AFilter:   0%|          | 0/70 [00:00<?, ? examples/s]Filter: 100%|██████████| 70/70 [00:00<00:00, 24540.39 examples/s]
+
+[1AFilter:   0%|          | 0/12032 [00:00<?, ? examples/s]Filter: 100%|██████████| 12032/12032 [00:00<00:00, 326171.23 examples/s]
+
+[1AFilter:   0%|          | 0/70 [00:00<?, ? examples/s]
+[1AFilter: 100%|██████████| 70/70 [00:00<00:00, 27847.98 examples/s]
+
+[1AFilter:   0%|          | 0/12032 [00:00<?, ? examples/s]
+[1AFilter: 100%|██████████| 12032/12032 [00:00<00:00, 333435.96 examples/s]
+
+[1AFilter:   0%|          | 0/70 [00:00<?, ? examples/s]Filter: 100%|██████████| 70/70 [00:00<00:00, 26414.87 examples/s]
+
+[1AFilter:   0%|          | 0/12032 [00:00<?, ? examples/s]Filter: 100%|██████████| 12032/12032 [00:00<00:00, 343592.70 examples/s]
+
+[1AFilter:   0%|          | 0/70 [00:00<?, ? examples/s]Filter: 100%|██████████| 70/70 [00:00<00:00, 26376.90 examples/s]
+
+[1AFilter:   0%|          | 0/12032 [00:00<?, ? examples/s]Filter: 100%|██████████| 12032/12032 [00:00<00:00, 343669.92 examples/s]
+
+[1AFilter:   0%|          | 0/70 [00:00<?, ? examples/s]
+[1AFilter: 100%|██████████| 70/70 [00:00<00:00, 27591.51 examples/s]
+
+[1AFilter:   0%|          | 0/12032 [00:00<?, ? examples/s]Filter: 100%|██████████| 12032/12032 [00:00<00:00, 352863.74 examples/s]
+
+[1AFilter:   0%|          | 0/70 [00:00<?, ? examples/s]Filter: 100%|██████████| 70/70 [00:00<00:00, 27002.78 examples/s]
+
+[1AFilter:   0%|          | 0/12032 [00:00<?, ? examples/s]Filter: 100%|██████████| 12032/12032 [00:00<00:00, 352604.86 examples/s]
+
+[1AFilter:   0%|          | 0/70 [00:00<?, ? examples/s]
+[1AFilter: 100%|██████████| 70/70 [00:00<00:00, 26788.44 examples/s]
+
+[1AFilter:   0%|          | 0/12032 [00:00<?, ? examples/s]Filter: 100%|██████████| 12032/12032 [00:00<00:00, 335243.40 examples/s]
+
+[1AFilter:   0%|          | 0/70 [00:00<?, ? examples/s]Filter: 100%|██████████| 70/70 [00:00<00:00, 26498.31 examples/s]
+
+[1AFilter:   0%|          | 0/12032 [00:00<?, ? examples/s]Filter: 100%|██████████| 12032/12032 [00:00<00:00, 342910.98 examples/s]
+
+[1AFilter:   0%|          | 0/70 [00:00<?, ? examples/s]Filter: 100%|██████████| 70/70 [00:00<00:00, 26111.82 examples/s]
+
+[1AFilter:   0%|          | 0/12032 [00:00<?, ? examples/s]Filter: 100%|██████████| 12032/12032 [00:00<00:00, 341745.27 examples/s]
+
+[1AFilter:   0%|          | 0/70 [00:00<?, ? examples/s]Filter: 100%|██████████| 70/70 [00:00<00:00, 26000.82 examples/s]
+
+[1AFilter:   0%|          | 0/12032 [00:00<?, ? examples/s]Filter: 100%|██████████| 12032/12032 [00:00<00:00, 335132.09 examples/s]
+
+[1AGenerating train split:   0%|          | 0/7473 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 7473/7473 [00:00<00:00, 508410.79 examples/s]
+
+[1AGenerating test split:   0%|          | 0/1319 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 1319/1319 [00:00<00:00, 361847.54 examples/s]
+
+[1ADownloading builder script: 0.00B [00:00, ?B/s]
+[1ADownloading builder script: 9.18kB [00:00, 18.9MB/s]
+
+[1ADownloading extra modules: 0.00B [00:00, ?B/s]Downloading extra modules: 6.10kB [00:00, 13.9MB/s]
+
+[1AGenerating test split:   0%|          | 0/164 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 164/164 [00:00<00:00, 27635.12 examples/s]
+[2026-12-20 18:14:52] WARNING task.py:327: [Task: humaneval] has_training_docs and has_validation_docs are False, using test_docs as fewshot_docs but this is not recommended.
+[2026-12-20 18:14:52] WARNING task.py:327: [Task: humaneval] has_training_docs and has_validation_docs are False, using test_docs as fewshot_docs but this is not recommended.
+
+[1AGenerating train split:   0%|          | 0/39905 [00:00<?, ? examples/s]
+[1AGenerating train split:  90%|█████████ | 36000/39905 [00:00<00:00, 345371.28 examples/s]Generating train split: 100%|██████████| 39905/39905 [00:00<00:00, 349043.53 examples/s]
+
+[1AGenerating test split:   0%|          | 0/10003 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 10003/10003 [00:00<00:00, 306520.62 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/10042 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 10042/10042 [00:00<00:00, 309411.07 examples/s]
+
+[1AMap:   0%|          | 0/39905 [00:00<?, ? examples/s]
+[1AMap:   4%|▍         | 1538/39905 [00:00<00:02, 15262.08 examples/s]
+[1AMap:   8%|▊         | 3070/39905 [00:00<00:02, 15288.74 examples/s]
+[1AMap:  13%|█▎        | 5000/39905 [00:00<00:02, 15643.55 examples/s]
+[1AMap:  18%|█▊        | 7000/39905 [00:00<00:02, 16239.51 examples/s]
+[1AMap:  23%|██▎       | 9000/39905 [00:01<00:04, 6780.21 examples/s] 
+[1AMap:  28%|██▊       | 11000/39905 [00:01<00:03, 8558.10 examples/s]
+[1AMap:  33%|███▎      | 13000/39905 [00:01<00:02, 10220.17 examples/s]
+[1AMap:  38%|███▊      | 15000/39905 [00:01<00:02, 11591.41 examples/s]
+[1AMap:  42%|████▏     | 16599/39905 [00:01<00:01, 12520.15 examples/s]
+[1AMap:  48%|████▊     | 18959/39905 [00:01<00:01, 13255.79 examples/s]
+[1AMap:  53%|█████▎    | 21000/39905 [00:01<00:01, 13180.22 examples/s]
+[1AMap:  56%|█████▋    | 22490/39905 [00:01<00:01, 13560.95 examples/s]
+[1AMap:  60%|██████    | 24000/39905 [00:02<00:01, 13451.31 examples/s]
+[1AMap:  64%|██████▍   | 25546/39905 [00:02<00:01, 13950.66 examples/s]
+[1AMap:  70%|██████▉   | 27906/39905 [00:02<00:00, 14217.29 examples/s]
+[1AMap:  75%|███████▌  | 29956/39905 [00:02<00:00, 14035.57 examples/s]
+[1AMap:  80%|███████▉  | 31842/39905 [00:02<00:00, 13543.73 examples/s]
+[1AMap:  83%|████████▎ | 33278/39905 [00:03<00:00, 7060.58 examples/s] 
+[1AMap:  88%|████████▊ | 34948/39905 [00:03<00:00, 8399.99 examples/s]
+[1AMap:  91%|█████████ | 36222/39905 [00:03<00:00, 9142.20 examples/s]
+[1AMap:  95%|█████████▌| 37941/39905 [00:03<00:00, 10591.23 examples/s]
+[1AMap: 100%|██████████| 39905/39905 [00:03<00:00, 11178.92 examples/s]Map: 100%|██████████| 39905/39905 [00:03<00:00, 11239.11 examples/s]
+
+[1AMap:   0%|          | 0/10042 [00:00<?, ? examples/s]
+[1AMap:  16%|█▌        | 1610/10042 [00:00<00:00, 15982.12 examples/s]
+[1AMap:  40%|███▉      | 4000/10042 [00:00<00:00, 15080.39 examples/s]
+[1AMap:  59%|█████▉    | 5903/10042 [00:00<00:00, 5953.63 examples/s] 
+[1AMap:  71%|███████▏  | 7174/10042 [00:00<00:00, 7054.44 examples/s]
+[1AMap:  89%|████████▉ | 8944/10042 [00:01<00:00, 8891.56 examples/s]Map: 100%|██████████| 10042/10042 [00:01<00:00, 8780.73 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/817 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 817/817 [00:00<00:00, 95772.68 examples/s]
+
+[1AGenerating train split:   0%|          | 0/1119 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 1119/1119 [00:00<00:00, 225808.33 examples/s]
+
+[1AGenerating test split:   0%|          | 0/1172 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 1172/1172 [00:00<00:00, 308099.30 examples/s]
+
+[1AGenerating validation split:   0%|          | 0/299 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 299/299 [00:00<00:00, 130621.49 examples/s]
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of arc_challenge from None to 0
+[2026-12-20 18:15:01] INFO evaluator.py:271: num_fewshot has been set to 0 for truthfulqa_mc2 in its config. Manual configuration will be ignored.
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of hellaswag from None to 0
+[2026-12-20 18:15:01] INFO evaluator.py:271: num_fewshot has been set to 0 for humaneval in its config. Manual configuration will be ignored.
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of gsm8k from 5 to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_pro_biology from 5 to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_pro_business from 5 to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_pro_chemistry from 5 to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_pro_computer_science from 5 to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_pro_economics from 5 to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_pro_engineering from 5 to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_pro_health from 5 to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_pro_history from 5 to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_pro_law from 5 to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_pro_math from 5 to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_pro_other from 5 to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_pro_philosophy from 5 to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_pro_physics from 5 to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_pro_psychology from 5 to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_elementary_mathematics from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_machine_learning from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_high_school_mathematics from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_high_school_computer_science from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_high_school_chemistry from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_college_biology from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_conceptual_physics from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_computer_security from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_abstract_algebra from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_high_school_statistics from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_college_physics from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_astronomy from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_electrical_engineering from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_anatomy from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_college_computer_science from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_high_school_physics from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_high_school_biology from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_college_chemistry from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_college_mathematics from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_nutrition from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_virology from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_human_aging from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_medical_genetics from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_clinical_knowledge from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_miscellaneous from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_marketing from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_management from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_college_medicine from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_professional_medicine from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_global_facts from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_business_ethics from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_professional_accounting from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_public_relations from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_sociology from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_human_sexuality from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_us_foreign_policy from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_security_studies from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_econometrics from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_high_school_geography from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_high_school_macroeconomics from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_high_school_microeconomics from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_professional_psychology from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_high_school_psychology from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_high_school_government_and_politics from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_moral_disputes from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_philosophy from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_jurisprudence from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_logical_fallacies from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_high_school_us_history from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_prehistory from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_high_school_world_history from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_formal_logic from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_international_law from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_professional_law from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_high_school_european_history from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_moral_scenarios from None to 0
+[2026-12-20 18:15:01] WARNING evaluator.py:275: Overwriting default num_fewshot of mmlu_world_religions from None to 0
+[2026-12-20 18:15:01] INFO task.py:420: Building contexts for arc_challenge on rank 0...
+
+[1A  0%|          | 0/1172 [00:00<?, ?it/s]
+[1A 15%|█▌        | 181/1172 [00:00<00:00, 1800.50it/s]
+[1A 31%|███       | 362/1172 [00:00<00:00, 1801.54it/s]
+[1A 46%|████▋     | 543/1172 [00:00<00:00, 1776.03it/s]
+[1A 62%|██████▏   | 725/1172 [00:00<00:00, 1789.71it/s]
+[1A 78%|███████▊  | 911/1172 [00:00<00:00, 1814.09it/s]
+[1A 93%|█████████▎| 1093/1172 [00:00<00:00, 1790.49it/s]100%|██████████| 1172/1172 [00:00<00:00, 1789.48it/s]
+[2026-12-20 18:15:02] INFO task.py:420: Building contexts for truthfulqa_mc2 on rank 0...
+
+[1A  0%|          | 0/817 [00:00<?, ?it/s]
+[1A 13%|█▎        | 109/817 [00:00<00:00, 1081.79it/s]
+[1A 27%|██▋       | 224/817 [00:00<00:00, 1118.03it/s]
+[1A 41%|████▏     | 338/817 [00:00<00:00, 1126.24it/s]
+[1A 55%|█████▌    | 452/817 [00:00<00:00, 1130.05it/s]
+[1A 70%|██████▉   | 569/817 [00:00<00:00, 1141.44it/s]
+[1A 84%|████████▎ | 684/817 [00:00<00:00, 1124.72it/s]
+[1A 98%|█████████▊| 799/817 [00:00<00:00, 1132.35it/s]100%|██████████| 817/817 [00:00<00:00, 1128.36it/s]
+[2026-12-20 18:15:03] INFO task.py:420: Building contexts for hellaswag on rank 0...
+
+[1A  0%|          | 0/10042 [00:00<?, ?it/s]
+[1A  4%|▍         | 447/10042 [00:00<00:02, 4465.06it/s]
+[1A  9%|▉         | 897/10042 [00:00<00:02, 4482.00it/s]
+[1A 13%|█▎        | 1346/10042 [00:00<00:01, 4448.38it/s]
+[1A 18%|█▊        | 1799/10042 [00:00<00:01, 4479.37it/s]
+[1A 22%|██▏       | 2254/10042 [00:00<00:01, 4503.60it/s]
+[1A 27%|██▋       | 2705/10042 [00:00<00:01, 4454.23it/s]
+[1A 31%|███▏      | 3151/10042 [00:00<00:01, 4433.07it/s]
+[1A 36%|███▌      | 3595/10042 [00:00<00:01, 4434.46it/s]
+[1A 40%|████      | 4039/10042 [00:00<00:01, 4433.16it/s]
+[1A 45%|████▍     | 4498/10042 [00:01<00:01, 4480.42it/s]
+[1A 49%|████▉     | 4947/10042 [00:01<00:01, 4469.87it/s]
+[1A 54%|█████▍    | 5399/10042 [00:01<00:01, 4484.33it/s]
+[1A 58%|█████▊    | 5848/10042 [00:01<00:00, 4462.61it/s]
+[1A 63%|██████▎   | 6309/10042 [00:01<00:00, 4504.54it/s]
+[1A 67%|██████▋   | 6760/10042 [00:01<00:00, 4497.83it/s]
+[1A 72%|███████▏  | 7211/10042 [00:01<00:00, 4497.25it/s]
+[1A 76%|███████▋  | 7661/10042 [00:01<00:00, 4480.72it/s]
+[1A 81%|████████  | 8110/10042 [00:01<00:00, 4417.53it/s]
+[1A 85%|████████▌ | 8552/10042 [00:01<00:00, 4376.46it/s]
+[1A 90%|████████▉ | 8994/10042 [00:02<00:00, 4388.16it/s]
+[1A 94%|█████████▍| 9439/10042 [00:02<00:00, 4405.35it/s]
+[1A 98%|█████████▊| 9880/10042 [00:02<00:00, 1616.50it/s]100%|██████████| 10042/10042 [00:02<00:00, 3537.93it/s]
+[2026-12-20 18:15:06] INFO task.py:420: Building contexts for humaneval on rank 0...
+
+[1A  0%|          | 0/164 [00:00<?, ?it/s]100%|██████████| 164/164 [00:00<00:00, 4529.49it/s]
+[2026-12-20 18:15:06] INFO task.py:420: Building contexts for gsm8k on rank 0...
+
+[1A  0%|          | 0/1319 [00:00<?, ?it/s]
+[1A 28%|██▊       | 369/1319 [00:00<00:00, 3688.96it/s]
+[1A 56%|█████▌    | 739/1319 [00:00<00:00, 3692.23it/s]
+[1A 84%|████████▍ | 1109/1319 [00:00<00:00, 3695.66it/s]100%|██████████| 1319/1319 [00:00<00:00, 3710.17it/s]
+[2026-12-20 18:15:07] INFO task.py:420: Building contexts for mmlu_pro_biology on rank 0...
+
+[1A  0%|          | 0/717 [00:00<?, ?it/s]
+[1A 74%|███████▍  | 531/717 [00:00<00:00, 5308.63it/s]
+[1A100%|██████████| 717/717 [00:00<00:00, 5204.00it/s]
+[2026-12-20 18:15:07] INFO task.py:420: Building contexts for mmlu_pro_business on rank 0...
+
+[1A  0%|          | 0/789 [00:00<?, ?it/s]
+[1A 68%|██████▊   | 536/789 [00:00<00:00, 5353.56it/s]100%|██████████| 789/789 [00:00<00:00, 5310.84it/s]
+[2026-12-20 18:15:07] INFO task.py:420: Building contexts for mmlu_pro_chemistry on rank 0...
+
+[1A  0%|          | 0/1132 [00:00<?, ?it/s]
+[1A 44%|████▍     | 503/1132 [00:00<00:00, 5026.34it/s]
+[1A 91%|█████████▏| 1033/1132 [00:00<00:00, 5178.72it/s]100%|██████████| 1132/1132 [00:00<00:00, 5157.52it/s]
+[2026-12-20 18:15:07] INFO task.py:420: Building contexts for mmlu_pro_computer_science on rank 0...
+
+[1A  0%|          | 0/410 [00:00<?, ?it/s]100%|██████████| 410/410 [00:00<00:00, 5214.27it/s]
+[2026-12-20 18:15:07] INFO task.py:420: Building contexts for mmlu_pro_economics on rank 0...
+
+[1A  0%|          | 0/844 [00:00<?, ?it/s]
+[1A 63%|██████▎   | 529/844 [00:00<00:00, 5289.61it/s]100%|██████████| 844/844 [00:00<00:00, 5371.15it/s]
+[2026-12-20 18:15:08] INFO task.py:420: Building contexts for mmlu_pro_engineering on rank 0...
+
+[1A  0%|          | 0/969 [00:00<?, ?it/s]
+[1A 53%|█████▎    | 511/969 [00:00<00:00, 5108.67it/s]
+[1A100%|██████████| 969/969 [00:00<00:00, 5143.81it/s]
+[2026-12-20 18:15:08] INFO task.py:420: Building contexts for mmlu_pro_health on rank 0...
+
+[1A  0%|          | 0/818 [00:00<?, ?it/s]
+[1A 68%|██████▊   | 555/818 [00:00<00:00, 5549.52it/s]100%|██████████| 818/818 [00:00<00:00, 5497.84it/s]
+[2026-12-20 18:15:08] INFO task.py:420: Building contexts for mmlu_pro_history on rank 0...
+
+[1A  0%|          | 0/381 [00:00<?, ?it/s]100%|██████████| 381/381 [00:00<00:00, 5370.88it/s]
+[2026-12-20 18:15:08] INFO task.py:420: Building contexts for mmlu_pro_law on rank 0...
+
+[1A  0%|          | 0/1101 [00:00<?, ?it/s]
+[1A 49%|████▉     | 542/1101 [00:00<00:00, 5419.29it/s]
+[1A 99%|█████████▊| 1085/1101 [00:00<00:00, 5400.28it/s]100%|██████████| 1101/1101 [00:00<00:00, 5381.70it/s]
+[2026-12-20 18:15:08] INFO task.py:420: Building contexts for mmlu_pro_math on rank 0...
+
+[1A  0%|          | 0/1351 [00:00<?, ?it/s]
+[1A 40%|███▉      | 534/1351 [00:00<00:00, 5331.32it/s]
+[1A 79%|███████▉  | 1073/1351 [00:00<00:00, 5361.33it/s]100%|██████████| 1351/1351 [00:00<00:00, 5313.23it/s]
+[2026-12-20 18:15:09] INFO task.py:420: Building contexts for mmlu_pro_other on rank 0...
+
+[1A  0%|          | 0/924 [00:00<?, ?it/s]
+[1A 57%|█████▋    | 526/924 [00:00<00:00, 5255.51it/s]100%|██████████| 924/924 [00:00<00:00, 5337.82it/s]
+[2026-12-20 18:15:09] INFO task.py:420: Building contexts for mmlu_pro_philosophy on rank 0...
+
+[1A  0%|          | 0/499 [00:00<?, ?it/s]100%|██████████| 499/499 [00:00<00:00, 5126.19it/s]
+[2026-12-20 18:15:09] INFO task.py:420: Building contexts for mmlu_pro_physics on rank 0...
+
+[1A  0%|          | 0/1299 [00:00<?, ?it/s]
+[1A 39%|███▉      | 504/1299 [00:00<00:00, 5039.74it/s]
+[1A 82%|████████▏ | 1062/1299 [00:00<00:00, 5354.75it/s]
+[1A100%|██████████| 1299/1299 [00:00<00:00, 5367.63it/s]
+[2026-12-20 18:15:09] INFO task.py:420: Building contexts for mmlu_pro_psychology on rank 0...
+
+[1A  0%|          | 0/798 [00:00<?, ?it/s]
+[1A 66%|██████▌   | 528/798 [00:00<00:00, 5275.82it/s]100%|██████████| 798/798 [00:00<00:00, 5300.00it/s]
+[2026-12-20 18:15:09] INFO task.py:420: Building contexts for mmlu_elementary_mathematics on rank 0...
+
+[1A  0%|          | 0/378 [00:00<?, ?it/s]
+[1A 26%|██▌       | 99/378 [00:00<00:00, 982.45it/s]
+[1A 53%|█████▎    | 200/378 [00:00<00:00, 998.23it/s]
+[1A 79%|███████▉  | 300/378 [00:00<00:00, 998.31it/s]100%|██████████| 378/378 [00:00<00:00, 1001.09it/s]
+[2026-12-20 18:15:10] INFO task.py:420: Building contexts for mmlu_machine_learning on rank 0...
+
+[1A  0%|          | 0/112 [00:00<?, ?it/s]
+[1A 90%|█████████ | 101/112 [00:00<00:00, 1005.99it/s]100%|██████████| 112/112 [00:00<00:00, 1000.27it/s]
+[2026-12-20 18:15:10] INFO task.py:420: Building contexts for mmlu_high_school_mathematics on rank 0...
+
+[1A  0%|          | 0/270 [00:00<?, ?it/s]
+[1A 37%|███▋      | 101/270 [00:00<00:00, 1000.30it/s]
+[1A 75%|███████▍  | 202/270 [00:00<00:00, 983.47it/s] 100%|██████████| 270/270 [00:00<00:00, 994.43it/s]
+[2026-12-20 18:15:10] INFO task.py:420: Building contexts for mmlu_high_school_computer_science on rank 0...
+
+[1A  0%|          | 0/100 [00:00<?, ?it/s]100%|██████████| 100/100 [00:00<00:00, 1016.24it/s]
+[2026-12-20 18:15:10] INFO task.py:420: Building contexts for mmlu_high_school_chemistry on rank 0...
+
+[1A  0%|          | 0/203 [00:00<?, ?it/s]
+[1A 51%|█████     | 103/203 [00:00<00:00, 1029.18it/s]100%|██████████| 203/203 [00:00<00:00, 1027.11it/s]
+[2026-12-20 18:15:11] INFO task.py:420: Building contexts for mmlu_college_biology on rank 0...
+
+[1A  0%|          | 0/144 [00:00<?, ?it/s]
+[1A 71%|███████   | 102/144 [00:00<00:00, 1017.09it/s]100%|██████████| 144/144 [00:00<00:00, 997.98it/s] 
+[2026-12-20 18:15:11] INFO task.py:420: Building contexts for mmlu_conceptual_physics on rank 0...
+
+[1A  0%|          | 0/235 [00:00<?, ?it/s]
+[1A 43%|████▎     | 100/235 [00:00<00:00, 998.46it/s]
+[1A 85%|████████▌ | 200/235 [00:00<00:00, 991.49it/s]100%|██████████| 235/235 [00:00<00:00, 998.91it/s]
+[2026-12-20 18:15:11] INFO task.py:420: Building contexts for mmlu_computer_security on rank 0...
+
+[1A  0%|          | 0/100 [00:00<?, ?it/s]
+[1A 99%|█████████▉| 99/100 [00:00<00:00, 988.03it/s]100%|██████████| 100/100 [00:00<00:00, 986.15it/s]
+[2026-12-20 18:15:11] INFO task.py:420: Building contexts for mmlu_abstract_algebra on rank 0...
+
+[1A  0%|          | 0/100 [00:00<?, ?it/s]100%|██████████| 100/100 [00:00<00:00, 1015.81it/s]
+[2026-12-20 18:15:11] INFO task.py:420: Building contexts for mmlu_high_school_statistics on rank 0...
+
+[1A  0%|          | 0/216 [00:00<?, ?it/s]
+[1A 47%|████▋     | 102/216 [00:00<00:00, 1013.09it/s]
+[1A 96%|█████████▌| 207/216 [00:00<00:00, 1030.02it/s]100%|██████████| 216/216 [00:00<00:00, 1024.23it/s]
+[2026-12-20 18:15:11] INFO task.py:420: Building contexts for mmlu_college_physics on rank 0...
+
+[1A  0%|          | 0/102 [00:00<?, ?it/s]
+[1A 98%|█████████▊| 100/102 [00:00<00:00, 991.53it/s]100%|██████████| 102/102 [00:00<00:00, 990.78it/s]
+[2026-12-20 18:15:11] INFO task.py:420: Building contexts for mmlu_astronomy on rank 0...
+
+[1A  0%|          | 0/152 [00:00<?, ?it/s]
+[1A 66%|██████▌   | 100/152 [00:00<00:00, 991.80it/s]100%|██████████| 152/152 [00:00<00:00, 992.66it/s]
+[2026-12-20 18:15:12] INFO task.py:420: Building contexts for mmlu_electrical_engineering on rank 0...
+
+[1A  0%|          | 0/145 [00:00<?, ?it/s]
+[1A 70%|██████▉   | 101/145 [00:00<00:00, 1006.35it/s]100%|██████████| 145/145 [00:00<00:00, 1006.43it/s]
+[2026-12-20 18:15:12] INFO task.py:420: Building contexts for mmlu_anatomy on rank 0...
+
+[1A  0%|          | 0/135 [00:00<?, ?it/s]
+[1A 76%|███████▌  | 102/135 [00:00<00:00, 1013.66it/s]
+[1A100%|██████████| 135/135 [00:00<00:00, 1009.41it/s]
+[2026-12-20 18:15:12] INFO task.py:420: Building contexts for mmlu_college_computer_science on rank 0...
+
+[1A  0%|          | 0/100 [00:00<?, ?it/s]
+[1A 99%|█████████▉| 99/100 [00:00<00:00, 989.02it/s]
+[1A100%|██████████| 100/100 [00:00<00:00, 987.27it/s]
+[2026-12-20 18:15:12] INFO task.py:420: Building contexts for mmlu_high_school_physics on rank 0...
+
+[1A  0%|          | 0/151 [00:00<?, ?it/s]
+[1A 69%|██████▉   | 104/151 [00:00<00:00, 1030.95it/s]
+[1A100%|██████████| 151/151 [00:00<00:00, 1032.67it/s]
+[2026-12-20 18:15:12] INFO task.py:420: Building contexts for mmlu_high_school_biology on rank 0...
+
+[1A  0%|          | 0/310 [00:00<?, ?it/s]
+[1A 33%|███▎      | 103/310 [00:00<00:00, 1023.66it/s]
+[1A 66%|██████▋   | 206/310 [00:00<00:00, 1023.41it/s]100%|██████████| 310/310 [00:00<00:00, 1030.07it/s]
+[2026-12-20 18:15:12] INFO task.py:420: Building contexts for mmlu_college_chemistry on rank 0...
+
+[1A  0%|          | 0/100 [00:00<?, ?it/s]100%|██████████| 100/100 [00:00<00:00, 1060.29it/s]
+[2026-12-20 18:15:13] INFO task.py:420: Building contexts for mmlu_college_mathematics on rank 0...
+
+[1A  0%|          | 0/100 [00:00<?, ?it/s]100%|██████████| 100/100 [00:00<00:00, 1031.91it/s]
+[2026-12-20 18:15:13] INFO task.py:420: Building contexts for mmlu_nutrition on rank 0...
+
+[1A  0%|          | 0/306 [00:00<?, ?it/s]
+[1A 33%|███▎      | 100/306 [00:00<00:00, 997.48it/s]
+[1A 67%|██████▋   | 205/306 [00:00<00:00, 1027.75it/s]100%|██████████| 306/306 [00:00<00:00, 1033.41it/s]
+[2026-12-20 18:15:13] INFO task.py:420: Building contexts for mmlu_virology on rank 0...
+
+[1A  0%|          | 0/166 [00:00<?, ?it/s]
+[1A 63%|██████▎   | 104/166 [00:00<00:00, 1037.68it/s]100%|██████████| 166/166 [00:00<00:00, 1049.69it/s]
+[2026-12-20 18:15:13] INFO task.py:420: Building contexts for mmlu_human_aging on rank 0...
+
+[1A  0%|          | 0/223 [00:00<?, ?it/s]
+[1A 48%|████▊     | 107/223 [00:00<00:00, 1061.23it/s]
+[1A 96%|█████████▌| 214/223 [00:00<00:00, 1032.32it/s]100%|██████████| 223/223 [00:00<00:00, 1034.29it/s]
+[2026-12-20 18:15:13] INFO task.py:420: Building contexts for mmlu_medical_genetics on rank 0...
+
+[1A  0%|          | 0/100 [00:00<?, ?it/s]100%|██████████| 100/100 [00:00<00:00, 1021.18it/s]
+[2026-12-20 18:15:13] INFO task.py:420: Building contexts for mmlu_clinical_knowledge on rank 0...
+
+[1A  0%|          | 0/265 [00:00<?, ?it/s]
+[1A 40%|███▉      | 105/265 [00:00<00:00, 1045.53it/s]
+[1A 80%|████████  | 213/265 [00:00<00:00, 1061.60it/s]
+[1A100%|██████████| 265/265 [00:00<00:00, 1056.55it/s]
+[2026-12-20 18:15:14] INFO task.py:420: Building contexts for mmlu_miscellaneous on rank 0...
+
+[1A  0%|          | 0/783 [00:00<?, ?it/s]
+[1A 13%|█▎        | 103/783 [00:00<00:00, 1028.30it/s]
+[1A 27%|██▋       | 211/783 [00:00<00:00, 1057.18it/s]
+[1A 40%|████      | 317/783 [00:00<00:00, 1025.80it/s]
+[1A 54%|█████▎    | 420/783 [00:00<00:00, 997.89it/s] 
+[1A 67%|██████▋   | 526/783 [00:00<00:00, 1018.68it/s]
+[1A 80%|████████  | 629/783 [00:00<00:00, 1021.06it/s]
+[1A 93%|█████████▎| 732/783 [00:00<00:00, 999.95it/s] 100%|██████████| 783/783 [00:00<00:00, 1002.56it/s]
+[2026-12-20 18:15:15] INFO task.py:420: Building contexts for mmlu_marketing on rank 0...
+
+[1A  0%|          | 0/234 [00:00<?, ?it/s]
+[1A 44%|████▎     | 102/234 [00:00<00:00, 1014.16it/s]
+[1A 87%|████████▋ | 204/234 [00:00<00:00, 1016.42it/s]100%|██████████| 234/234 [00:00<00:00, 1017.11it/s]
+[2026-12-20 18:15:15] INFO task.py:420: Building contexts for mmlu_management on rank 0...
+
+[1A  0%|          | 0/103 [00:00<?, ?it/s]
+[1A 97%|█████████▋| 100/103 [00:00<00:00, 997.44it/s]100%|██████████| 103/103 [00:00<00:00, 996.56it/s]
+[2026-12-20 18:15:15] INFO task.py:420: Building contexts for mmlu_college_medicine on rank 0...
+
+[1A  0%|          | 0/173 [00:00<?, ?it/s]
+[1A 61%|██████▏   | 106/173 [00:00<00:00, 1050.82it/s]100%|██████████| 173/173 [00:00<00:00, 1029.52it/s]
+[2026-12-20 18:15:15] INFO task.py:420: Building contexts for mmlu_professional_medicine on rank 0...
+
+[1A  0%|          | 0/272 [00:00<?, ?it/s]
+[1A 39%|███▊      | 105/272 [00:00<00:00, 1040.73it/s]
+[1A 77%|███████▋  | 210/272 [00:00<00:00, 1023.04it/s]100%|██████████| 272/272 [00:00<00:00, 1017.74it/s]
+[2026-12-20 18:15:15] INFO task.py:420: Building contexts for mmlu_global_facts on rank 0...
+
+[1A  0%|          | 0/100 [00:00<?, ?it/s]
+[1A 99%|█████████▉| 99/100 [00:00<00:00, 987.48it/s]100%|██████████| 100/100 [00:00<00:00, 985.30it/s]
+[2026-12-20 18:15:15] INFO task.py:420: Building contexts for mmlu_business_ethics on rank 0...
+
+[1A  0%|          | 0/100 [00:00<?, ?it/s]
+[1A100%|██████████| 100/100 [00:00<00:00, 998.21it/s]100%|██████████| 100/100 [00:00<00:00, 995.89it/s]
+[2026-12-20 18:15:16] INFO task.py:420: Building contexts for mmlu_professional_accounting on rank 0...
+
+[1A  0%|          | 0/282 [00:00<?, ?it/s]
+[1A 36%|███▌      | 102/282 [00:00<00:00, 1017.25it/s]
+[1A 72%|███████▏  | 204/282 [00:00<00:00, 1006.74it/s]100%|██████████| 282/282 [00:00<00:00, 1003.27it/s]
+[2026-12-20 18:15:16] INFO task.py:420: Building contexts for mmlu_public_relations on rank 0...
+
+[1A  0%|          | 0/110 [00:00<?, ?it/s]
+[1A 86%|████████▋ | 95/110 [00:00<00:00, 947.98it/s]100%|██████████| 110/110 [00:00<00:00, 948.76it/s]
+[2026-12-20 18:15:16] INFO task.py:420: Building contexts for mmlu_sociology on rank 0...
+
+[1A  0%|          | 0/201 [00:00<?, ?it/s]
+[1A 50%|████▉     | 100/201 [00:00<00:00, 999.16it/s]
+[1A100%|█████████▉| 200/201 [00:00<00:00, 984.95it/s]100%|██████████| 201/201 [00:00<00:00, 985.56it/s]
+[2026-12-20 18:15:16] INFO task.py:420: Building contexts for mmlu_human_sexuality on rank 0...
+
+[1A  0%|          | 0/131 [00:00<?, ?it/s]
+[1A 73%|███████▎  | 96/131 [00:00<00:00, 953.32it/s]100%|██████████| 131/131 [00:00<00:00, 964.24it/s]
+[2026-12-20 18:15:16] INFO task.py:420: Building contexts for mmlu_us_foreign_policy on rank 0...
+
+[1A  0%|          | 0/100 [00:00<?, ?it/s]100%|██████████| 100/100 [00:00<00:00, 1047.27it/s]
+[2026-12-20 18:15:16] INFO task.py:420: Building contexts for mmlu_security_studies on rank 0...
+
+[1A  0%|          | 0/245 [00:00<?, ?it/s]
+[1A 41%|████      | 101/245 [00:00<00:00, 1008.52it/s]
+[1A 82%|████████▏ | 202/245 [00:00<00:00, 992.50it/s] 100%|██████████| 245/245 [00:00<00:00, 989.02it/s]
+[2026-12-20 18:15:17] INFO task.py:420: Building contexts for mmlu_econometrics on rank 0...
+
+[1A  0%|          | 0/114 [00:00<?, ?it/s]
+[1A 85%|████████▌ | 97/114 [00:00<00:00, 963.65it/s]100%|██████████| 114/114 [00:00<00:00, 959.99it/s]
+[2026-12-20 18:15:17] INFO task.py:420: Building contexts for mmlu_high_school_geography on rank 0...
+
+[1A  0%|          | 0/198 [00:00<?, ?it/s]
+[1A 51%|█████     | 101/198 [00:00<00:00, 1002.75it/s]100%|██████████| 198/198 [00:00<00:00, 1006.62it/s]
+[2026-12-20 18:15:17] INFO task.py:420: Building contexts for mmlu_high_school_macroeconomics on rank 0...
+
+[1A  0%|          | 0/390 [00:00<?, ?it/s]
+[1A 26%|██▌       | 101/390 [00:00<00:00, 1008.23it/s]
+[1A 53%|█████▎    | 208/390 [00:00<00:00, 1040.74it/s]
+[1A 80%|████████  | 313/390 [00:00<00:00, 1028.95it/s]100%|██████████| 390/390 [00:00<00:00, 1026.09it/s]
+[2026-12-20 18:15:17] INFO task.py:420: Building contexts for mmlu_high_school_microeconomics on rank 0...
+
+[1A  0%|          | 0/238 [00:00<?, ?it/s]
+[1A 43%|████▎     | 102/238 [00:00<00:00, 1013.11it/s]
+[1A 86%|████████▌ | 204/238 [00:00<00:00, 1011.40it/s]
+[1A100%|██████████| 238/238 [00:00<00:00, 1007.46it/s]
+[2026-12-20 18:15:18] INFO task.py:420: Building contexts for mmlu_professional_psychology on rank 0...
+
+[1A  0%|          | 0/612 [00:00<?, ?it/s]
+[1A 16%|█▋        | 100/612 [00:00<00:00, 992.72it/s]
+[1A 33%|███▎      | 201/612 [00:00<00:00, 997.48it/s]
+[1A 50%|████▉     | 303/612 [00:00<00:00, 1005.22it/s]
+[1A 67%|██████▋   | 407/612 [00:00<00:00, 1016.98it/s]
+[1A 84%|████████▎ | 512/612 [00:00<00:00, 1028.26it/s]
+[1A100%|██████████| 612/612 [00:00<00:00, 1023.87it/s]
+[2026-12-20 18:15:18] INFO task.py:420: Building contexts for mmlu_high_school_psychology on rank 0...
+
+[1A  0%|          | 0/545 [00:00<?, ?it/s]
+[1A 19%|█▉        | 106/545 [00:00<00:00, 1054.64it/s]
+[1A 39%|███▉      | 212/545 [00:00<00:00, 1031.26it/s]
+[1A 58%|█████▊    | 316/545 [00:00<00:00, 1034.71it/s]
+[1A 77%|███████▋  | 420/545 [00:00<00:00, 1030.76it/s]
+[1A 96%|█████████▌| 524/545 [00:00<00:00, 1026.78it/s]100%|██████████| 545/545 [00:00<00:00, 1028.10it/s]
+[2026-12-20 18:15:19] INFO task.py:420: Building contexts for mmlu_high_school_government_and_politics on rank 0...
+
+[1A  0%|          | 0/193 [00:00<?, ?it/s]
+[1A 53%|█████▎    | 102/193 [00:00<00:00, 1014.93it/s]100%|██████████| 193/193 [00:00<00:00, 1031.84it/s]
+[2026-12-20 18:15:19] INFO task.py:420: Building contexts for mmlu_moral_disputes on rank 0...
+
+[1A  0%|          | 0/346 [00:00<?, ?it/s]
+[1A 30%|██▉       | 103/346 [00:00<00:00, 1028.94it/s]
+[1A 60%|█████▉    | 207/346 [00:00<00:00, 1033.91it/s]
+[1A 90%|████████▉ | 311/346 [00:00<00:00, 1029.98it/s]100%|██████████| 346/346 [00:00<00:00, 1026.24it/s]
+[2026-12-20 18:15:19] INFO task.py:420: Building contexts for mmlu_philosophy on rank 0...
+
+[1A  0%|          | 0/311 [00:00<?, ?it/s]
+[1A 31%|███       | 97/311 [00:00<00:00, 963.44it/s]
+[1A 64%|██████▍   | 199/311 [00:00<00:00, 993.82it/s]
+[1A 97%|█████████▋| 302/311 [00:00<00:00, 1008.87it/s]100%|██████████| 311/311 [00:00<00:00, 1000.60it/s]
+[2026-12-20 18:15:20] INFO task.py:420: Building contexts for mmlu_jurisprudence on rank 0...
+
+[1A  0%|          | 0/108 [00:00<?, ?it/s]
+[1A 91%|█████████ | 98/108 [00:00<00:00, 976.62it/s]100%|██████████| 108/108 [00:00<00:00, 974.48it/s]
+[2026-12-20 18:15:20] INFO task.py:420: Building contexts for mmlu_logical_fallacies on rank 0...
+
+[1A  0%|          | 0/163 [00:00<?, ?it/s]
+[1A 60%|██████    | 98/163 [00:00<00:00, 978.68it/s]
+[1A100%|██████████| 163/163 [00:00<00:00, 988.68it/s]
+[2026-12-20 18:15:20] INFO task.py:420: Building contexts for mmlu_high_school_us_history on rank 0...
+
+[1A  0%|          | 0/204 [00:00<?, ?it/s]
+[1A 49%|████▉     | 100/204 [00:00<00:00, 995.02it/s]100%|██████████| 204/204 [00:00<00:00, 1020.06it/s]100%|██████████| 204/204 [00:00<00:00, 1015.01it/s]
+[2026-12-20 18:15:20] INFO task.py:420: Building contexts for mmlu_prehistory on rank 0...
+
+[1A  0%|          | 0/324 [00:00<?, ?it/s]
+[1A 32%|███▏      | 103/324 [00:00<00:00, 1024.18it/s]
+[1A 64%|██████▎   | 206/324 [00:00<00:00, 1000.66it/s]
+[1A 95%|█████████▍| 307/324 [00:00<00:00, 986.40it/s] 
+[1A100%|██████████| 324/324 [00:00<00:00, 990.56it/s]
+[2026-12-20 18:15:20] INFO task.py:420: Building contexts for mmlu_high_school_world_history on rank 0...
+
+[1A  0%|          | 0/237 [00:00<?, ?it/s]
+[1A 41%|████▏     | 98/237 [00:00<00:00, 970.31it/s]
+[1A 83%|████████▎ | 196/237 [00:00<00:00, 969.71it/s]100%|██████████| 237/237 [00:00<00:00, 968.56it/s]
+[2026-12-20 18:15:21] INFO task.py:420: Building contexts for mmlu_formal_logic on rank 0...
+
+[1A  0%|          | 0/126 [00:00<?, ?it/s]
+[1A 77%|███████▋  | 97/126 [00:00<00:00, 966.57it/s]
+[1A100%|██████████| 126/126 [00:00<00:00, 966.75it/s]
+[2026-12-20 18:15:21] INFO task.py:420: Building contexts for mmlu_international_law on rank 0...
+
+[1A  0%|          | 0/121 [00:00<?, ?it/s]
+[1A 80%|████████  | 97/121 [00:00<00:00, 962.24it/s]100%|██████████| 121/121 [00:00<00:00, 961.82it/s]
+[2026-12-20 18:15:21] INFO task.py:420: Building contexts for mmlu_professional_law on rank 0...
+
+[1A  0%|          | 0/1534 [00:00<?, ?it/s]
+[1A  6%|▋         | 97/1534 [00:00<00:01, 965.04it/s]
+[1A 13%|█▎        | 197/1534 [00:00<00:01, 984.22it/s]
+[1A 19%|█▉        | 296/1534 [00:00<00:01, 983.29it/s]
+[1A 26%|██▌       | 395/1534 [00:00<00:01, 982.44it/s]
+[1A 32%|███▏      | 494/1534 [00:00<00:01, 973.32it/s]
+[1A 39%|███▊      | 592/1534 [00:00<00:00, 957.40it/s]
+[1A 45%|████▍     | 688/1534 [00:00<00:00, 954.38it/s]
+[1A 51%|█████     | 784/1534 [00:00<00:00, 953.06it/s]
+[1A 58%|█████▊    | 883/1534 [00:00<00:00, 964.15it/s]
+[1A 64%|██████▍   | 981/1534 [00:01<00:00, 967.89it/s]
+[1A 70%|███████   | 1078/1534 [00:01<00:00, 955.83it/s]
+[1A 77%|███████▋  | 1174/1534 [00:01<00:00, 943.79it/s]
+[1A 83%|████████▎ | 1270/1534 [00:01<00:00, 947.23it/s]
+[1A 89%|████████▉ | 1366/1534 [00:01<00:00, 947.94it/s]
+[1A 95%|█████████▌| 1462/1534 [00:01<00:00, 950.27it/s]
+[1A100%|██████████| 1534/1534 [00:01<00:00, 956.92it/s]
+[2026-12-20 18:15:23] INFO task.py:420: Building contexts for mmlu_high_school_european_history on rank 0...
+
+[1A  0%|          | 0/165 [00:00<?, ?it/s]
+[1A 57%|█████▋    | 94/165 [00:00<00:00, 938.94it/s]100%|██████████| 165/165 [00:00<00:00, 934.42it/s]
+[2026-12-20 18:15:23] INFO task.py:420: Building contexts for mmlu_moral_scenarios on rank 0...
+
+[1A  0%|          | 0/895 [00:00<?, ?it/s]
+[1A 11%|█         | 95/895 [00:00<00:00, 941.00it/s]
+[1A 21%|██▏       | 192/895 [00:00<00:00, 956.84it/s]
+[1A 32%|███▏      | 288/895 [00:00<00:00, 957.39it/s]
+[1A 43%|████▎     | 384/895 [00:00<00:00, 956.26it/s]
+[1A 54%|█████▎    | 481/895 [00:00<00:00, 959.75it/s]
+[1A 64%|██████▍   | 577/895 [00:00<00:00, 952.54it/s]
+[1A 75%|███████▌  | 673/895 [00:00<00:00, 953.30it/s]
+[1A 86%|████████▌ | 771/895 [00:00<00:00, 961.02it/s]
+[1A 97%|█████████▋| 868/895 [00:00<00:00, 957.73it/s]100%|██████████| 895/895 [00:00<00:00, 956.70it/s]
+[2026-12-20 18:15:24] INFO task.py:420: Building contexts for mmlu_world_religions on rank 0...
+
+[1A  0%|          | 0/171 [00:00<?, ?it/s]
+[1A 56%|█████▌    | 95/171 [00:00<00:00, 948.70it/s]100%|██████████| 171/171 [00:00<00:00, 187.92it/s]
+[2026-12-20 18:15:25] INFO evaluator.py:517: Running loglikelihood requests
+
+[1ARunning loglikelihood requests:   0%|          | 0/106905 [00:00<?, ?it/s]
+
+[1AProcessed prompts:   0%|          | 0/106905 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s][A
+
+[1A
+[1AProcessed prompts:   0%|          | 50/106905 [00:00<04:28, 398.65it/s, est. speed input: 335210.67 toks/s, output: 398.67 toks/s][A
+
+[1AProcessed prompts:   0%|          | 127/106905 [00:00<02:59, 594.68it/s, est. speed input: 403130.96 toks/s, output: 562.05 toks/s][A
+
+[1A
+[1AProcessed prompts:   0%|          | 212/106905 [00:00<02:38, 671.54it/s, est. speed input: 415578.62 toks/s, output: 628.25 toks/s][A
+
+[1AProcessed prompts:   0%|          | 302/106905 [00:01<13:37, 130.43it/s, est. speed input: 109397.56 toks/s, output: 174.15 toks/s][A
+
+[1A
+[1AProcessed prompts:   0%|          | 395/106905 [00:01<09:14, 192.12it/s, est. speed input: 127912.38 toks/s, output: 211.69 toks/s][A
+
+[1A
+[1AProcessed prompts:   0%|          | 493/106905 [00:01<06:41, 264.91it/s, est. speed input: 144061.05 toks/s, output: 246.55 toks/s][A
+
+[1A
+[1AProcessed prompts:   1%|          | 594/106905 [00:02<05:09, 343.40it/s, est. speed input: 157929.88 toks/s, output: 278.26 toks/s][A
+
+[1AProcessed prompts:   1%|          | 699/106905 [00:02<04:10, 424.35it/s, est. speed input: 170095.51 toks/s, output: 307.77 toks/s][A
+
+[1A
+[1AProcessed prompts:   1%|          | 807/106905 [00:03<11:09, 158.56it/s, est. speed input: 114729.40 toks/s, output: 212.66 toks/s][A
+
+[1AProcessed prompts:   1%|          | 918/106905 [00:03<08:11, 215.65it/s, est. speed input: 123132.26 toks/s, output: 233.35 toks/s][A
+
+[1A
+[1AProcessed prompts:   1%|          | 1032/106905 [00:04<06:13, 283.43it/s, est. speed input: 130873.34 toks/s, output: 253.22 toks/s][A
+
+[1A
+[1AProcessed prompts:   1%|          | 1150/106905 [00:04<04:54, 359.20it/s, est. speed input: 137993.14 toks/s, output: 272.37 toks/s][A
+
+[1A
+[1AProcessed prompts:   1%|          | 1271/106905 [00:04<04:00, 439.52it/s, est. speed input: 144656.87 toks/s, output: 290.95 toks/s][A
+
+[1A
+[1AProcessed prompts:   1%|▏         | 1352/106905 [00:04<03:35, 490.60it/s, est. speed input: 148589.61 toks/s, output: 302.37 toks/s][A
+
+[1AProcessed prompts:   1%|▏         | 1461/106905 [00:04<02:58, 592.22it/s, est. speed input: 154745.57 toks/s, output: 319.59 toks/s][A
+
+[1A
+[1AProcessed prompts:   1%|▏         | 1563/106905 [00:04<02:48, 624.27it/s, est. speed input: 158411.78 toks/s, output: 331.59 toks/s][A
+
+[1AProcessed prompts:   2%|▏         | 1645/106905 [00:06<10:54, 160.78it/s, est. speed input: 122581.50 toks/s, output: 259.31 toks/s][A
+
+[1AProcessed prompts:   2%|▏         | 1737/106905 [00:06<08:31, 205.80it/s, est. speed input: 125259.45 toks/s, output: 267.99 toks/s][A
+
+[1A
+[1AProcessed prompts:   2%|▏         | 1871/106905 [00:06<06:01, 290.48it/s, est. speed input: 129939.94 toks/s, output: 282.35 toks/s][A
+
+[1A
+[1AProcessed prompts:   2%|▏         | 1981/106905 [00:06<04:40, 374.69it/s, est. speed input: 133900.05 toks/s, output: 294.51 toks/s][A
+
+[1A
+[1AProcessed prompts:   2%|▏         | 2101/106905 [00:06<03:49, 455.92it/s, est. speed input: 137280.91 toks/s, output: 305.83 toks/s][A
+
+[1AProcessed prompts:   2%|▏         | 2195/106905 [00:06<03:20, 523.53it/s, est. speed input: 139899.60 toks/s, output: 314.67 toks/s][A
+
+[1A
+[1AProcessed prompts:   2%|▏         | 2338/106905 [00:07<02:44, 634.49it/s, est. speed input: 144014.64 toks/s, output: 328.46 toks/s][A
+
+[1A
+[1AProcessed prompts:   2%|▏         | 2434/106905 [00:07<02:31, 689.32it/s, est. speed input: 146447.31 toks/s, output: 336.98 toks/s][A
+
+[1A
+[1AProcessed prompts:   2%|▏         | 2531/106905 [00:07<02:20, 742.42it/s, est. speed input: 148834.98 toks/s, output: 345.45 toks/s][A
+
+[1A
+[1AProcessed prompts:   2%|▏         | 2629/106905 [00:07<02:11, 792.00it/s, est. speed input: 151175.67 toks/s, output: 353.86 toks/s][A
+
+[1AProcessed prompts:   3%|▎         | 2722/106905 [00:09<10:56, 158.64it/s, est. speed input: 124873.77 toks/s, output: 294.57 toks/s][A
+
+[1AProcessed prompts:   3%|▎         | 2829/106905 [00:09<08:14, 210.35it/s, est. speed input: 126690.56 toks/s, output: 301.45 toks/s][A
+
+[1AProcessed prompts:   3%|▎         | 2981/106905 [00:09<05:41, 304.44it/s, est. speed input: 129888.42 toks/s, output: 312.73 toks/s][A
+
+[1AProcessed prompts:   3%|▎         | 3135/106905 [00:09<04:12, 410.35it/s, est. speed input: 133034.73 toks/s, output: 324.03 toks/s][A
+
+[1AProcessed prompts:   3%|▎         | 3292/106905 [00:09<03:17, 524.28it/s, est. speed input: 136138.88 toks/s, output: 335.38 toks/s][A
+
+[1AProcessed prompts:   3%|▎         | 3398/106905 [00:09<02:52, 599.02it/s, est. speed input: 138067.15 toks/s, output: 342.65 toks/s][A
+
+[1A
+[1AProcessed prompts:   3%|▎         | 3558/106905 [00:10<02:24, 717.36it/s, est. speed input: 140999.53 toks/s, output: 353.76 toks/s][A
+
+[1AProcessed prompts:   3%|▎         | 3722/106905 [00:10<02:03, 834.99it/s, est. speed input: 143987.19 toks/s, output: 365.22 toks/s][A
+
+[1AProcessed prompts:   4%|▎         | 3888/106905 [00:10<01:51, 925.08it/s, est. speed input: 146778.75 toks/s, output: 376.34 toks/s][A
+
+[1A
+[1AProcessed prompts:   4%|▍         | 4058/106905 [00:10<01:42, 1007.84it/s, est. speed input: 149566.62 toks/s, output: 387.65 toks/s][A
+
+[1AProcessed prompts:   4%|▍         | 4174/106905 [00:10<02:13, 772.37it/s, est. speed input: 149025.27 toks/s, output: 389.02 toks/s] [A
+
+[1A
+[1AProcessed prompts:   4%|▍         | 4269/106905 [00:12<10:33, 162.02it/s, est. speed input: 125427.58 toks/s, output: 329.32 toks/s][A
+
+[1AProcessed prompts:   4%|▍         | 4404/106905 [00:13<07:51, 217.41it/s, est. speed input: 126937.01 toks/s, output: 335.98 toks/s][A
+
+[1AProcessed prompts:   4%|▍         | 4581/106905 [00:13<05:28, 311.11it/s, est. speed input: 129263.48 toks/s, output: 345.68 toks/s][A
+
+[1AProcessed prompts:   4%|▍         | 4761/106905 [00:13<04:01, 423.03it/s, est. speed input: 131617.65 toks/s, output: 355.57 toks/s][A
+
+[1A
+[1AProcessed prompts:   5%|▍         | 4943/106905 [00:13<03:05, 549.12it/s, est. speed input: 133934.73 toks/s, output: 365.50 toks/s][A
+
+[1AProcessed prompts:   5%|▍         | 5129/106905 [00:13<02:28, 684.49it/s, est. speed input: 136218.03 toks/s, output: 375.52 toks/s][A
+
+[1AProcessed prompts:   5%|▍         | 5255/106905 [00:13<02:12, 767.16it/s, est. speed input: 137591.77 toks/s, output: 381.90 toks/s][A
+
+[1AProcessed prompts:   5%|▌         | 5447/106905 [00:13<01:49, 923.62it/s, est. speed input: 139871.11 toks/s, output: 392.23 toks/s][A
+
+[1AProcessed prompts:   5%|▌         | 5578/106905 [00:14<02:17, 736.84it/s, est. speed input: 139387.02 toks/s, output: 393.59 toks/s][A
+
+[1AProcessed prompts:   5%|▌         | 5683/106905 [00:14<02:17, 736.81it/s, est. speed input: 139825.94 toks/s, output: 397.00 toks/s][A
+
+[1AProcessed prompts:   5%|▌         | 5779/106905 [00:14<02:54, 578.97it/s, est. speed input: 138696.48 toks/s, output: 395.76 toks/s][A
+
+[1AProcessed prompts:   5%|▌         | 5856/106905 [00:14<02:58, 567.41it/s, est. speed input: 138604.78 toks/s, output: 397.06 toks/s][A
+
+[1AProcessed prompts:   6%|▌         | 5926/106905 [00:14<03:03, 549.20it/s, est. speed input: 138424.31 toks/s, output: 397.95 toks/s][A
+
+[1AProcessed prompts:   6%|▌         | 5990/106905 [00:15<03:13, 521.16it/s, est. speed input: 138118.99 toks/s, output: 398.35 toks/s][A
+
+[1AProcessed prompts:   6%|▌         | 6048/106905 [00:15<03:26, 487.66it/s, est. speed input: 137714.35 toks/s, output: 398.33 toks/s][A
+
+[1AProcessed prompts:   6%|▌         | 6112/106905 [00:15<03:29, 480.03it/s, est. speed input: 137468.75 toks/s, output: 398.89 toks/s][A
+
+[1AProcessed prompts:   6%|▌         | 6180/106905 [00:15<03:30, 477.56it/s, est. speed input: 137239.25 toks/s, output: 399.56 toks/s][A
+
+[1A
+[1AProcessed prompts:   6%|▌         | 6249/106905 [00:15<03:31, 475.20it/s, est. speed input: 136999.77 toks/s, output: 400.22 toks/s][A
+
+[1AProcessed prompts:   6%|▌         | 6318/106905 [00:15<03:30, 477.52it/s, est. speed input: 136794.58 toks/s, output: 400.97 toks/s][A
+
+[1AProcessed prompts:   6%|▌         | 6388/106905 [00:15<03:29, 479.74it/s, est. speed input: 136589.03 toks/s, output: 401.74 toks/s][A
+
+[1AProcessed prompts:   6%|▌         | 6458/106905 [00:16<03:28, 481.73it/s, est. speed input: 136386.68 toks/s, output: 402.50 toks/s][A
+
+[1AProcessed prompts:   6%|▌         | 6528/106905 [00:16<03:26, 484.98it/s, est. speed input: 136199.00 toks/s, output: 403.29 toks/s][A
+
+[1AProcessed prompts:   6%|▌         | 6598/106905 [00:19<27:49, 60.07it/s, est. speed input: 112480.02 toks/s, output: 334.16 toks/s] [A
+
+[1AProcessed prompts:   6%|▋         | 6812/106905 [00:19<12:38, 131.91it/s, est. speed input: 114183.23 toks/s, output: 342.62 toks/s][A
+
+[1AProcessed prompts:   7%|▋         | 7029/106905 [00:20<07:23, 225.01it/s, est. speed input: 115870.56 toks/s, output: 351.16 toks/s][A
+
+[1AProcessed prompts:   7%|▋         | 7250/106905 [00:20<04:52, 340.71it/s, est. speed input: 117503.11 toks/s, output: 359.68 toks/s][A
+
+[1A
+[1AProcessed prompts:   7%|▋         | 7475/106905 [00:20<03:26, 481.27it/s, est. speed input: 119152.59 toks/s, output: 368.42 toks/s][A
+
+[1AProcessed prompts:   7%|▋         | 7705/106905 [00:20<02:34, 640.72it/s, est. speed input: 120764.12 toks/s, output: 377.23 toks/s][A
+
+[1A
+[1AProcessed prompts:   7%|▋         | 7940/106905 [00:20<02:01, 811.99it/s, est. speed input: 122353.48 toks/s, output: 386.14 toks/s][A
+
+[1AProcessed prompts:   8%|▊         | 8179/106905 [00:20<01:39, 991.12it/s, est. speed input: 123942.08 toks/s, output: 395.22 toks/s][A
+
+[1AProcessed prompts:   8%|▊         | 8423/106905 [00:20<01:24, 1159.53it/s, est. speed input: 125492.32 toks/s, output: 404.35 toks/s][A
+
+[1A
+[1AProcessed prompts:   8%|▊         | 8671/106905 [00:20<01:14, 1318.66it/s, est. speed input: 127039.21 toks/s, output: 413.61 toks/s][A
+
+[1AProcessed prompts:   8%|▊         | 8922/106905 [00:21<01:06, 1465.81it/s, est. speed input: 128587.60 toks/s, output: 422.97 toks/s][A
+
+[1AProcessed prompts:   9%|▊         | 9177/106905 [00:21<01:00, 1621.58it/s, est. speed input: 130178.58 toks/s, output: 432.58 toks/s][A
+
+[1AProcessed prompts:   9%|▉         | 9366/106905 [00:21<01:08, 1434.09it/s, est. speed input: 130785.01 toks/s, output: 437.82 toks/s][A
+
+[1AProcessed prompts:   9%|▉         | 9530/106905 [00:21<01:33, 1036.99it/s, est. speed input: 130411.74 toks/s, output: 439.34 toks/s][A
+
+[1AProcessed prompts:   9%|▉         | 9662/106905 [00:21<01:36, 1006.40it/s, est. speed input: 130681.79 toks/s, output: 442.46 toks/s][A
+
+[1AProcessed prompts:   9%|▉         | 9781/106905 [00:21<01:41, 954.62it/s, est. speed input: 130816.59 toks/s, output: 444.89 toks/s] [A
+
+[1AProcessed prompts:   9%|▉         | 9889/106905 [00:22<02:17, 704.30it/s, est. speed input: 129979.30 toks/s, output: 443.81 toks/s][A
+
+[1AProcessed prompts:   9%|▉         | 9976/106905 [00:22<02:23, 676.77it/s, est. speed input: 129840.23 toks/s, output: 444.75 toks/s][A
+
+[1AProcessed prompts:   9%|▉         | 10054/106905 [00:22<02:32, 635.46it/s, est. speed input: 129609.67 toks/s, output: 445.21 toks/s][A
+
+[1AProcessed prompts:   9%|▉         | 10134/106905 [00:22<02:38, 609.20it/s, est. speed input: 129411.47 toks/s, output: 445.80 toks/s][A
+
+[1AProcessed prompts:  10%|▉         | 10223/106905 [00:22<02:39, 607.42it/s, est. speed input: 129295.72 toks/s, output: 446.82 toks/s][A
+
+[1AProcessed prompts:  10%|▉         | 10312/106905 [00:23<02:40, 602.45it/s, est. speed input: 129163.58 toks/s, output: 447.75 toks/s][A
+
+[1A
+[1AProcessed prompts:  10%|▉         | 10400/106905 [00:25<17:09, 93.78it/s, est. speed input: 115068.01 toks/s, output: 400.11 toks/s] [A
+
+[1AProcessed prompts:  10%|▉         | 10668/106905 [00:26<08:08, 197.19it/s, est. speed input: 116359.61 toks/s, output: 408.31 toks/s][A
+
+[1A
+[1AProcessed prompts:  10%|█         | 10937/106905 [00:26<04:53, 327.35it/s, est. speed input: 117634.11 toks/s, output: 416.46 toks/s][A
+
+[1A
+[1AProcessed prompts:  10%|█         | 11208/106905 [00:26<03:16, 486.11it/s, est. speed input: 118912.64 toks/s, output: 424.65 toks/s][A
+
+[1AProcessed prompts:  11%|█         | 11480/106905 [00:26<02:22, 669.87it/s, est. speed input: 120182.01 toks/s, output: 432.82 toks/s][A
+
+[1AProcessed prompts:  11%|█         | 11753/106905 [00:26<01:50, 861.30it/s, est. speed input: 121392.47 toks/s, output: 440.78 toks/s][A
+
+[1AProcessed prompts:  11%|█▏        | 12027/106905 [00:26<01:28, 1070.86it/s, est. speed input: 122644.60 toks/s, output: 448.90 toks/s][A
+
+[1A
+[1AProcessed prompts:  12%|█▏        | 12303/106905 [00:26<01:14, 1263.22it/s, est. speed input: 123857.82 toks/s, output: 456.90 toks/s][A
+
+[1AProcessed prompts:  12%|█▏        | 12579/106905 [00:27<01:05, 1449.74it/s, est. speed input: 125082.90 toks/s, output: 464.93 toks/s][A
+
+[1AProcessed prompts:  12%|█▏        | 12857/106905 [00:27<01:07, 1385.14it/s, est. speed input: 125875.67 toks/s, output: 471.36 toks/s][A
+
+[1AProcessed prompts:  12%|█▏        | 13034/106905 [00:27<01:10, 1325.93it/s, est. speed input: 126310.65 toks/s, output: 475.17 toks/s][A
+
+[1AProcessed prompts:  12%|█▏        | 13193/106905 [00:27<01:34, 993.95it/s, est. speed input: 125946.47 toks/s, output: 475.74 toks/s] [A
+
+[1AProcessed prompts:  12%|█▏        | 13320/106905 [00:27<01:37, 959.77it/s, est. speed input: 126068.75 toks/s, output: 477.73 toks/s][A
+
+[1AProcessed prompts:  13%|█▎        | 13435/106905 [00:28<02:07, 730.63it/s, est. speed input: 125435.27 toks/s, output: 476.69 toks/s][A
+
+[1A
+[1AProcessed prompts:  13%|█▎        | 13527/106905 [00:28<02:12, 702.27it/s, est. speed input: 125328.12 toks/s, output: 477.37 toks/s][A
+
+[1AProcessed prompts:  13%|█▎        | 13609/106905 [00:28<02:20, 663.23it/s, est. speed input: 125163.52 toks/s, output: 477.70 toks/s][A
+
+[1AProcessed prompts:  13%|█▎        | 13695/106905 [00:28<02:27, 631.01it/s, est. speed input: 124994.78 toks/s, output: 478.06 toks/s][A
+
+[1AProcessed prompts:  13%|█▎        | 13789/106905 [00:28<02:27, 629.99it/s, est. speed input: 124915.43 toks/s, output: 478.83 toks/s][A
+
+[1AProcessed prompts:  13%|█▎        | 13883/106905 [00:28<02:28, 627.10it/s, est. speed input: 124827.78 toks/s, output: 479.57 toks/s][A
+
+[1A
+[1AProcessed prompts:  13%|█▎        | 13977/106905 [00:29<02:28, 625.67it/s, est. speed input: 124741.62 toks/s, output: 480.31 toks/s][A
+
+[1AProcessed prompts:  13%|█▎        | 14071/106905 [00:29<02:30, 615.85it/s, est. speed input: 124624.31 toks/s, output: 480.92 toks/s][A
+
+[1AProcessed prompts:  13%|█▎        | 14165/106905 [00:29<02:30, 617.19it/s, est. speed input: 124538.48 toks/s, output: 481.64 toks/s][A
+
+[1A
+[1AProcessed prompts:  13%|█▎        | 14260/106905 [00:29<02:29, 619.08it/s, est. speed input: 124455.91 toks/s, output: 482.37 toks/s][A
+
+[1AProcessed prompts:  13%|█▎        | 14354/106905 [00:29<02:32, 607.40it/s, est. speed input: 124326.42 toks/s, output: 482.91 toks/s][A
+
+[1AProcessed prompts:  14%|█▎        | 14449/106905 [00:29<02:32, 607.95it/s, est. speed input: 124227.61 toks/s, output: 483.57 toks/s][A
+
+[1AProcessed prompts:  14%|█▎        | 14544/106905 [00:30<02:29, 617.35it/s, est. speed input: 124161.42 toks/s, output: 484.34 toks/s][A
+
+[1AProcessed prompts:  14%|█▎        | 14638/106905 [00:30<02:30, 615.03it/s, est. speed input: 124065.43 toks/s, output: 484.98 toks/s][A
+
+[1AProcessed prompts:  14%|█▍        | 14734/106905 [00:30<02:28, 619.71it/s, est. speed input: 123987.30 toks/s, output: 485.71 toks/s][A
+
+[1AProcessed prompts:  14%|█▍        | 14829/106905 [00:30<02:29, 614.10it/s, est. speed input: 123880.82 toks/s, output: 486.31 toks/s][A
+
+[1AProcessed prompts:  14%|█▍        | 14924/106905 [00:30<02:28, 617.88it/s, est. speed input: 123801.43 toks/s, output: 487.01 toks/s][A
+
+[1A
+[1AProcessed prompts:  14%|█▍        | 15020/106905 [00:30<02:28, 619.35it/s, est. speed input: 123715.79 toks/s, output: 487.69 toks/s][A
+
+[1A
+[1AProcessed prompts:  14%|█▍        | 15116/106905 [00:30<02:26, 625.50it/s, est. speed input: 123646.79 toks/s, output: 488.43 toks/s][A
+
+[1AProcessed prompts:  14%|█▍        | 15211/106905 [00:31<02:27, 623.08it/s, est. speed input: 123557.50 toks/s, output: 489.06 toks/s][A
+
+[1AProcessed prompts:  14%|█▍        | 15307/106905 [00:31<02:27, 619.19it/s, est. speed input: 123459.69 toks/s, output: 489.67 toks/s][A
+
+[1AProcessed prompts:  14%|█▍        | 15404/106905 [00:31<02:27, 621.65it/s, est. speed input: 123376.98 toks/s, output: 490.35 toks/s][A
+
+[1AProcessed prompts:  14%|█▍        | 15500/106905 [00:31<02:27, 621.67it/s, est. speed input: 123290.47 toks/s, output: 490.99 toks/s][A
+
+[1AProcessed prompts:  15%|█▍        | 15597/106905 [00:31<02:26, 622.63it/s, est. speed input: 123204.07 toks/s, output: 491.65 toks/s][A
+
+[1AProcessed prompts:  15%|█▍        | 15694/106905 [00:31<02:27, 618.91it/s, est. speed input: 123104.21 toks/s, output: 492.24 toks/s][A
+
+[1AProcessed prompts:  15%|█▍        | 15791/106905 [00:32<02:25, 624.59it/s, est. speed input: 123030.40 toks/s, output: 492.93 toks/s][A
+
+[1A
+[1AProcessed prompts:  15%|█▍        | 15889/106905 [00:35<17:22, 87.27it/s, est. speed input: 111860.34 toks/s, output: 449.08 toks/s] [A
+
+[1AProcessed prompts:  15%|█▌        | 16184/106905 [00:35<07:54, 191.11it/s, est. speed input: 112819.69 toks/s, output: 455.70 toks/s][A
+
+[1A
+[1AProcessed prompts:  15%|█▌        | 16488/106905 [00:35<04:36, 326.62it/s, est. speed input: 113764.49 toks/s, output: 462.46 toks/s][A
+
+[1AProcessed prompts:  16%|█▌        | 16799/106905 [00:35<03:01, 497.18it/s, est. speed input: 114711.25 toks/s, output: 469.42 toks/s][A
+
+[1A
+[1AProcessed prompts:  16%|█▌        | 17118/106905 [00:35<02:08, 699.32it/s, est. speed input: 115634.73 toks/s, output: 476.49 toks/s][A
+
+[1AProcessed prompts:  16%|█▋        | 17445/106905 [00:36<01:36, 930.16it/s, est. speed input: 116559.65 toks/s, output: 483.75 toks/s][A
+
+[1A
+[1AProcessed prompts:  17%|█▋        | 17780/106905 [00:36<01:15, 1183.02it/s, est. speed input: 117488.54 toks/s, output: 491.22 toks/s][A
+
+[1AProcessed prompts:  17%|█▋        | 18123/106905 [00:36<01:01, 1436.92it/s, est. speed input: 118402.73 toks/s, output: 498.83 toks/s][A
+
+[1AProcessed prompts:  17%|█▋        | 18474/106905 [00:36<00:52, 1683.50it/s, est. speed input: 119313.66 toks/s, output: 506.61 toks/s][A
+
+[1AProcessed prompts:  18%|█▊        | 18833/106905 [00:36<00:48, 1831.98it/s, est. speed input: 120136.54 toks/s, output: 514.21 toks/s][A
+
+[1AProcessed prompts:  18%|█▊        | 19067/106905 [00:36<00:51, 1701.46it/s, est. speed input: 120440.63 toks/s, output: 518.19 toks/s][A
+
+[1A
+[1AProcessed prompts:  18%|█▊        | 19272/106905 [00:37<01:12, 1201.32it/s, est. speed input: 120062.90 toks/s, output: 518.91 toks/s][A
+
+[1AProcessed prompts:  18%|█▊        | 19434/106905 [00:37<01:16, 1139.54it/s, est. speed input: 120089.73 toks/s, output: 520.87 toks/s][A
+
+[1AProcessed prompts:  18%|█▊        | 19576/106905 [00:37<01:43, 845.21it/s, est. speed input: 119504.90 toks/s, output: 519.95 toks/s] [A
+
+[1AProcessed prompts:  18%|█▊        | 19693/106905 [00:37<01:47, 811.25it/s, est. speed input: 119377.76 toks/s, output: 520.72 toks/s][A
+
+[1AProcessed prompts:  19%|█▊        | 19818/106905 [00:37<01:50, 788.29it/s, est. speed input: 119261.87 toks/s, output: 521.63 toks/s][A
+
+[1AProcessed prompts:  19%|█▊        | 19944/106905 [00:38<01:52, 775.55it/s, est. speed input: 119158.21 toks/s, output: 522.60 toks/s][A
+
+[1AProcessed prompts:  19%|█▉        | 20071/106905 [00:38<01:53, 765.49it/s, est. speed input: 119051.87 toks/s, output: 523.57 toks/s][A
+
+[1A
+[1AProcessed prompts:  19%|█▉        | 20198/106905 [00:38<01:54, 754.76it/s, est. speed input: 118937.63 toks/s, output: 524.49 toks/s][A
+
+[1AProcessed prompts:  19%|█▉        | 20326/106905 [00:38<01:55, 750.81it/s, est. speed input: 118831.00 toks/s, output: 525.46 toks/s][A
+
+[1A
+[1AProcessed prompts:  19%|█▉        | 20454/106905 [00:38<01:55, 746.94it/s, est. speed input: 118721.88 toks/s, output: 526.41 toks/s][A
+
+[1AProcessed prompts:  19%|█▉        | 20583/106905 [00:39<01:55, 745.59it/s, est. speed input: 118613.08 toks/s, output: 527.37 toks/s][A
+
+[1AProcessed prompts:  19%|█▉        | 20712/106905 [00:39<01:55, 746.02it/s, est. speed input: 118508.52 toks/s, output: 528.34 toks/s][A
+
+[1AProcessed prompts:  19%|█▉        | 20842/106905 [00:39<01:55, 744.90it/s, est. speed input: 118397.53 toks/s, output: 529.29 toks/s][A
+
+[1AProcessed prompts:  20%|█▉        | 20972/106905 [00:39<01:54, 749.09it/s, est. speed input: 118299.04 toks/s, output: 530.28 toks/s][A
+
+[1AProcessed prompts:  20%|█▉        | 21102/106905 [00:39<01:55, 743.01it/s, est. speed input: 118179.93 toks/s, output: 531.18 toks/s][A
+
+[1A
+[1AProcessed prompts:  20%|█▉        | 21233/106905 [00:39<01:52, 759.38it/s, est. speed input: 118105.52 toks/s, output: 532.28 toks/s][A
+
+[1AProcessed prompts:  20%|█▉        | 21364/106905 [00:40<01:52, 758.64it/s, est. speed input: 118004.03 toks/s, output: 533.25 toks/s][A
+
+[1AProcessed prompts:  20%|██        | 21495/106905 [00:40<01:51, 762.64it/s, est. speed input: 117913.44 toks/s, output: 534.26 toks/s][A
+
+[1AProcessed prompts:  20%|██        | 21627/106905 [00:40<01:52, 760.08it/s, est. speed input: 117808.94 toks/s, output: 535.21 toks/s][A
+
+[1AProcessed prompts:  20%|██        | 21759/106905 [00:40<01:52, 756.27it/s, est. speed input: 117699.68 toks/s, output: 536.14 toks/s][A
+
+[1A
+[1AProcessed prompts:  20%|██        | 21891/106905 [00:40<01:52, 758.01it/s, est. speed input: 117601.11 toks/s, output: 537.10 toks/s][A
+
+[1AProcessed prompts:  21%|██        | 22024/106905 [00:40<01:51, 764.33it/s, est. speed input: 117511.26 toks/s, output: 538.11 toks/s][A
+
+[1AProcessed prompts:  21%|██        | 22157/106905 [00:41<01:51, 761.68it/s, est. speed input: 117406.05 toks/s, output: 539.04 toks/s][A
+
+[1A
+[1AProcessed prompts:  21%|██        | 22291/106905 [00:41<01:50, 765.84it/s, est. speed input: 117313.94 toks/s, output: 540.03 toks/s][A
+
+[1AProcessed prompts:  21%|██        | 22424/106905 [00:41<01:50, 765.29it/s, est. speed input: 117215.48 toks/s, output: 540.97 toks/s][A
+
+[1A
+[1AProcessed prompts:  21%|██        | 22558/106905 [00:41<01:50, 765.91it/s, est. speed input: 117116.50 toks/s, output: 541.92 toks/s][A
+
+[1AProcessed prompts:  21%|██        | 22693/106905 [00:41<01:49, 769.20it/s, est. speed input: 117023.60 toks/s, output: 542.89 toks/s][A
+
+[1AProcessed prompts:  21%|██▏       | 22827/106905 [00:41<01:49, 766.49it/s, est. speed input: 116921.72 toks/s, output: 543.81 toks/s][A
+
+[1AProcessed prompts:  21%|██▏       | 22961/106905 [00:42<01:49, 765.69it/s, est. speed input: 116822.89 toks/s, output: 544.72 toks/s][A
+
+[1AProcessed prompts:  22%|██▏       | 23096/106905 [00:42<01:50, 756.86it/s, est. speed input: 116705.17 toks/s, output: 545.56 toks/s][A
+
+[1AProcessed prompts:  22%|██▏       | 23231/106905 [00:42<01:49, 762.65it/s, est. speed input: 116612.09 toks/s, output: 546.50 toks/s][A
+
+[1AProcessed prompts:  22%|██▏       | 23367/106905 [00:42<01:50, 757.57it/s, est. speed input: 116499.63 toks/s, output: 547.35 toks/s][A
+
+[1AProcessed prompts:  22%|██▏       | 23502/106905 [00:42<01:48, 765.66it/s, est. speed input: 116413.46 toks/s, output: 548.31 toks/s][A
+
+[1AProcessed prompts:  22%|██▏       | 23638/106905 [00:43<01:48, 765.84it/s, est. speed input: 116313.80 toks/s, output: 549.20 toks/s][A
+
+[1AProcessed prompts:  22%|██▏       | 23775/106905 [00:43<01:48, 763.91it/s, est. speed input: 116208.74 toks/s, output: 550.08 toks/s][A
+
+[1AProcessed prompts:  22%|██▏       | 23911/106905 [00:43<01:48, 767.89it/s, est. speed input: 116116.29 toks/s, output: 551.00 toks/s][A
+
+[1A
+[1AProcessed prompts:  22%|██▏       | 24048/106905 [00:43<01:47, 773.63it/s, est. speed input: 116029.84 toks/s, output: 551.94 toks/s][A
+
+[1AProcessed prompts:  23%|██▎       | 24184/106905 [00:43<01:47, 768.30it/s, est. speed input: 115925.82 toks/s, output: 552.78 toks/s][A
+
+[1AProcessed prompts:  23%|██▎       | 24322/106905 [00:43<01:47, 767.13it/s, est. speed input: 115823.41 toks/s, output: 553.65 toks/s][A
+
+[1A
+[1AProcessed prompts:  23%|██▎       | 24460/106905 [00:44<01:47, 765.12it/s, est. speed input: 115719.23 toks/s, output: 554.50 toks/s][A
+
+[1A
+[1AProcessed prompts:  23%|██▎       | 24597/106905 [00:48<13:07, 104.47it/s, est. speed input: 106536.29 toks/s, output: 511.72 toks/s][A
+
+[1AProcessed prompts:  23%|██▎       | 25012/106905 [00:48<05:56, 229.84it/s, est. speed input: 107257.77 toks/s, output: 518.89 toks/s][A
+
+[1AProcessed prompts:  24%|██▍       | 25428/106905 [00:48<03:28, 391.62it/s, est. speed input: 107967.65 toks/s, output: 526.02 toks/s][A
+
+[1A
+[1AProcessed prompts:  24%|██▍       | 25847/106905 [00:48<02:16, 593.63it/s, est. speed input: 108670.47 toks/s, output: 533.14 toks/s][A
+
+[1A
+[1AProcessed prompts:  25%|██▍       | 26267/106905 [00:48<01:36, 833.06it/s, est. speed input: 109364.93 toks/s, output: 540.23 toks/s][A
+
+[1AProcessed prompts:  25%|██▍       | 26689/106905 [00:48<01:12, 1104.33it/s, est. speed input: 110056.23 toks/s, output: 547.33 toks/s][A
+
+[1A
+[1AProcessed prompts:  25%|██▌       | 27113/106905 [00:48<00:56, 1405.95it/s, est. speed input: 110762.99 toks/s, output: 554.51 toks/s][A
+
+[1AProcessed prompts:  26%|██▌       | 27539/106905 [00:49<00:45, 1725.53it/s, est. speed input: 111476.96 toks/s, output: 561.75 toks/s][A
+
+[1AProcessed prompts:  26%|██▌       | 27833/106905 [00:49<00:55, 1413.16it/s, est. speed input: 111422.55 toks/s, output: 563.99 toks/s][A
+
+[1AProcessed prompts:  26%|██▋       | 28066/106905 [00:49<00:56, 1394.83it/s, est. speed input: 111569.81 toks/s, output: 566.70 toks/s][A
+
+[1A
+[1AProcessed prompts:  26%|██▋       | 28269/106905 [00:49<01:13, 1067.91it/s, est. speed input: 111234.22 toks/s, output: 566.70 toks/s][A
+
+[1AProcessed prompts:  27%|██▋       | 28428/106905 [00:50<01:15, 1038.44it/s, est. speed input: 111216.18 toks/s, output: 567.94 toks/s][A
+
+[1A
+[1AProcessed prompts:  27%|██▋       | 28568/106905 [00:50<01:19, 983.60it/s, est. speed input: 111149.18 toks/s, output: 568.77 toks/s] [A
+
+[1AProcessed prompts:  27%|██▋       | 28690/106905 [00:50<01:26, 908.14it/s, est. speed input: 111034.34 toks/s, output: 569.19 toks/s][A
+
+[1A
+[1AProcessed prompts:  27%|██▋       | 28828/106905 [00:50<01:28, 879.17it/s, est. speed input: 110965.77 toks/s, output: 569.97 toks/s][A
+
+[1A
+[1AProcessed prompts:  27%|██▋       | 28971/106905 [00:50<01:30, 865.28it/s, est. speed input: 110909.45 toks/s, output: 570.85 toks/s][A
+
+[1AProcessed prompts:  27%|██▋       | 29116/106905 [00:50<01:31, 853.80it/s, est. speed input: 110848.77 toks/s, output: 571.72 toks/s][A
+
+[1AProcessed prompts:  27%|██▋       | 29261/106905 [00:51<01:30, 858.20it/s, est. speed input: 110807.72 toks/s, output: 572.70 toks/s][A
+
+[1AProcessed prompts:  28%|██▊       | 29406/106905 [00:51<01:30, 853.02it/s, est. speed input: 110754.39 toks/s, output: 573.60 toks/s][A
+
+[1AProcessed prompts:  28%|██▊       | 29551/106905 [00:51<01:33, 829.36it/s, est. speed input: 110671.04 toks/s, output: 574.33 toks/s][A
+
+[1AProcessed prompts:  28%|██▊       | 29696/106905 [00:51<01:32, 837.82it/s, est. speed input: 110626.51 toks/s, output: 575.27 toks/s][A
+
+[1A
+[1AProcessed prompts:  28%|██▊       | 29842/106905 [00:51<01:31, 839.08it/s, est. speed input: 110574.07 toks/s, output: 576.16 toks/s][A
+
+[1AProcessed prompts:  28%|██▊       | 29988/106905 [00:51<01:32, 835.99it/s, est. speed input: 110513.90 toks/s, output: 577.01 toks/s][A
+
+[1A
+[1AProcessed prompts:  28%|██▊       | 30134/106905 [00:52<01:31, 842.10it/s, est. speed input: 110466.36 toks/s, output: 577.93 toks/s][A
+
+[1AProcessed prompts:  28%|██▊       | 30280/106905 [00:52<01:31, 838.03it/s, est. speed input: 110406.87 toks/s, output: 578.77 toks/s][A
+
+[1AProcessed prompts:  28%|██▊       | 30427/106905 [00:52<01:31, 834.67it/s, est. speed input: 110346.68 toks/s, output: 579.61 toks/s][A
+
+[1AProcessed prompts:  29%|██▊       | 30573/106905 [00:52<01:30, 838.94it/s, est. speed input: 110296.86 toks/s, output: 580.49 toks/s][A
+
+[1AProcessed prompts:  29%|██▊       | 30720/106905 [00:52<01:30, 841.00it/s, est. speed input: 110243.87 toks/s, output: 581.37 toks/s][A
+
+[1AProcessed prompts:  29%|██▉       | 30868/106905 [00:53<01:30, 841.12it/s, est. speed input: 110187.98 toks/s, output: 582.23 toks/s][A
+
+[1AProcessed prompts:  29%|██▉       | 31015/106905 [00:53<01:30, 840.69it/s, est. speed input: 110132.10 toks/s, output: 583.08 toks/s][A
+
+[1AProcessed prompts:  29%|██▉       | 31163/106905 [00:53<01:29, 850.79it/s, est. speed input: 110090.91 toks/s, output: 584.00 toks/s][A
+
+[1AProcessed prompts:  29%|██▉       | 31311/106905 [00:53<01:30, 837.14it/s, est. speed input: 110020.69 toks/s, output: 584.77 toks/s][A
+
+[1AProcessed prompts:  29%|██▉       | 31459/106905 [00:53<01:29, 844.14it/s, est. speed input: 109973.05 toks/s, output: 585.65 toks/s][A
+
+[1AProcessed prompts:  30%|██▉       | 31608/106905 [00:53<01:29, 840.98it/s, est. speed input: 109912.50 toks/s, output: 586.47 toks/s][A
+
+[1A
+[1AProcessed prompts:  30%|██▉       | 31757/106905 [00:54<01:28, 844.90it/s, est. speed input: 109861.01 toks/s, output: 587.34 toks/s][A
+
+[1AProcessed prompts:  30%|██▉       | 31906/106905 [00:54<01:29, 839.62it/s, est. speed input: 109798.54 toks/s, output: 588.13 toks/s][A
+
+[1AProcessed prompts:  30%|██▉       | 32055/106905 [00:54<01:28, 849.16it/s, est. speed input: 109755.04 toks/s, output: 589.02 toks/s][A
+
+[1AProcessed prompts:  30%|███       | 32204/106905 [00:54<01:27, 852.21it/s, est. speed input: 109706.40 toks/s, output: 589.88 toks/s][A
+
+[1AProcessed prompts:  30%|███       | 32354/106905 [00:54<01:28, 839.52it/s, est. speed input: 109634.71 toks/s, output: 590.63 toks/s][A
+
+[1AProcessed prompts:  30%|███       | 32504/106905 [00:54<01:28, 842.40it/s, est. speed input: 109579.84 toks/s, output: 591.46 toks/s][A
+
+[1AProcessed prompts:  31%|███       | 32655/106905 [00:55<01:27, 849.75it/s, est. speed input: 109532.27 toks/s, output: 592.33 toks/s][A
+
+[1AProcessed prompts:  31%|███       | 32805/106905 [00:55<01:27, 847.42it/s, est. speed input: 109475.09 toks/s, output: 593.14 toks/s][A
+
+[1AProcessed prompts:  31%|███       | 32955/106905 [00:55<01:26, 855.61it/s, est. speed input: 109431.65 toks/s, output: 594.01 toks/s][A
+
+[1A
+[1AProcessed prompts:  31%|███       | 33106/106905 [00:55<01:26, 855.63it/s, est. speed input: 109379.02 toks/s, output: 594.84 toks/s][A
+
+[1AProcessed prompts:  31%|███       | 33258/106905 [00:55<01:25, 862.16it/s, est. speed input: 109333.73 toks/s, output: 595.72 toks/s][A
+
+[1AProcessed prompts:  31%|███▏      | 33410/106905 [00:56<01:25, 857.65it/s, est. speed input: 109276.67 toks/s, output: 596.52 toks/s][A
+
+[1AProcessed prompts:  31%|███▏      | 33561/106905 [00:56<01:26, 849.11it/s, est. speed input: 109213.02 toks/s, output: 597.28 toks/s][A
+
+[1A
+[1AProcessed prompts:  32%|███▏      | 33713/106905 [00:56<01:25, 855.13it/s, est. speed input: 109165.51 toks/s, output: 598.12 toks/s][A
+
+[1AProcessed prompts:  32%|███▏      | 33865/106905 [00:56<01:25, 858.89it/s, est. speed input: 109117.66 toks/s, output: 598.96 toks/s][A
+
+[1AProcessed prompts:  32%|███▏      | 34018/106905 [00:56<01:25, 854.96it/s, est. speed input: 109058.59 toks/s, output: 599.74 toks/s][A
+
+[1A
+[1AProcessed prompts:  32%|███▏      | 34171/106905 [00:56<01:24, 861.82it/s, est. speed input: 109012.36 toks/s, output: 600.60 toks/s][A
+
+[1AProcessed prompts:  32%|███▏      | 34324/106905 [00:57<01:24, 858.56it/s, est. speed input: 108955.84 toks/s, output: 601.39 toks/s][A
+
+[1AProcessed prompts:  32%|███▏      | 34477/106905 [00:57<01:23, 868.18it/s, est. speed input: 108915.13 toks/s, output: 602.26 toks/s][A
+
+[1AProcessed prompts:  32%|███▏      | 34630/106905 [00:57<01:22, 873.72it/s, est. speed input: 108873.01 toks/s, output: 603.11 toks/s][A
+
+[1AProcessed prompts:  33%|███▎      | 34784/106905 [00:57<01:21, 880.11it/s, est. speed input: 108832.65 toks/s, output: 603.98 toks/s][A
+
+[1AProcessed prompts:  33%|███▎      | 34939/106905 [00:57<01:21, 881.81it/s, est. speed input: 108787.39 toks/s, output: 604.84 toks/s][A
+
+[1AProcessed prompts:  33%|███▎      | 35093/106905 [00:57<01:21, 881.56it/s, est. speed input: 108740.92 toks/s, output: 605.67 toks/s][A
+
+[1AProcessed prompts:  33%|███▎      | 35248/106905 [00:58<01:20, 885.11it/s, est. speed input: 108699.06 toks/s, output: 606.53 toks/s][A
+
+[1AProcessed prompts:  33%|███▎      | 35402/106905 [00:58<01:20, 888.52it/s, est. speed input: 108658.75 toks/s, output: 607.38 toks/s][A
+
+[1AProcessed prompts:  33%|███▎      | 35557/106905 [00:58<01:19, 895.19it/s, est. speed input: 108623.57 toks/s, output: 608.27 toks/s][A
+
+[1A
+[1AProcessed prompts:  33%|███▎      | 35713/106905 [00:58<01:20, 888.01it/s, est. speed input: 108571.58 toks/s, output: 609.07 toks/s][A
+
+[1AProcessed prompts:  34%|███▎      | 35869/106905 [00:58<01:18, 900.17it/s, est. speed input: 108540.31 toks/s, output: 609.99 toks/s][A
+
+[1AProcessed prompts:  34%|███▎      | 36025/106905 [00:58<01:19, 895.36it/s, est. speed input: 108493.42 toks/s, output: 610.81 toks/s][A
+
+[1AProcessed prompts:  34%|███▍      | 36181/106905 [00:59<01:18, 903.63it/s, est. speed input: 108460.49 toks/s, output: 611.70 toks/s][A
+
+[1AProcessed prompts:  34%|███▍      | 36337/106905 [00:59<01:18, 901.22it/s, est. speed input: 108418.15 toks/s, output: 612.53 toks/s][A
+
+[1AProcessed prompts:  34%|███▍      | 36493/106905 [00:59<01:17, 903.43it/s, est. speed input: 108380.37 toks/s, output: 613.39 toks/s][A
+
+[1AProcessed prompts:  34%|███▍      | 36651/106905 [00:59<01:17, 903.53it/s, est. speed input: 108338.20 toks/s, output: 614.24 toks/s][A
+
+[1AProcessed prompts:  34%|███▍      | 36808/106905 [00:59<01:17, 903.97it/s, est. speed input: 108296.99 toks/s, output: 615.08 toks/s][A
+
+[1AProcessed prompts:  35%|███▍      | 36966/106905 [01:00<01:17, 902.25it/s, est. speed input: 108253.41 toks/s, output: 615.91 toks/s][A
+
+[1AProcessed prompts:  35%|███▍      | 37123/106905 [01:04<11:36, 100.12it/s, est. speed input: 100455.45 toks/s, output: 572.53 toks/s][A
+
+[1A
+[1AProcessed prompts:  35%|███▌      | 37516/106905 [01:04<05:43, 202.00it/s, est. speed input: 100927.21 toks/s, output: 577.70 toks/s][A
+
+[1AProcessed prompts:  35%|███▌      | 37761/106905 [01:05<04:03, 284.29it/s, est. speed input: 101160.01 toks/s, output: 580.58 toks/s][A
+
+[1A
+[1AProcessed prompts:  36%|███▌      | 38235/106905 [01:05<02:18, 495.39it/s, est. speed input: 101688.64 toks/s, output: 586.59 toks/s][A
+
+[1A
+[1AProcessed prompts:  36%|███▌      | 38716/106905 [01:05<01:30, 754.23it/s, est. speed input: 102216.02 toks/s, output: 592.66 toks/s][A
+
+[1A
+[1AProcessed prompts:  37%|███▋      | 39037/106905 [01:05<01:10, 957.22it/s, est. speed input: 102559.47 toks/s, output: 596.65 toks/s][A
+
+[1A
+[1AProcessed prompts:  37%|███▋      | 39522/106905 [01:05<00:51, 1307.30it/s, est. speed input: 103083.99 toks/s, output: 602.73 toks/s][A
+
+[1AProcessed prompts:  37%|███▋      | 39854/106905 [01:05<00:42, 1561.06it/s, est. speed input: 103437.58 toks/s, output: 606.87 toks/s][A
+
+[1AProcessed prompts:  38%|███▊      | 40333/106905 [01:05<00:34, 1922.26it/s, est. speed input: 103944.91 toks/s, output: 612.81 toks/s][A
+
+[1A
+[1AProcessed prompts:  38%|███▊      | 40824/106905 [01:05<00:28, 2282.09it/s, est. speed input: 104472.04 toks/s, output: 618.98 toks/s][A
+
+[1AProcessed prompts:  39%|███▊      | 41316/106905 [01:06<00:25, 2590.17it/s, est. speed input: 104997.82 toks/s, output: 625.13 toks/s][A
+
+[1AProcessed prompts:  39%|███▉      | 41813/106905 [01:06<00:23, 2829.00it/s, est. speed input: 105516.28 toks/s, output: 631.30 toks/s][A
+
+[1AProcessed prompts:  40%|███▉      | 42310/106905 [01:06<00:21, 3042.72it/s, est. speed input: 106039.31 toks/s, output: 637.49 toks/s][A
+
+[1AProcessed prompts:  40%|████      | 42812/106905 [01:06<00:19, 3240.43it/s, est. speed input: 106567.37 toks/s, output: 643.76 toks/s][A
+
+[1AProcessed prompts:  40%|████      | 43169/106905 [01:06<00:27, 2346.36it/s, est. speed input: 106637.43 toks/s, output: 646.37 toks/s][A
+
+[1AProcessed prompts:  41%|████      | 43457/106905 [01:06<00:29, 2139.15it/s, est. speed input: 106773.44 toks/s, output: 648.96 toks/s][A
+
+[1AProcessed prompts:  41%|████      | 43707/106905 [01:07<00:42, 1488.45it/s, est. speed input: 106566.65 toks/s, output: 649.22 toks/s][A
+
+[1AProcessed prompts:  41%|████      | 43903/106905 [01:07<00:45, 1382.72it/s, est. speed input: 106557.67 toks/s, output: 650.36 toks/s][A
+
+[1AProcessed prompts:  41%|████      | 44073/106905 [01:07<00:49, 1278.92it/s, est. speed input: 106526.04 toks/s, output: 651.19 toks/s][A
+
+[1AProcessed prompts:  41%|████▏     | 44221/106905 [01:07<00:54, 1146.62it/s, est. speed input: 106447.18 toks/s, output: 651.60 toks/s][A
+
+[1AProcessed prompts:  41%|████▏     | 44349/106905 [01:08<01:00, 1026.88it/s, est. speed input: 106347.35 toks/s, output: 651.76 toks/s][A
+
+[1A
+[1AProcessed prompts:  42%|████▏     | 44499/106905 [01:08<01:04, 968.13it/s, est. speed input: 106274.09 toks/s, output: 652.22 toks/s] [A
+
+[1A
+[1AProcessed prompts:  42%|████▏     | 44670/106905 [01:08<01:04, 959.60it/s, est. speed input: 106231.08 toks/s, output: 652.98 toks/s][A
+
+[1A
+[1AProcessed prompts:  42%|████▏     | 44840/106905 [01:08<01:05, 952.93it/s, est. speed input: 106187.94 toks/s, output: 653.73 toks/s][A
+
+[1AProcessed prompts:  42%|████▏     | 45011/106905 [01:08<01:04, 957.01it/s, est. speed input: 106153.61 toks/s, output: 654.54 toks/s][A
+
+[1A
+[1AProcessed prompts:  42%|████▏     | 45182/106905 [01:08<01:05, 944.31it/s, est. speed input: 106104.05 toks/s, output: 655.24 toks/s][A
+
+[1A
+[1AProcessed prompts:  42%|████▏     | 45354/106905 [01:09<01:04, 947.89it/s, est. speed input: 106065.21 toks/s, output: 656.03 toks/s][A
+
+[1AProcessed prompts:  43%|████▎     | 45526/106905 [01:09<01:04, 951.19it/s, est. speed input: 106026.51 toks/s, output: 656.81 toks/s][A
+
+[1A
+[1AProcessed prompts:  43%|████▎     | 45699/106905 [01:09<01:04, 942.36it/s, est. speed input: 105976.85 toks/s, output: 657.53 toks/s][A
+
+[1AProcessed prompts:  43%|████▎     | 45871/106905 [01:09<01:04, 942.26it/s, est. speed input: 105933.66 toks/s, output: 658.27 toks/s][A
+
+[1A
+[1AProcessed prompts:  43%|████▎     | 46044/106905 [01:09<01:05, 928.09it/s, est. speed input: 105876.36 toks/s, output: 658.93 toks/s][A
+
+[1AProcessed prompts:  43%|████▎     | 46216/106905 [01:10<01:04, 938.18it/s, est. speed input: 105839.59 toks/s, output: 659.70 toks/s][A
+
+[1AProcessed prompts:  43%|████▎     | 46389/106905 [01:10<01:04, 937.58it/s, est. speed input: 105793.87 toks/s, output: 660.43 toks/s][A
+
+[1AProcessed prompts:  44%|████▎     | 46564/106905 [01:10<01:04, 937.43it/s, est. speed input: 105746.92 toks/s, output: 661.17 toks/s][A
+
+[1A
+[1AProcessed prompts:  44%|████▎     | 46738/106905 [01:10<01:03, 945.20it/s, est. speed input: 105708.16 toks/s, output: 661.94 toks/s][A
+
+[1AProcessed prompts:  44%|████▍     | 46912/106905 [01:10<01:03, 948.99it/s, est. speed input: 105667.99 toks/s, output: 662.70 toks/s][A
+
+[1AProcessed prompts:  44%|████▍     | 47087/106905 [01:10<01:03, 939.56it/s, est. speed input: 105616.07 toks/s, output: 663.39 toks/s][A
+
+[1AProcessed prompts:  44%|████▍     | 47261/106905 [01:11<01:02, 947.00it/s, est. speed input: 105578.25 toks/s, output: 664.15 toks/s][A
+
+[1AProcessed prompts:  44%|████▍     | 47436/106905 [01:11<01:02, 949.55it/s, est. speed input: 105536.93 toks/s, output: 664.90 toks/s][A
+
+[1A
+[1AProcessed prompts:  45%|████▍     | 47612/106905 [01:11<01:02, 948.18it/s, est. speed input: 105490.97 toks/s, output: 665.63 toks/s][A
+
+[1A
+[1AProcessed prompts:  45%|████▍     | 47788/106905 [01:11<01:02, 945.56it/s, est. speed input: 105443.66 toks/s, output: 666.34 toks/s][A
+
+[1AProcessed prompts:  45%|████▍     | 47964/106905 [01:11<01:02, 945.53it/s, est. speed input: 105398.31 toks/s, output: 667.06 toks/s][A
+
+[1A
+[1AProcessed prompts:  45%|████▌     | 48140/106905 [01:12<01:02, 935.92it/s, est. speed input: 105343.93 toks/s, output: 667.72 toks/s][A
+
+[1AProcessed prompts:  45%|████▌     | 48317/106905 [01:12<01:01, 948.80it/s, est. speed input: 105308.43 toks/s, output: 668.51 toks/s][A
+
+[1A
+[1AProcessed prompts:  45%|████▌     | 48493/106905 [01:12<01:01, 948.37it/s, est. speed input: 105264.30 toks/s, output: 669.22 toks/s][A
+
+[1AProcessed prompts:  46%|████▌     | 48671/106905 [01:12<01:01, 952.40it/s, est. speed input: 105221.56 toks/s, output: 669.97 toks/s][A
+
+[1A
+[1AProcessed prompts:  46%|████▌     | 48849/106905 [01:12<01:01, 946.51it/s, est. speed input: 105170.83 toks/s, output: 670.65 toks/s][A
+
+[1A
+[1AProcessed prompts:  46%|████▌     | 49027/106905 [01:13<01:00, 952.26it/s, est. speed input: 105129.66 toks/s, output: 671.40 toks/s][A
+
+[1AProcessed prompts:  46%|████▌     | 49205/106905 [01:13<01:00, 947.92it/s, est. speed input: 105080.83 toks/s, output: 672.09 toks/s][A
+
+[1AProcessed prompts:  46%|████▌     | 49383/106905 [01:13<01:00, 954.28it/s, est. speed input: 105041.08 toks/s, output: 672.83 toks/s][A
+
+[1AProcessed prompts:  46%|████▋     | 49561/106905 [01:13<01:00, 955.22it/s, est. speed input: 104998.22 toks/s, output: 673.55 toks/s][A
+
+[1AProcessed prompts:  47%|████▋     | 49741/106905 [01:13<00:59, 963.34it/s, est. speed input: 104960.40 toks/s, output: 674.32 toks/s][A
+
+[1AProcessed prompts:  47%|████▋     | 49921/106905 [01:13<00:59, 955.49it/s, est. speed input: 104909.48 toks/s, output: 675.00 toks/s][A
+
+[1AProcessed prompts:  47%|████▋     | 50101/106905 [01:14<00:58, 963.17it/s, est. speed input: 104870.89 toks/s, output: 675.76 toks/s][A
+
+[1AProcessed prompts:  47%|████▋     | 50281/106905 [01:14<00:59, 958.61it/s, est. speed input: 104823.42 toks/s, output: 676.46 toks/s][A
+
+[1AProcessed prompts:  47%|████▋     | 50461/106905 [01:14<00:58, 960.55it/s, est. speed input: 104780.88 toks/s, output: 677.18 toks/s][A
+
+[1AProcessed prompts:  47%|████▋     | 50641/106905 [01:14<00:57, 971.73it/s, est. speed input: 104747.36 toks/s, output: 677.96 toks/s][A
+
+[1AProcessed prompts:  48%|████▊     | 50823/106905 [01:14<00:58, 965.14it/s, est. speed input: 104698.22 toks/s, output: 678.65 toks/s][A
+
+[1AProcessed prompts:  48%|████▊     | 51005/106905 [01:15<00:58, 962.12it/s, est. speed input: 104650.69 toks/s, output: 679.36 toks/s][A
+
+[1AProcessed prompts:  48%|████▊     | 51187/106905 [01:15<00:58, 960.14it/s, est. speed input: 104603.49 toks/s, output: 680.05 toks/s][A
+
+[1A
+[1AProcessed prompts:  48%|████▊     | 51369/106905 [01:15<00:58, 956.39it/s, est. speed input: 104554.37 toks/s, output: 680.74 toks/s][A
+
+[1AProcessed prompts:  48%|████▊     | 51551/106905 [01:15<00:57, 965.33it/s, est. speed input: 104515.99 toks/s, output: 681.48 toks/s][A
+
+[1AProcessed prompts:  48%|████▊     | 51733/106905 [01:15<00:57, 954.88it/s, est. speed input: 104462.68 toks/s, output: 682.13 toks/s][A
+
+[1A
+[1AProcessed prompts:  49%|████▊     | 51917/106905 [01:16<00:56, 973.09it/s, est. speed input: 104430.39 toks/s, output: 682.92 toks/s][A
+
+[1AProcessed prompts:  49%|████▊     | 52101/106905 [01:16<00:56, 978.15it/s, est. speed input: 104390.61 toks/s, output: 683.67 toks/s][A
+
+[1AProcessed prompts:  49%|████▉     | 52285/106905 [01:16<00:56, 973.83it/s, est. speed input: 104344.15 toks/s, output: 684.37 toks/s][A
+
+[1AProcessed prompts:  49%|████▉     | 52469/106905 [01:16<00:55, 977.91it/s, est. speed input: 104304.10 toks/s, output: 685.11 toks/s][A
+
+[1AProcessed prompts:  49%|████▉     | 52653/106905 [01:16<00:55, 985.20it/s, est. speed input: 104268.06 toks/s, output: 685.87 toks/s][A
+
+[1AProcessed prompts:  49%|████▉     | 52837/106905 [01:16<00:54, 985.67it/s, est. speed input: 104228.21 toks/s, output: 686.60 toks/s][A
+
+[1A
+[1AProcessed prompts:  50%|████▉     | 53022/106905 [01:17<00:55, 978.18it/s, est. speed input: 104180.22 toks/s, output: 687.28 toks/s][A
+
+[1AProcessed prompts:  50%|████▉     | 53209/106905 [01:17<00:54, 984.64it/s, est. speed input: 104141.04 toks/s, output: 688.04 toks/s][A
+
+[1AProcessed prompts:  50%|████▉     | 53395/106905 [01:17<00:54, 976.84it/s, est. speed input: 104091.69 toks/s, output: 688.72 toks/s][A
+
+[1AProcessed prompts:  50%|█████     | 53581/106905 [01:17<00:54, 976.57it/s, est. speed input: 104047.04 toks/s, output: 689.42 toks/s][A
+
+[1AProcessed prompts:  50%|█████     | 53767/106905 [01:17<00:54, 982.67it/s, est. speed input: 104008.02 toks/s, output: 690.16 toks/s][A
+
+[1AProcessed prompts:  50%|█████     | 53953/106905 [01:18<00:53, 983.73it/s, est. speed input: 103966.43 toks/s, output: 690.87 toks/s][A
+
+[1AProcessed prompts:  51%|█████     | 54141/106905 [01:18<00:53, 983.81it/s, est. speed input: 103922.74 toks/s, output: 691.59 toks/s][A
+
+[1A
+[1AProcessed prompts:  51%|█████     | 54329/106905 [01:18<00:53, 986.08it/s, est. speed input: 103880.04 toks/s, output: 692.31 toks/s][A
+
+[1A
+[1AProcessed prompts:  51%|█████     | 54517/106905 [01:18<00:53, 981.70it/s, est. speed input: 103832.46 toks/s, output: 693.00 toks/s][A
+
+[1AProcessed prompts:  51%|█████     | 54706/106905 [01:18<00:52, 986.45it/s, est. speed input: 103791.52 toks/s, output: 693.73 toks/s][A
+
+[1A
+[1AProcessed prompts:  51%|█████▏    | 54894/106905 [01:19<00:52, 991.43it/s, est. speed input: 103752.37 toks/s, output: 694.47 toks/s][A
+
+[1A
+[1AProcessed prompts:  52%|█████▏    | 55082/106905 [01:19<00:52, 977.90it/s, est. speed input: 103699.06 toks/s, output: 695.10 toks/s][A
+
+[1A
+[1AProcessed prompts:  52%|█████▏    | 55272/106905 [01:19<00:52, 976.34it/s, est. speed input: 103650.56 toks/s, output: 695.78 toks/s][A
+
+[1A
+[1AProcessed prompts:  52%|█████▏    | 55463/106905 [01:24<07:49, 109.47it/s, est. speed input: 97347.37 toks/s, output: 654.42 toks/s] [A
+
+[1AProcessed prompts:  52%|█████▏    | 55987/106905 [01:24<03:37, 233.58it/s, est. speed input: 97763.69 toks/s, output: 659.83 toks/s][A
+
+[1A
+[1AProcessed prompts:  53%|█████▎    | 56418/106905 [01:24<02:18, 363.94it/s, est. speed input: 98026.73 toks/s, output: 663.75 toks/s][A
+
+[1AProcessed prompts:  53%|█████▎    | 56996/106905 [01:25<01:23, 594.71it/s, est. speed input: 98435.97 toks/s, output: 669.40 toks/s][A
+
+[1A
+[1AProcessed prompts:  54%|█████▍    | 57580/106905 [01:25<00:55, 883.84it/s, est. speed input: 98851.45 toks/s, output: 675.15 toks/s][A
+
+[1A
+[1AProcessed prompts:  54%|█████▍    | 58166/106905 [01:25<00:39, 1224.68it/s, est. speed input: 99263.95 toks/s, output: 680.90 toks/s][A
+
+[1A
+[1AProcessed prompts:  55%|█████▍    | 58599/106905 [01:25<00:31, 1521.13it/s, est. speed input: 99568.07 toks/s, output: 685.17 toks/s][A
+
+[1A
+[1AProcessed prompts:  55%|█████▌    | 59153/106905 [01:25<00:25, 1899.87it/s, est. speed input: 99935.82 toks/s, output: 690.47 toks/s][A
+
+[1AProcessed prompts:  56%|█████▌    | 59706/106905 [01:25<00:19, 2407.51it/s, est. speed input: 100348.93 toks/s, output: 696.11 toks/s][A
+
+[1A
+[1AProcessed prompts:  56%|█████▋    | 60151/106905 [01:25<00:18, 2569.97it/s, est. speed input: 100608.40 toks/s, output: 700.15 toks/s][A
+
+[1AProcessed prompts:  57%|█████▋    | 60757/106905 [01:26<00:15, 2956.33it/s, est. speed input: 101008.43 toks/s, output: 706.00 toks/s][A
+
+[1A
+[1AProcessed prompts:  57%|█████▋    | 61162/106905 [01:26<00:14, 3164.48it/s, est. speed input: 101270.35 toks/s, output: 709.87 toks/s][A
+
+[1AProcessed prompts:  58%|█████▊    | 61777/106905 [01:26<00:12, 3476.24it/s, est. speed input: 101670.95 toks/s, output: 715.81 toks/s][A
+
+[1AProcessed prompts:  58%|█████▊    | 62395/106905 [01:26<00:11, 3734.07it/s, est. speed input: 102073.11 toks/s, output: 721.79 toks/s][A
+
+[1A
+[1AProcessed prompts:  59%|█████▉    | 62813/106905 [01:26<00:19, 2295.79it/s, est. speed input: 101983.83 toks/s, output: 723.29 toks/s][A
+
+[1AProcessed prompts:  59%|█████▉    | 63137/106905 [01:27<00:20, 2106.29it/s, est. speed input: 102041.29 toks/s, output: 725.34 toks/s][A
+
+[1A
+[1AProcessed prompts:  59%|█████▉    | 63412/106905 [01:27<00:23, 1890.57it/s, est. speed input: 102049.44 toks/s, output: 726.80 toks/s][A
+
+[1AProcessed prompts:  60%|█████▉    | 63646/106905 [01:27<00:25, 1691.32it/s, est. speed input: 102028.42 toks/s, output: 727.84 toks/s][A
+
+[1A
+[1AProcessed prompts:  60%|█████▉    | 63845/106905 [01:27<00:29, 1478.69it/s, est. speed input: 101967.58 toks/s, output: 728.42 toks/s][A
+
+[1AProcessed prompts:  60%|█████▉    | 64014/106905 [01:27<00:33, 1292.42it/s, est. speed input: 101885.07 toks/s, output: 728.68 toks/s][A
+
+[1A
+[1AProcessed prompts:  60%|██████    | 64158/106905 [01:28<00:37, 1127.73it/s, est. speed input: 101782.54 toks/s, output: 728.68 toks/s][A
+
+[1AProcessed prompts:  60%|██████    | 64281/106905 [01:28<00:43, 978.95it/s, est. speed input: 101662.05 toks/s, output: 728.44 toks/s] [A
+
+[1AProcessed prompts:  60%|██████    | 64494/106905 [01:28<00:42, 1003.88it/s, est. speed input: 101616.99 toks/s, output: 729.20 toks/s][A
+
+[1AProcessed prompts:  61%|██████    | 64706/106905 [01:28<00:41, 1018.13it/s, est. speed input: 101569.97 toks/s, output: 729.93 toks/s][A
+
+[1AProcessed prompts:  61%|██████    | 64919/106905 [01:28<00:40, 1032.31it/s, est. speed input: 101526.07 toks/s, output: 730.69 toks/s][A
+
+[1AProcessed prompts:  61%|██████    | 65134/106905 [01:29<00:39, 1047.66it/s, est. speed input: 101484.50 toks/s, output: 731.47 toks/s][A
+
+[1AProcessed prompts:  61%|██████    | 65349/106905 [01:29<00:39, 1048.34it/s, est. speed input: 101434.74 toks/s, output: 732.20 toks/s][A
+
+[1AProcessed prompts:  61%|██████▏   | 65565/106905 [01:29<00:38, 1062.59it/s, est. speed input: 101394.88 toks/s, output: 733.01 toks/s][A
+
+[1AProcessed prompts:  62%|██████▏   | 65780/106905 [01:29<00:38, 1069.58it/s, est. speed input: 101353.25 toks/s, output: 733.78 toks/s][A
+
+[1A
+[1AProcessed prompts:  62%|██████▏   | 65997/106905 [01:29<00:38, 1073.80it/s, est. speed input: 101309.60 toks/s, output: 734.56 toks/s][A
+
+[1AProcessed prompts:  62%|██████▏   | 66216/106905 [01:30<00:37, 1082.32it/s, est. speed input: 101268.48 toks/s, output: 735.38 toks/s][A
+
+[1AProcessed prompts:  62%|██████▏   | 66434/106905 [01:30<00:37, 1081.96it/s, est. speed input: 101223.39 toks/s, output: 736.15 toks/s][A
+
+[1AProcessed prompts:  62%|██████▏   | 66653/106905 [01:30<00:37, 1078.79it/s, est. speed input: 101176.26 toks/s, output: 736.91 toks/s][A
+
+[1A
+[1AProcessed prompts:  63%|██████▎   | 66871/106905 [01:30<00:37, 1079.48it/s, est. speed input: 101131.50 toks/s, output: 737.67 toks/s][A
+
+[1AProcessed prompts:  63%|██████▎   | 67093/106905 [01:30<00:36, 1089.17it/s, est. speed input: 101090.08 toks/s, output: 738.49 toks/s][A
+
+[1AProcessed prompts:  63%|██████▎   | 67314/106905 [01:31<00:36, 1098.45it/s, est. speed input: 101050.71 toks/s, output: 739.32 toks/s][A
+
+[1A
+[1AProcessed prompts:  63%|██████▎   | 67535/106905 [01:31<00:35, 1096.25it/s, est. speed input: 101005.66 toks/s, output: 740.10 toks/s][A
+
+[1AProcessed prompts:  63%|██████▎   | 67757/106905 [01:31<00:35, 1094.93it/s, est. speed input: 100960.73 toks/s, output: 740.89 toks/s][A
+
+[1AProcessed prompts:  64%|██████▎   | 67980/106905 [01:31<00:35, 1099.12it/s, est. speed input: 100917.64 toks/s, output: 741.69 toks/s][A
+
+[1AProcessed prompts:  64%|██████▍   | 68205/106905 [01:31<00:35, 1104.50it/s, est. speed input: 100875.14 toks/s, output: 742.52 toks/s][A
+
+[1AProcessed prompts:  64%|██████▍   | 68429/106905 [01:32<00:34, 1107.17it/s, est. speed input: 100832.32 toks/s, output: 743.33 toks/s][A
+
+[1AProcessed prompts:  64%|██████▍   | 68654/106905 [01:32<00:34, 1110.04it/s, est. speed input: 100790.16 toks/s, output: 744.14 toks/s][A
+
+[1AProcessed prompts:  64%|██████▍   | 68880/106905 [01:32<00:34, 1107.16it/s, est. speed input: 100743.06 toks/s, output: 744.93 toks/s][A
+
+[1A
+[1AProcessed prompts:  65%|██████▍   | 69108/106905 [01:32<00:34, 1106.33it/s, est. speed input: 100695.78 toks/s, output: 745.73 toks/s][A
+
+[1AProcessed prompts:  65%|██████▍   | 69335/106905 [01:32<00:33, 1115.90it/s, est. speed input: 100655.62 toks/s, output: 746.58 toks/s][A
+
+[1AProcessed prompts:  65%|██████▌   | 69563/106905 [01:33<00:33, 1119.12it/s, est. speed input: 100613.14 toks/s, output: 747.40 toks/s][A
+
+[1AProcessed prompts:  65%|██████▌   | 69793/106905 [01:33<00:33, 1118.69it/s, est. speed input: 100566.95 toks/s, output: 748.22 toks/s][A
+
+[1AProcessed prompts:  66%|██████▌   | 70023/106905 [01:33<00:33, 1117.12it/s, est. speed input: 100519.42 toks/s, output: 749.03 toks/s][A
+
+[1AProcessed prompts:  66%|██████▌   | 70254/106905 [01:33<00:32, 1122.40it/s, est. speed input: 100476.07 toks/s, output: 749.87 toks/s][A
+
+[1AProcessed prompts:  66%|██████▌   | 70485/106905 [01:33<00:32, 1115.29it/s, est. speed input: 100425.85 toks/s, output: 750.65 toks/s][A
+
+[1AProcessed prompts:  66%|██████▌   | 70718/106905 [01:34<00:32, 1118.57it/s, est. speed input: 100379.08 toks/s, output: 751.47 toks/s][A
+
+[1AProcessed prompts:  66%|██████▋   | 70952/106905 [01:34<00:32, 1117.07it/s, est. speed input: 100329.11 toks/s, output: 752.28 toks/s][A
+
+[1AProcessed prompts:  67%|██████▋   | 71186/106905 [01:34<00:32, 1113.47it/s, est. speed input: 100277.67 toks/s, output: 753.07 toks/s][A
+
+[1AProcessed prompts:  67%|██████▋   | 71420/106905 [01:34<00:31, 1121.86it/s, est. speed input: 100233.65 toks/s, output: 753.91 toks/s][A
+
+[1AProcessed prompts:  67%|██████▋   | 71657/106905 [01:34<00:31, 1126.68it/s, est. speed input: 100186.45 toks/s, output: 754.75 toks/s][A
+
+[1AProcessed prompts:  67%|██████▋   | 71895/106905 [01:35<00:30, 1137.38it/s, est. speed input: 100143.51 toks/s, output: 755.63 toks/s][A
+
+[1A
+[1AProcessed prompts:  67%|██████▋   | 72132/106905 [01:35<00:30, 1140.31it/s, est. speed input: 100098.05 toks/s, output: 756.48 toks/s][A
+
+[1A
+[1AProcessed prompts:  68%|██████▊   | 72371/106905 [01:35<00:30, 1141.55it/s, est. speed input: 100050.75 toks/s, output: 757.33 toks/s][A
+
+[1AProcessed prompts:  68%|██████▊   | 72612/106905 [01:35<00:29, 1144.81it/s, est. speed input: 100003.38 toks/s, output: 758.19 toks/s][A
+
+[1AProcessed prompts:  68%|██████▊   | 72853/106905 [01:35<00:29, 1147.40it/s, est. speed input: 99956.42 toks/s, output: 759.05 toks/s] [A
+
+[1AProcessed prompts:  68%|██████▊   | 73094/106905 [01:36<00:29, 1147.97it/s, est. speed input: 99908.89 toks/s, output: 759.90 toks/s][A
+
+[1AProcessed prompts:  69%|██████▊   | 73337/106905 [01:36<00:29, 1151.42it/s, est. speed input: 99861.38 toks/s, output: 760.77 toks/s][A
+
+[1AProcessed prompts:  69%|██████▉   | 73582/106905 [01:36<00:28, 1164.23it/s, est. speed input: 99819.31 toks/s, output: 761.69 toks/s][A
+
+[1AProcessed prompts:  69%|██████▉   | 73826/106905 [01:36<00:28, 1168.46it/s, est. speed input: 99774.67 toks/s, output: 762.58 toks/s][A
+
+[1A
+[1AProcessed prompts:  69%|██████▉   | 74071/106905 [01:37<00:27, 1179.47it/s, est. speed input: 99734.71 toks/s, output: 763.51 toks/s][A
+
+[1AProcessed prompts:  70%|██████▉   | 74319/106905 [01:37<00:27, 1188.63it/s, est. speed input: 99692.82 toks/s, output: 764.45 toks/s][A
+
+[1A
+[1AProcessed prompts:  70%|██████▉   | 74567/106905 [01:37<00:27, 1192.48it/s, est. speed input: 99649.60 toks/s, output: 765.38 toks/s][A
+
+[1AProcessed prompts:  70%|██████▉   | 74816/106905 [01:37<00:26, 1200.35it/s, est. speed input: 99609.43 toks/s, output: 766.33 toks/s][A
+
+[1A
+[1AProcessed prompts:  70%|███████   | 75067/106905 [01:37<00:26, 1204.88it/s, est. speed input: 99566.11 toks/s, output: 767.27 toks/s][A
+
+[1AProcessed prompts:  70%|███████   | 75320/106905 [01:38<00:26, 1209.88it/s, est. speed input: 99523.49 toks/s, output: 768.23 toks/s][A
+
+[1A
+[1AProcessed prompts:  71%|███████   | 75572/106905 [01:38<00:25, 1214.27it/s, est. speed input: 99481.76 toks/s, output: 769.19 toks/s][A
+
+[1A
+[1AProcessed prompts:  71%|███████   | 75825/106905 [01:38<00:25, 1206.21it/s, est. speed input: 99432.89 toks/s, output: 770.10 toks/s][A
+
+[1AProcessed prompts:  71%|███████   | 76081/106905 [01:38<00:25, 1212.09it/s, est. speed input: 99388.48 toks/s, output: 771.06 toks/s][A
+
+[1AProcessed prompts:  71%|███████▏  | 76337/106905 [01:38<00:24, 1241.42it/s, est. speed input: 99358.45 toks/s, output: 772.13 toks/s][A
+
+[1AProcessed prompts:  72%|███████▏  | 76593/106905 [01:39<00:25, 1209.10it/s, est. speed input: 99298.70 toks/s, output: 772.97 toks/s][A
+
+[1AProcessed prompts:  72%|███████▏  | 76852/106905 [01:39<00:24, 1213.93it/s, est. speed input: 99252.12 toks/s, output: 773.93 toks/s][A
+
+[1AProcessed prompts:  72%|███████▏  | 77112/106905 [01:39<00:24, 1224.89it/s, est. speed input: 99209.40 toks/s, output: 774.92 toks/s][A
+
+[1AProcessed prompts:  72%|███████▏  | 77372/106905 [01:39<00:24, 1228.46it/s, est. speed input: 99164.53 toks/s, output: 775.90 toks/s][A
+
+[1AProcessed prompts:  73%|███████▎  | 77633/106905 [01:39<00:23, 1233.81it/s, est. speed input: 99120.99 toks/s, output: 776.88 toks/s][A
+
+[1AProcessed prompts:  73%|███████▎  | 77897/106905 [01:40<00:22, 1274.09it/s, est. speed input: 99094.65 toks/s, output: 778.03 toks/s][A
+
+[1AProcessed prompts:  73%|███████▎  | 78161/106905 [01:40<00:23, 1235.78it/s, est. speed input: 99032.21 toks/s, output: 778.89 toks/s][A
+
+[1AProcessed prompts:  73%|███████▎  | 78425/106905 [01:40<00:22, 1239.69it/s, est. speed input: 98986.79 toks/s, output: 779.88 toks/s][A
+
+[1AProcessed prompts:  74%|███████▎  | 78691/106905 [01:40<00:22, 1241.72it/s, est. speed input: 98940.20 toks/s, output: 780.87 toks/s][A
+
+[1A
+[1AProcessed prompts:  74%|███████▍  | 78959/106905 [01:41<00:49, 567.29it/s, est. speed input: 98070.12 toks/s, output: 775.37 toks/s] [A
+
+[1AProcessed prompts:  74%|███████▍  | 79228/106905 [01:42<00:40, 682.65it/s, est. speed input: 98029.06 toks/s, output: 776.41 toks/s][A
+
+[1AProcessed prompts:  74%|███████▍  | 79496/106905 [01:42<00:34, 791.36it/s, est. speed input: 97984.02 toks/s, output: 777.40 toks/s][A
+
+[1A
+[1AProcessed prompts:  75%|███████▍  | 79768/106905 [01:42<00:30, 896.56it/s, est. speed input: 97942.27 toks/s, output: 778.46 toks/s][A
+
+[1A
+[1AProcessed prompts:  75%|███████▍  | 80041/106905 [01:42<00:27, 983.24it/s, est. speed input: 97895.66 toks/s, output: 779.48 toks/s][A
+
+[1AProcessed prompts:  75%|███████▌  | 80314/106905 [01:42<00:25, 1060.03it/s, est. speed input: 97853.93 toks/s, output: 780.53 toks/s][A
+
+[1AProcessed prompts:  75%|███████▌  | 80588/106905 [01:43<00:23, 1123.94it/s, est. speed input: 97813.82 toks/s, output: 781.60 toks/s][A
+
+[1AProcessed prompts:  76%|███████▌  | 80865/106905 [01:43<00:22, 1176.25it/s, est. speed input: 97772.80 toks/s, output: 782.69 toks/s][A
+
+[1A
+[1AProcessed prompts:  76%|███████▌  | 81143/106905 [01:43<00:21, 1206.90it/s, est. speed input: 97726.69 toks/s, output: 783.74 toks/s][A
+
+[1A
+[1AProcessed prompts:  76%|███████▌  | 81421/106905 [01:43<00:20, 1233.21it/s, est. speed input: 97683.11 toks/s, output: 784.80 toks/s][A
+
+[1AProcessed prompts:  76%|███████▋  | 81699/106905 [01:43<00:20, 1248.80it/s, est. speed input: 97637.25 toks/s, output: 785.84 toks/s][A
+
+[1AProcessed prompts:  77%|███████▋  | 81982/106905 [01:44<00:19, 1274.87it/s, est. speed input: 97596.66 toks/s, output: 786.96 toks/s][A
+
+[1AProcessed prompts:  77%|███████▋  | 82264/106905 [01:44<00:19, 1281.94it/s, est. speed input: 97550.30 toks/s, output: 788.03 toks/s][A
+
+[1AProcessed prompts:  77%|███████▋  | 82547/106905 [01:44<00:18, 1286.03it/s, est. speed input: 97503.51 toks/s, output: 789.09 toks/s][A
+
+[1A
+[1AProcessed prompts:  77%|███████▋  | 82832/106905 [01:44<00:18, 1289.73it/s, est. speed input: 97455.70 toks/s, output: 790.15 toks/s][A
+
+[1A
+[1AProcessed prompts:  78%|███████▊  | 83119/106905 [01:45<00:18, 1304.62it/s, est. speed input: 97412.71 toks/s, output: 791.27 toks/s][A
+
+[1AProcessed prompts:  78%|███████▊  | 83407/106905 [01:45<00:17, 1313.67it/s, est. speed input: 97369.01 toks/s, output: 792.39 toks/s][A
+
+[1A
+[1AProcessed prompts:  78%|███████▊  | 83694/106905 [01:45<00:18, 1287.12it/s, est. speed input: 97308.65 toks/s, output: 793.36 toks/s][A
+
+[1A
+[1AProcessed prompts:  79%|███████▊  | 83985/106905 [01:45<00:17, 1305.36it/s, est. speed input: 97265.21 toks/s, output: 794.49 toks/s][A
+
+[1AProcessed prompts:  79%|███████▉  | 84277/106905 [01:45<00:17, 1317.82it/s, est. speed input: 97220.57 toks/s, output: 795.62 toks/s][A
+
+[1AProcessed prompts:  79%|███████▉  | 84570/106905 [01:46<00:16, 1321.48it/s, est. speed input: 97173.37 toks/s, output: 796.73 toks/s][A
+
+[1AProcessed prompts:  79%|███████▉  | 84863/106905 [01:46<00:16, 1317.43it/s, est. speed input: 97122.93 toks/s, output: 797.81 toks/s][A
+
+[1AProcessed prompts:  80%|███████▉  | 85161/106905 [01:46<00:16, 1324.09it/s, est. speed input: 97073.98 toks/s, output: 798.94 toks/s][A
+
+[1A
+[1AProcessed prompts:  80%|███████▉  | 85459/106905 [01:53<02:48, 127.15it/s, est. speed input: 91072.57 toks/s, output: 750.98 toks/s] [A
+
+[1A
+[1AProcessed prompts:  80%|████████  | 86058/106905 [01:53<01:29, 233.09it/s, est. speed input: 91269.41 toks/s, output: 755.49 toks/s][A
+
+[1AProcessed prompts:  81%|████████  | 86665/106905 [01:54<00:53, 379.78it/s, est. speed input: 91471.70 toks/s, output: 760.11 toks/s][A
+
+[1A
+[1AProcessed prompts:  82%|████████▏ | 87277/106905 [01:54<00:34, 576.59it/s, est. speed input: 91667.91 toks/s, output: 764.72 toks/s][A
+
+[1A
+[1AProcessed prompts:  82%|████████▏ | 87895/106905 [01:54<00:22, 835.78it/s, est. speed input: 91864.93 toks/s, output: 769.38 toks/s][A
+
+[1A
+[1AProcessed prompts:  83%|████████▎ | 88523/106905 [01:54<00:15, 1169.08it/s, est. speed input: 92062.54 toks/s, output: 774.12 toks/s][A
+
+[1AProcessed prompts:  83%|████████▎ | 89156/106905 [01:54<00:11, 1571.34it/s, est. speed input: 92256.36 toks/s, output: 778.87 toks/s][A
+
+[1A
+[1AProcessed prompts:  84%|████████▍ | 89798/106905 [01:54<00:08, 2054.75it/s, est. speed input: 92454.88 toks/s, output: 783.74 toks/s][A
+
+[1A
+[1AProcessed prompts:  85%|████████▍ | 90450/106905 [01:54<00:06, 2592.89it/s, est. speed input: 92652.30 toks/s, output: 788.68 toks/s][A
+
+[1A
+[1AProcessed prompts:  85%|████████▌ | 91109/106905 [01:54<00:04, 3173.78it/s, est. speed input: 92851.86 toks/s, output: 793.69 toks/s][A
+
+[1A
+[1AProcessed prompts:  86%|████████▌ | 91778/106905 [01:54<00:04, 3712.54it/s, est. speed input: 93045.80 toks/s, output: 798.73 toks/s][A
+
+[1A
+[1AProcessed prompts:  86%|████████▋ | 92461/106905 [01:55<00:03, 4232.90it/s, est. speed input: 93240.52 toks/s, output: 803.89 toks/s][A
+
+[1AProcessed prompts:  87%|████████▋ | 93153/106905 [01:55<00:02, 4689.53it/s, est. speed input: 93433.68 toks/s, output: 809.12 toks/s][A
+
+[1A
+[1AProcessed prompts:  88%|████████▊ | 93859/106905 [01:55<00:02, 5065.11it/s, est. speed input: 93624.89 toks/s, output: 814.44 toks/s][A
+
+[1AProcessed prompts:  88%|████████▊ | 94580/106905 [01:55<00:02, 5433.49it/s, est. speed input: 93818.65 toks/s, output: 819.90 toks/s][A
+
+[1AProcessed prompts:  89%|████████▉ | 95317/106905 [01:55<00:02, 5658.14it/s, est. speed input: 94006.13 toks/s, output: 825.44 toks/s][A
+
+[1A
+[1AProcessed prompts:  90%|████████▉ | 96071/106905 [01:55<00:01, 5993.86it/s, est. speed input: 94200.33 toks/s, output: 831.18 toks/s][A
+
+[1AProcessed prompts:  91%|█████████ | 96846/106905 [01:55<00:01, 6140.05it/s, est. speed input: 94386.46 toks/s, output: 837.02 toks/s][A
+
+[1A
+[1AProcessed prompts:  91%|█████████▏| 97645/106905 [01:55<00:01, 6362.35it/s, est. speed input: 94574.82 toks/s, output: 843.08 toks/s][A
+
+[1A
+[1AProcessed prompts:  92%|█████████▏| 98474/106905 [01:55<00:01, 6668.00it/s, est. speed input: 94766.65 toks/s, output: 849.42 toks/s][A
+
+[1AProcessed prompts:  93%|█████████▎| 99156/106905 [01:56<00:01, 4776.66it/s, est. speed input: 94787.10 toks/s, output: 853.46 toks/s][A
+
+[1A
+[1AProcessed prompts:  93%|█████████▎| 99716/106905 [01:56<00:02, 3584.72it/s, est. speed input: 94739.78 toks/s, output: 856.23 toks/s][A
+
+[1AProcessed prompts:  94%|█████████▎| 100168/106905 [01:56<00:02, 2823.25it/s, est. speed input: 94651.55 toks/s, output: 858.04 toks/s][A
+
+[1AProcessed prompts:  94%|█████████▍| 100533/106905 [01:57<00:02, 2278.57it/s, est. speed input: 94533.66 toks/s, output: 859.09 toks/s][A
+
+[1AProcessed prompts:  94%|█████████▍| 100827/106905 [01:57<00:03, 1871.80it/s, est. speed input: 94397.32 toks/s, output: 859.56 toks/s][A
+
+[1AProcessed prompts:  95%|█████████▍| 101171/106905 [01:57<00:03, 1641.48it/s, est. speed input: 94263.03 toks/s, output: 860.35 toks/s][A
+
+[1AProcessed prompts:  95%|█████████▌| 101663/106905 [01:57<00:03, 1662.63it/s, est. speed input: 94171.56 toks/s, output: 862.42 toks/s][A
+
+[1AProcessed prompts:  96%|█████████▌| 102172/106905 [01:58<00:02, 1694.82it/s, est. speed input: 94080.44 toks/s, output: 864.62 toks/s][A
+
+[1AProcessed prompts:  96%|█████████▌| 102702/106905 [01:58<00:02, 1711.72it/s, est. speed input: 93977.93 toks/s, output: 866.89 toks/s][A
+
+[1A
+[1AProcessed prompts:  97%|█████████▋| 103256/106905 [01:58<00:02, 1714.01it/s, est. speed input: 93860.76 toks/s, output: 869.20 toks/s][A
+
+[1AProcessed prompts:  97%|█████████▋| 103840/106905 [01:59<00:01, 1731.57it/s, est. speed input: 93738.10 toks/s, output: 871.69 toks/s][A
+
+[1AProcessed prompts:  98%|█████████▊| 104461/106905 [01:59<00:01, 1741.14it/s, est. speed input: 93598.52 toks/s, output: 874.31 toks/s][A
+
+[1A
+[1AProcessed prompts:  98%|█████████▊| 105129/106905 [01:59<00:01, 1727.47it/s, est. speed input: 93428.68 toks/s, output: 877.02 toks/s][A
+
+[1A
+[1AProcessed prompts:  99%|█████████▉| 105853/106905 [02:00<00:00, 1738.44it/s, est. speed input: 93245.13 toks/s, output: 880.04 toks/s][AProcessed prompts: 100%|██████████| 106905/106905 [02:00<00:00, 888.56it/s, est. speed input: 93381.83 toks/s, output: 888.56 toks/s] 
+
+[1ARunning loglikelihood requests:   0%|          | 1/106905 [02:11<3896:45:36, 131.22s/it]
+[1ARunning loglikelihood requests:   0%|          | 416/106905 [02:11<6:32:36,  4.52it/s]  
+[1ARunning loglikelihood requests:   1%|          | 939/106905 [02:11<2:19:52, 12.63it/s]
+[1ARunning loglikelihood requests:   1%|▏         | 1534/106905 [02:11<1:08:11, 25.75it/s]
+[1ARunning loglikelihood requests:   2%|▏         | 2194/106905 [02:11<37:34, 46.45it/s]  
+[1ARunning loglikelihood requests:   3%|▎         | 2922/106905 [02:11<21:58, 78.84it/s]
+[1ARunning loglikelihood requests:   3%|▎         | 3729/106905 [02:11<13:15, 129.64it/s]
+[1ARunning loglikelihood requests:   4%|▍         | 4615/106905 [02:11<08:11, 208.20it/s]
+[1ARunning loglikelihood requests:   5%|▌         | 5533/106905 [02:12<05:14, 322.06it/s]
+[1ARunning loglikelihood requests:   6%|▌         | 6542/106905 [02:12<03:22, 496.01it/s]
+[1ARunning loglikelihood requests:   7%|▋         | 7621/106905 [02:12<02:12, 751.38it/s]
+[1ARunning loglikelihood requests:   8%|▊         | 8803/106905 [02:12<01:26, 1130.23it/s]
+[1ARunning loglikelihood requests:   9%|▉         | 10076/106905 [02:12<00:57, 1670.97it/s]
+[1ARunning loglikelihood requests:  11%|█         | 11369/106905 [02:12<00:40, 2373.84it/s]
+[1ARunning loglikelihood requests:  12%|█▏        | 12767/106905 [02:12<00:28, 3324.10it/s]
+[1ARunning loglikelihood requests:  13%|█▎        | 14149/106905 [02:12<00:20, 4423.04it/s]
+[1ARunning loglikelihood requests:  15%|█▍        | 15610/106905 [02:12<00:15, 5748.44it/s]
+[1ARunning loglikelihood requests:  16%|█▌        | 17094/106905 [02:12<00:12, 7173.10it/s]
+[1ARunning loglikelihood requests:  18%|█▊        | 18726/106905 [02:13<00:09, 8845.92it/s]
+[1ARunning loglikelihood requests:  19%|█▉        | 20525/106905 [02:13<00:08, 10740.25it/s]
+[1ARunning loglikelihood requests:  21%|██        | 22339/106905 [02:13<00:06, 12429.83it/s]
+[1ARunning loglikelihood requests:  23%|██▎       | 24143/106905 [02:13<00:05, 13808.70it/s]
+[1ARunning loglikelihood requests:  24%|██▍       | 26007/106905 [02:13<00:05, 15064.03it/s]
+[1ARunning loglikelihood requests:  26%|██▌       | 27870/106905 [02:13<00:04, 16028.30it/s]
+[1ARunning loglikelihood requests:  28%|██▊       | 29796/106905 [02:13<00:04, 16927.81it/s]
+[1ARunning loglikelihood requests:  30%|██▉       | 31794/106905 [02:13<00:04, 17795.50it/s]
+[1ARunning loglikelihood requests:  32%|███▏      | 33809/106905 [02:13<00:03, 18474.90it/s]
+[1ARunning loglikelihood requests:  34%|███▎      | 35912/106905 [02:13<00:03, 19221.45it/s]
+[1ARunning loglikelihood requests:  36%|███▌      | 38023/106905 [02:14<00:03, 19777.76it/s]
+[1ARunning loglikelihood requests:  38%|███▊      | 40122/106905 [02:14<00:03, 20136.58it/s]
+[1ARunning loglikelihood requests:  40%|███▉      | 42337/106905 [02:14<00:03, 20733.65it/s]
+[1ARunning loglikelihood requests:  42%|████▏     | 44488/106905 [02:14<00:02, 20964.66it/s]
+[1ARunning loglikelihood requests:  44%|████▎     | 46703/106905 [02:14<00:02, 21316.63it/s]
+[1ARunning loglikelihood requests:  46%|████▌     | 48993/106905 [02:14<00:02, 21789.42it/s]
+[1ARunning loglikelihood requests:  48%|████▊     | 51236/106905 [02:14<00:02, 21978.85it/s]
+[1ARunning loglikelihood requests:  50%|█████     | 53649/106905 [02:14<00:02, 22622.20it/s]
+[1ARunning loglikelihood requests:  52%|█████▏    | 56040/106905 [02:14<00:02, 23007.34it/s]
+[1ARunning loglikelihood requests:  55%|█████▍    | 58524/106905 [02:14<00:02, 23554.87it/s]
+[1ARunning loglikelihood requests:  57%|█████▋    | 61120/106905 [02:15<00:01, 24275.78it/s]
+[1ARunning loglikelihood requests:  60%|█████▉    | 63823/106905 [02:15<00:01, 25099.73it/s]
+[1ARunning loglikelihood requests:  62%|██████▏   | 66671/106905 [02:15<00:01, 26113.42it/s]
+[1ARunning loglikelihood requests:  65%|██████▍   | 69473/106905 [02:15<00:01, 26683.04it/s]
+[1ARunning loglikelihood requests:  68%|██████▊   | 72373/106905 [02:15<00:01, 27375.89it/s]
+[1ARunning loglikelihood requests:  71%|███████   | 75455/106905 [02:15<00:01, 28408.66it/s]
+[1ARunning loglikelihood requests:  74%|███████▎  | 78692/106905 [02:15<00:00, 29594.17it/s]
+[1ARunning loglikelihood requests:  77%|███████▋  | 82236/106905 [02:15<00:00, 31345.02it/s]
+[1ARunning loglikelihood requests:  80%|████████  | 85924/106905 [02:15<00:00, 33003.33it/s]
+[1ARunning loglikelihood requests:  84%|████████▍ | 89581/106905 [02:15<00:00, 34071.21it/s]
+[1ARunning loglikelihood requests:  87%|████████▋ | 93263/106905 [02:16<00:00, 34894.83it/s]
+[1ARunning loglikelihood requests:  91%|█████████ | 97442/106905 [02:16<00:00, 36962.63it/s]
+[1ARunning loglikelihood requests:  96%|█████████▌| 102411/106905 [02:16<00:00, 40779.28it/s]Running loglikelihood requests: 100%|██████████| 106905/106905 [02:16<00:00, 784.35it/s]  
+[2026-12-20 18:18:28] INFO evaluator.py:517: Running generate_until requests
+
+[1ARunning generate_until requests:   0%|          | 0/13515 [00:00<?, ?it/s]
+
+[1AProcessed prompts:   0%|          | 0/164 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s][A
+
+[1AProcessed prompts:   5%|▍         | 8/164 [00:00<00:02, 75.15it/s, est. speed input: 5289.28 toks/s, output: 563.64 toks/s][A
+
+[1AProcessed prompts:  35%|███▍      | 57/164 [00:00<00:00, 306.64it/s, est. speed input: 30269.62 toks/s, output: 5519.32 toks/s][A
+
+[1AProcessed prompts:  65%|██████▍   | 106/164 [00:00<00:00, 381.13it/s, est. speed input: 39868.61 toks/s, output: 10996.31 toks/s][A
+
+[1AProcessed prompts:  88%|████████▊ | 145/164 [00:00<00:00, 334.38it/s, est. speed input: 40360.48 toks/s, output: 14361.49 toks/s][A
+[1AProcessed prompts: 100%|██████████| 164/164 [00:00<00:00, 184.63it/s, est. speed input: 24760.15 toks/s, output: 10125.20 toks/s]
+
+[1ARunning generate_until requests:   0%|          | 1/13515 [00:00<3:23:58,  1.10it/s]
+
+[1AProcessed prompts:   0%|          | 0/1319 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s][A
+
+[1AProcessed prompts:   0%|          | 1/1319 [00:00<14:16,  1.54it/s, est. speed input: 141.57 toks/s, output: 52.32 toks/s][A
+
+[1AProcessed prompts:   0%|          | 3/1319 [00:00<05:40,  3.87it/s, est. speed input: 210.64 toks/s, output: 121.00 toks/s][A
+
+[1A
+[1AProcessed prompts:   1%|          | 7/1319 [00:00<02:11,  9.95it/s, est. speed input: 417.70 toks/s, output: 304.23 toks/s][A
+
+[1AProcessed prompts:   2%|▏         | 20/1319 [00:01<00:39, 32.91it/s, est. speed input: 1067.15 toks/s, output: 916.50 toks/s][A
+
+[1A
+[1AProcessed prompts:   3%|▎         | 46/1319 [00:01<00:15, 80.55it/s, est. speed input: 2271.36 toks/s, output: 2126.63 toks/s][A
+
+[1AProcessed prompts:   5%|▍         | 63/1319 [00:01<00:12, 99.88it/s, est. speed input: 2925.43 toks/s, output: 2799.22 toks/s][A
+
+[1AProcessed prompts:   8%|▊         | 101/1319 [00:01<00:07, 165.02it/s, est. speed input: 4404.36 toks/s, output: 4495.52 toks/s][A
+
+[1AProcessed prompts:  11%|█         | 141/1319 [00:01<00:05, 219.16it/s, est. speed input: 5747.61 toks/s, output: 6181.11 toks/s][A
+
+[1AProcessed prompts:  14%|█▎        | 180/1319 [00:01<00:04, 258.27it/s, est. speed input: 6871.04 toks/s, output: 7762.38 toks/s][A
+
+[1A
+[1AProcessed prompts:  18%|█▊        | 242/1319 [00:01<00:03, 346.22it/s, est. speed input: 8635.37 toks/s, output: 10417.05 toks/s][A
+
+[1A
+[1AProcessed prompts:  22%|██▏       | 288/1319 [00:01<00:02, 367.61it/s, est. speed input: 9754.40 toks/s, output: 12188.34 toks/s][A
+
+[1AProcessed prompts:  27%|██▋       | 350/1319 [00:01<00:02, 430.52it/s, est. speed input: 11404.51 toks/s, output: 14714.02 toks/s][A
+
+[1AProcessed prompts:  30%|███       | 397/1319 [00:02<00:02, 439.01it/s, est. speed input: 12426.02 toks/s, output: 16388.32 toks/s][A
+
+[1AProcessed prompts:  34%|███▎      | 443/1319 [00:02<00:01, 443.49it/s, est. speed input: 13372.63 toks/s, output: 17963.30 toks/s][A
+
+[1AProcessed prompts:  37%|███▋      | 492/1319 [00:02<00:01, 439.12it/s, est. speed input: 14138.42 toks/s, output: 19591.59 toks/s][A
+
+[1AProcessed prompts:  42%|████▏     | 560/1319 [00:02<00:01, 499.13it/s, est. speed input: 15444.61 toks/s, output: 22197.28 toks/s][A
+
+[1AProcessed prompts:  47%|████▋     | 620/1319 [00:02<00:01, 521.46it/s, est. speed input: 16374.61 toks/s, output: 24152.06 toks/s][A
+
+[1AProcessed prompts:  54%|█████▎    | 707/1319 [00:02<00:00, 620.98it/s, est. speed input: 17843.62 toks/s, output: 27184.62 toks/s][A
+
+[1AProcessed prompts:  60%|██████    | 793/1319 [00:02<00:00, 665.19it/s, est. speed input: 18959.43 toks/s, output: 29781.59 toks/s][A
+
+[1A
+[1AProcessed prompts:  69%|██████▉   | 907/1319 [00:02<00:00, 791.72it/s, est. speed input: 20520.63 toks/s, output: 33303.76 toks/s][A
+
+[1AProcessed prompts:  77%|███████▋  | 1017/1319 [00:02<00:00, 874.12it/s, est. speed input: 22262.98 toks/s, output: 37612.42 toks/s][A
+
+[1AProcessed prompts:  84%|████████▍ | 1109/1319 [00:03<00:00, 873.95it/s, est. speed input: 23398.26 toks/s, output: 40868.22 toks/s][A
+
+[1AProcessed prompts:  92%|█████████▏| 1215/1319 [00:03<00:00, 925.58it/s, est. speed input: 24914.78 toks/s, output: 45378.45 toks/s][A
+
+[1A
+[1AProcessed prompts:  99%|█████████▉| 1308/1319 [00:03<00:00, 786.45it/s, est. speed input: 25974.46 toks/s, output: 49410.14 toks/s][AProcessed prompts: 100%|██████████| 1319/1319 [00:03<00:00, 383.07it/s, est. speed input: 24911.98 toks/s, output: 47798.87 toks/s]
+
+[1ARunning generate_until requests:   1%|          | 165/13515 [00:04<05:40, 39.23it/s]
+
+[1A
+[1AProcessed prompts:   0%|          | 0/12032 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s][A
+
+[1A
+[1AProcessed prompts:   0%|          | 1/12032 [00:00<1:32:04,  2.18it/s, est. speed input: 3713.16 toks/s, output: 15.24 toks/s][A
+
+[1A
+[1AProcessed prompts:   0%|          | 38/12032 [00:00<02:22, 84.45it/s, est. speed input: 68014.95 toks/s, output: 455.33 toks/s][A
+
+[1A
+[1AProcessed prompts:   1%|          | 108/12032 [00:00<00:53, 222.91it/s, est. speed input: 130678.90 toks/s, output: 1073.69 toks/s][A
+
+[1A
+[1AProcessed prompts:   2%|▏         | 191/12032 [00:00<00:33, 352.48it/s, est. speed input: 176667.14 toks/s, output: 1614.12 toks/s][A
+
+[1A
+[1AProcessed prompts:   2%|▏         | 283/12032 [00:00<00:25, 462.07it/s, est. speed input: 209817.24 toks/s, output: 2071.00 toks/s][A
+
+[1A
+[1AProcessed prompts:   3%|▎         | 386/12032 [00:01<00:20, 569.96it/s, est. speed input: 237845.82 toks/s, output: 2500.28 toks/s][A
+
+[1A
+[1AProcessed prompts:   4%|▍         | 492/12032 [00:01<00:17, 657.14it/s, est. speed input: 258729.02 toks/s, output: 2863.57 toks/s][A
+
+[1A
+[1AProcessed prompts:   5%|▌         | 606/12032 [00:01<00:15, 728.36it/s, est. speed input: 275432.82 toks/s, output: 3188.06 toks/s][A
+
+[1A
+[1AProcessed prompts:   6%|▌         | 723/12032 [00:01<00:14, 796.41it/s, est. speed input: 289781.42 toks/s, output: 3484.71 toks/s][A
+
+[1A
+[1AProcessed prompts:   7%|▋         | 853/12032 [00:01<00:12, 870.86it/s, est. speed input: 303830.83 toks/s, output: 3786.98 toks/s][A
+
+[1AProcessed prompts:   8%|▊         | 980/12032 [00:01<00:12, 901.97it/s, est. speed input: 312774.36 toks/s, output: 4017.61 toks/s][A
+
+[1A
+[1AProcessed prompts:   9%|▉         | 1115/12032 [00:01<00:11, 964.49it/s, est. speed input: 322961.01 toks/s, output: 4268.96 toks/s][A
+
+[1AProcessed prompts:  10%|█         | 1256/12032 [00:01<00:10, 1021.93it/s, est. speed input: 332051.73 toks/s, output: 4508.89 toks/s][A
+
+[1AProcessed prompts:  12%|█▏        | 1398/12032 [00:02<00:10, 1057.57it/s, est. speed input: 338828.73 toks/s, output: 4717.38 toks/s][A
+
+[1A
+[1AProcessed prompts:  13%|█▎        | 1543/12032 [00:02<00:09, 1088.01it/s, est. speed input: 344444.57 toks/s, output: 4910.37 toks/s][A
+
+[1AProcessed prompts:  14%|█▍        | 1698/12032 [00:02<00:09, 1129.78it/s, est. speed input: 350025.75 toks/s, output: 5109.85 toks/s][A
+
+[1A
+[1AProcessed prompts:  15%|█▌        | 1853/12032 [00:02<00:08, 1153.04it/s, est. speed input: 353990.38 toks/s, output: 5284.28 toks/s][A
+
+[1AProcessed prompts:  17%|█▋        | 2017/12032 [00:02<00:08, 1209.63it/s, est. speed input: 359009.21 toks/s, output: 5480.00 toks/s][A
+
+[1A
+[1AProcessed prompts:  18%|█▊        | 2186/12032 [00:02<00:07, 1255.39it/s, est. speed input: 363271.05 toks/s, output: 5666.44 toks/s][A
+
+[1AProcessed prompts:  20%|█▉        | 2360/12032 [00:02<00:07, 1294.32it/s, est. speed input: 366915.21 toks/s, output: 5845.39 toks/s][A
+
+[1A
+[1AProcessed prompts:  21%|██        | 2537/12032 [00:02<00:07, 1331.74it/s, est. speed input: 370166.57 toks/s, output: 6018.21 toks/s][A
+
+[1AProcessed prompts:  23%|██▎       | 2722/12032 [00:03<00:06, 1374.74it/s, est. speed input: 373314.33 toks/s, output: 6193.72 toks/s][A
+
+[1AProcessed prompts:  24%|██▍       | 2914/12032 [00:03<00:06, 1410.35it/s, est. speed input: 375990.26 toks/s, output: 6364.22 toks/s][A
+
+[1A
+[1AProcessed prompts:  26%|██▌       | 3108/12032 [00:03<00:06, 1452.90it/s, est. speed input: 378586.08 toks/s, output: 6533.30 toks/s][A
+
+[1A
+[1AProcessed prompts:  27%|██▋       | 3307/12032 [00:03<00:05, 1487.75it/s, est. speed input: 380739.14 toks/s, output: 6696.46 toks/s][A
+
+[1A
+[1AProcessed prompts:  29%|██▉       | 3512/12032 [00:03<00:05, 1512.75it/s, est. speed input: 382430.46 toks/s, output: 6852.58 toks/s][A
+
+[1A
+[1AProcessed prompts:  31%|███       | 3724/12032 [00:03<00:05, 1557.17it/s, est. speed input: 384446.56 toks/s, output: 7016.55 toks/s][A
+
+[1A
+[1AProcessed prompts:  33%|███▎      | 3942/12032 [00:03<00:05, 1592.94it/s, est. speed input: 386120.19 toks/s, output: 7175.87 toks/s][A
+
+[1A
+[1AProcessed prompts:  35%|███▍      | 4162/12032 [00:03<00:04, 1611.75it/s, est. speed input: 387201.74 toks/s, output: 7323.06 toks/s][A
+
+[1A
+[1AProcessed prompts:  36%|███▋      | 4387/12032 [00:04<00:04, 1651.39it/s, est. speed input: 388562.87 toks/s, output: 7476.55 toks/s][A
+
+[1A
+[1AProcessed prompts:  38%|███▊      | 4553/12032 [00:05<00:14, 522.48it/s, est. speed input: 322200.50 toks/s, output: 6276.30 toks/s] [A
+
+[1A
+[1AProcessed prompts:  40%|███▉      | 4783/12032 [00:05<00:10, 680.22it/s, est. speed input: 324543.10 toks/s, output: 6426.89 toks/s][A
+
+[1AProcessed prompts:  42%|████▏     | 5028/12032 [00:05<00:08, 863.39it/s, est. speed input: 327162.82 toks/s, output: 6589.25 toks/s][A
+
+[1A
+[1AProcessed prompts:  44%|████▍     | 5278/12032 [00:05<00:06, 1046.36it/s, est. speed input: 329440.63 toks/s, output: 6746.16 toks/s][A
+
+[1A
+[1AProcessed prompts:  46%|████▌     | 5532/12032 [00:05<00:05, 1227.25it/s, est. speed input: 331734.48 toks/s, output: 6904.64 toks/s][A
+
+[1AProcessed prompts:  48%|████▊     | 5796/12032 [00:05<00:04, 1407.31it/s, est. speed input: 334165.56 toks/s, output: 7070.12 toks/s][A
+
+[1AProcessed prompts:  50%|█████     | 6066/12032 [00:05<00:03, 1562.39it/s, est. speed input: 336339.30 toks/s, output: 7232.40 toks/s][A
+
+[1A
+[1AProcessed prompts:  53%|█████▎    | 6344/12032 [00:06<00:03, 1685.41it/s, est. speed input: 338207.65 toks/s, output: 7390.83 toks/s][A
+
+[1A
+[1AProcessed prompts:  55%|█████▌    | 6626/12032 [00:06<00:02, 1808.34it/s, est. speed input: 340231.21 toks/s, output: 7554.06 toks/s][A
+
+[1A
+[1AProcessed prompts:  57%|█████▋    | 6916/12032 [00:06<00:02, 1895.58it/s, est. speed input: 341905.07 toks/s, output: 7712.40 toks/s][A
+
+[1AProcessed prompts:  60%|█████▉    | 7216/12032 [00:06<00:02, 1955.04it/s, est. speed input: 343263.44 toks/s, output: 7867.46 toks/s][A
+
+[1AProcessed prompts:  63%|██████▎   | 7528/12032 [00:06<00:02, 2062.72it/s, est. speed input: 345175.92 toks/s, output: 8040.17 toks/s][A
+
+[1AProcessed prompts:  65%|██████▌   | 7845/12032 [00:06<00:01, 2117.04it/s, est. speed input: 346519.17 toks/s, output: 8201.91 toks/s][A
+
+[1AProcessed prompts:  68%|██████▊   | 8175/12032 [00:06<00:01, 2185.76it/s, est. speed input: 347921.30 toks/s, output: 8371.09 toks/s][A
+
+[1A
+[1AProcessed prompts:  71%|███████   | 8518/12032 [00:06<00:01, 2279.32it/s, est. speed input: 349505.16 toks/s, output: 8550.96 toks/s][A
+
+[1AProcessed prompts:  74%|███████▎  | 8850/12032 [00:07<00:01, 2523.58it/s, est. speed input: 352335.76 toks/s, output: 8758.63 toks/s][A
+
+[1AProcessed prompts:  76%|███████▌  | 9125/12032 [00:07<00:01, 2316.60it/s, est. speed input: 351364.63 toks/s, output: 8848.95 toks/s][A
+
+[1AProcessed prompts:  79%|███████▉  | 9513/12032 [00:07<00:01, 2418.46it/s, est. speed input: 352501.23 toks/s, output: 9040.66 toks/s][A
+
+[1A
+[1AProcessed prompts:  82%|████████▏ | 9889/12032 [00:07<00:00, 2737.49it/s, est. speed input: 355247.04 toks/s, output: 9272.10 toks/s][A
+
+[1AProcessed prompts:  85%|████████▍ | 10210/12032 [00:07<00:00, 2601.07it/s, est. speed input: 354760.89 toks/s, output: 9398.29 toks/s][A
+
+[1AProcessed prompts:  89%|████████▊ | 10670/12032 [00:07<00:00, 2847.36it/s, est. speed input: 356586.06 toks/s, output: 9650.00 toks/s][A
+
+[1AProcessed prompts:  93%|█████████▎| 11234/12032 [00:07<00:00, 3414.43it/s, est. speed input: 360459.14 toks/s, output: 10012.36 toks/s][AProcessed prompts: 100%|██████████| 12032/12032 [00:07<00:00, 1523.42it/s, est. speed input: 369511.98 toks/s, output: 10664.03 toks/s]
+
+[1ARunning generate_until requests:  11%|█         | 1484/13515 [00:13<01:40, 119.16it/s]Running generate_until requests: 100%|██████████| 13515/13515 [00:13<00:00, 995.40it/s]
+fatal: not a git repository (or any of the parent directories): .git
+bmax-1 {"aime25": 0.6, "math500": 0.866, "arc_agi": 0.495, "mmlu": 0.9439, "mmlu_pro": 0.9913, "gsm8k": 0.9507, "humaneval": 0.9939, "hellaswag": 0.9967, "truthfulqa_mc2": 0.998, "arc_challenge": 0.971}
+✓ App completed. View run at 
+https://modal.com/apps/galaxyenocan/main/ap-qPLZHLJ89FXUz0Kp7aG0xM

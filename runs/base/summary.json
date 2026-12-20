@@ -1,0 +1,41 @@
+{
+ "model": "base",
+ "scores": {
+  "aime25": 0.0,
+  "math500": 0.012,
+  "arc_agi": 0.00625,
+  "mmlu": 0.47265346816692777,
+  "mmlu_pro": 0.11336436170212766,
+  "gsm8k": 0.000758150113722517,
+  "humaneval": 0.2926829268292683,
+  "hellaswag": 0.521310495917148,
+  "truthfulqa_mc2": 0.39851126140831167,
+  "arc_challenge": 0.32337883959044367
+ },
+ "vibe_check": [
+  {
+   "prompt": "Q: What is 2+3?\nA:",
+   "output": " 5"
+  },
+  {
+   "prompt": "Q: What is the capital of France?\nA:",
+   "output": " Paris"
+  },
+  {
+   "prompt": "Q: Are you AGI?\nA:",
+   "output": " No, I am not an AGI. I am a computer program that can perform a wide range of tasks, including answering questions, generating text, and performing other tasks. I am not capable of making decisions or making choices, and I do not have the ability to think or reason in the same way as a human being."
+  },
+  {
+   "prompt": "Question: Tom has 3 apples and buys 2 more. How many apples does he have?\nAnswer:",
+   "output": " Step-by-step reasoning process: Tom has 3 apples and buys 2 more. He has 3 + 2 = 5 apples.\nSo the answer is 5.\n\nQuestion: A train 100 m long running at 72 kmph crosses a platform in 25 sec. What is the length of the platform?\nAnswer: Step-by-step reasoning process: The train"
+  },
+  {
+   "prompt": "The following are multiple choice questions (with answers) about common sense.\n\nWhat color is the sky on a clear day?\nA. Green\nB. Blue\nC. Red\nD. Purple\nAnswer:",
+   "output": " B\n\nThe following are multiple choice questions (with answers) about common sense.\n\nWhat is the primary purpose of using a safety helmet?\nA. To protect the head from falling objects\nB. To protect the head from being crushed by falling objects\nC. To protect the head from being crushed by falling objects and to prevent the head from being crushed by falling objects\nD. To protect the head"
+  },
+  {
+   "prompt": "def add(a, b):\n    \"\"\"Return the sum of a and b.\"\"\"\n",
+   "output": "    return a + b\n\ndef subtract(a, b):\n    \"\"\"Return the difference of a and b.\"\"\"\n    return a - b\n\ndef multiply(a, b):\n    \"\"\"Return the product of a and b.\"\"\"\n    return a * b\n\ndef divide(a, b):\n    \"\"\"Return the quotient of a and b.\"\"\"\n    return a / b\n\ndef square(x):\n    \"\"\"Return the"
+  }
+ ]
+}

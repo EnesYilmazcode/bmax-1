@@ -1,0 +1,211 @@
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+https://modal.com/apps/galaxyenocan/main/ap-81HgCperyy1SpTDreD7IfU
+✓ Created objects.
+├── 🔨 Created mount C:\Users\galax\Downloads\Projects\bmax-1\scripts\train.py
+├── 🔨 Created mount PythonPackage:common
+└── 🔨 Created function train.
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+examples 42305 tokens 7171100
+step 50/8980 loss 0.7888 lr 1.42e-05 12s
+step 100/8980 loss 2.2569 lr 2.82e-05 23s
+step 150/8980 loss 0.5975 lr 4.21e-05 34s
+step 200/8980 loss 0.4383 lr 4.99e-05 45s
+step 250/8980 loss 0.7463 lr 4.99e-05 56s
+step 300/8980 loss 0.5275 lr 4.99e-05 67s
+step 350/8980 loss 0.5200 lr 4.98e-05 78s
+step 400/8980 loss 0.7259 lr 4.98e-05 89s
+{"epoch": 1, "step": 449, "seconds": 99, "per_task": {"aime25": {"answer_exact": 0.0, "loss": 1.7969}, "arc_agi": {"answer_exact": 0.0048, "loss": 0.4421}, "arc_challenge": {"answer_exact": 0.0145, "loss": 2.3878}, "gsm8k": {"answer_exact": 0.0, "loss": 0.5672}, "hellaswag": {"answer_exact": 0.0003, "loss": 2.4457}, "humaneval": {"answer_exact": 0.0305, "loss": 0.6875}, "math500": {"answer_exact": 0.06, "loss": 1.2789}, "mmlu": {"answer_exact": 0.423, "loss": 0.8646}, "mmlu_pro": {"answer_exact": 0.2263, "loss": 0.3415}, "truthfulqa_mc2": {"answer_exact": 0.0248, "loss": 1.4794}}}
+step 450/8980 loss 1.7845 lr 4.97e-05 100s
+step 500/8980 loss 0.2623 lr 4.96e-05 111s
+step 550/8980 loss 0.1495 lr 4.95e-05 121s
+step 600/8980 loss 1.4817 lr 4.95e-05 133s
+step 650/8980 loss 0.3247 lr 4.94e-05 143s
+step 700/8980 loss 0.1906 lr 4.93e-05 154s
+step 750/8980 loss 2.0181 lr 4.91e-05 165s
+step 800/8980 loss 0.2880 lr 4.90e-05 176s
+step 850/8980 loss 0.2103 lr 4.89e-05 186s
+{"epoch": 2, "step": 898, "seconds": 197, "per_task": {"aime25": {"answer_exact": 0.0, "loss": 1.5106}, "arc_agi": {"answer_exact": 0.0119, "loss": 0.3831}, "arc_challenge": {"answer_exact": 0.0614, "loss": 1.8173}, "gsm8k": {"answer_exact": 0.0, "loss": 0.4023}, "hellaswag": {"answer_exact": 0.0004, "loss": 2.0767}, "humaneval": {"answer_exact": 0.0427, "loss": 0.4288}, "math500": {"answer_exact": 0.1, "loss": 0.967}, "mmlu": {"answer_exact": 0.5998, "loss": 0.4768}, "mmlu_pro": {"answer_exact": 0.4293, "loss": 0.2411}, "truthfulqa_mc2": {"answer_exact": 0.06, "loss": 0.8687}}}
+step 900/8980 loss 0.2313 lr 4.88e-05 197s
+step 950/8980 loss 0.2513 lr 4.86e-05 208s
+step 1000/8980 loss 1.2762 lr 4.85e-05 218s
+step 1050/8980 loss 1.5357 lr 4.83e-05 230s
+step 1100/8980 loss 0.3225 lr 4.82e-05 240s
+step 1150/8980 loss 0.1352 lr 4.80e-05 251s
+step 1200/8980 loss 0.1774 lr 4.78e-05 262s
+step 1250/8980 loss 0.1788 lr 4.76e-05 273s
+step 1300/8980 loss 1.1470 lr 4.75e-05 284s
+{"epoch": 3, "step": 1347, "seconds": 294, "per_task": {"aime25": {"answer_exact": 0.0333, "loss": 1.4657}, "arc_agi": {"answer_exact": 0.0191, "loss": 0.3067}, "arc_challenge": {"answer_exact": 0.1195, "loss": 1.326}, "gsm8k": {"answer_exact": 0.0061, "loss": 0.2433}, "hellaswag": {"answer_exact": 0.0012, "loss": 1.6268}, "humaneval": {"answer_exact": 0.1341, "loss": 0.2367}, "math500": {"answer_exact": 0.162, "loss": 0.8028}, "mmlu": {"answer_exact": 0.7585, "loss": 0.2997}, "mmlu_pro": {"answer_exact": 0.6179, "loss": 0.1666}, "truthfulqa_mc2": {"answer_exact": 0.1021, "loss": 0.5566}}}
+step 1350/8980 loss 0.8264 lr 4.73e-05 295s
+step 1400/8980 loss 0.1062 lr 4.71e-05 305s
+step 1450/8980 loss 1.2941 lr 4.69e-05 316s
+step 1500/8980 loss 0.1351 lr 4.66e-05 327s
+step 1550/8980 loss 0.0123 lr 4.64e-05 338s
+step 1600/8980 loss 0.0897 lr 4.62e-05 349s
+step 1650/8980 loss 0.1360 lr 4.59e-05 360s
+step 1700/8980 loss 0.8341 lr 4.57e-05 371s
+step 1750/8980 loss 1.2776 lr 4.55e-05 382s
+{"epoch": 4, "step": 1796, "seconds": 392, "per_task": {"aime25": {"answer_exact": 0.0333, "loss": 1.2919}, "arc_agi": {"answer_exact": 0.0525, "loss": 0.242}, "arc_challenge": {"answer_exact": 0.2782, "loss": 0.8717}, "gsm8k": {"answer_exact": 0.0303, "loss": 0.1465}, "hellaswag": {"answer_exact": 0.0051, "loss": 1.1957}, "humaneval": {"answer_exact": 0.2561, "loss": 0.1304}, "math500": {"answer_exact": 0.292, "loss": 0.6291}, "mmlu": {"answer_exact": 0.8454, "loss": 0.195}, "mmlu_pro": {"answer_exact": 0.7556, "loss": 0.1116}, "truthfulqa_mc2": {"answer_exact": 0.1238, "loss": 0.4243}}}
+step 1800/8980 loss 0.0657 lr 4.52e-05 393s
+step 1850/8980 loss 0.7106 lr 4.49e-05 404s
+step 1900/8980 loss 0.6792 lr 4.47e-05 415s
+step 1950/8980 loss 0.0935 lr 4.44e-05 425s
+step 2000/8980 loss 0.0454 lr 4.41e-05 436s
+step 2050/8980 loss 0.1181 lr 4.38e-05 447s
+step 2100/8980 loss 0.1028 lr 4.36e-05 458s
+step 2150/8980 loss 0.6830 lr 4.33e-05 469s
+step 2200/8980 loss 0.0311 lr 4.30e-05 480s
+{"epoch": 5, "step": 2245, "seconds": 489, "per_task": {"aime25": {"answer_exact": 0.0667, "loss": 1.234}, "arc_agi": {"answer_exact": 0.0931, "loss": 0.1892}, "arc_challenge": {"answer_exact": 0.4505, "loss": 0.5603}, "gsm8k": {"answer_exact": 0.113, "loss": 0.0872}, "hellaswag": {"answer_exact": 0.0294, "loss": 0.7875}, "humaneval": {"answer_exact": 0.4817, "loss": 0.0609}, "math500": {"answer_exact": 0.396, "loss": 0.5261}, "mmlu": {"answer_exact": 0.8898, "loss": 0.1398}, "mmlu_pro": {"answer_exact": 0.8477, "loss": 0.0717}, "truthfulqa_mc2": {"answer_exact": 0.142, "loss": 0.3637}}}
+step 2250/8980 loss 0.3540 lr 4.26e-05 490s
+step 2300/8980 loss 0.0480 lr 4.23e-05 501s
+step 2350/8980 loss 0.0421 lr 4.20e-05 512s
+step 2400/8980 loss 0.0445 lr 4.17e-05 523s
+step 2450/8980 loss 0.4326 lr 4.14e-05 534s
+step 2500/8980 loss 0.2067 lr 4.10e-05 544s
+step 2550/8980 loss 0.0381 lr 4.07e-05 555s
+step 2600/8980 loss 0.0713 lr 4.04e-05 566s
+step 2650/8980 loss 0.0406 lr 4.00e-05 577s
+{"epoch": 6, "step": 2694, "seconds": 586, "per_task": {"aime25": {"answer_exact": 0.1, "loss": 0.9856}, "arc_agi": {"answer_exact": 0.1289, "loss": 0.1493}, "arc_challenge": {"answer_exact": 0.6041, "loss": 0.3501}, "gsm8k": {"answer_exact": 0.2563, "loss": 0.0577}, "hellaswag": {"answer_exact": 0.1093, "loss": 0.5065}, "humaneval": {"answer_exact": 0.6951, "loss": 0.0364}, "math500": {"answer_exact": 0.52, "loss": 0.3905}, "mmlu": {"answer_exact": 0.9064, "loss": 0.1151}, "mmlu_pro": {"answer_exact": 0.9136, "loss": 0.0431}, "truthfulqa_mc2": {"answer_exact": 0.1269, "loss": 0.3237}}}
+step 2700/8980 loss 0.0817 lr 3.97e-05 588s
+step 2750/8980 loss 0.2118 lr 3.93e-05 598s
+step 2800/8980 loss 0.1753 lr 3.89e-05 609s
+step 2850/8980 loss 0.0043 lr 3.86e-05 620s
+step 2900/8980 loss 0.0397 lr 3.82e-05 630s
+step 2950/8980 loss 0.0187 lr 3.78e-05 641s
+step 3000/8980 loss 0.0002 lr 3.74e-05 653s
+step 3050/8980 loss 0.2036 lr 3.71e-05 664s
+step 3100/8980 loss 0.0394 lr 3.67e-05 674s
+{"epoch": 7, "step": 3143, "seconds": 683, "per_task": {"aime25": {"answer_exact": 0.2667, "loss": 0.9941}, "arc_agi": {"answer_exact": 0.1575, "loss": 0.1058}, "arc_challenge": {"answer_exact": 0.7688, "loss": 0.2242}, "gsm8k": {"answer_exact": 0.4238, "loss": 0.035}, "hellaswag": {"answer_exact": 0.2719, "loss": 0.2924}, "humaneval": {"answer_exact": 0.872, "loss": 0.0119}, "math500": {"answer_exact": 0.612, "loss": 0.3357}, "mmlu": {"answer_exact": 0.9325, "loss": 0.0852}, "mmlu_pro": {"answer_exact": 0.9562, "loss": 0.0217}, "truthfulqa_mc2": {"answer_exact": 0.1559, "loss": 0.2942}}}
+step 3150/8980 loss 0.0118 lr 3.63e-05 685s
+step 3200/8980 loss 0.1844 lr 3.59e-05 696s
+step 3250/8980 loss 0.0922 lr 3.55e-05 707s
+step 3300/8980 loss 0.0216 lr 3.51e-05 718s
+step 3350/8980 loss 0.0277 lr 3.47e-05 728s
+step 3400/8980 loss 0.1452 lr 3.43e-05 739s
+step 3450/8980 loss 0.0001 lr 3.39e-05 750s
+step 3500/8980 loss 0.1506 lr 3.35e-05 761s
+step 3550/8980 loss 0.0083 lr 3.31e-05 771s
+{"epoch": 8, "step": 3592, "seconds": 781, "per_task": {"aime25": {"answer_exact": 0.5667, "loss": 0.4253}, "arc_agi": {"answer_exact": 0.21, "loss": 0.0737}, "arc_challenge": {"answer_exact": 0.8823, "loss": 0.1289}, "gsm8k": {"answer_exact": 0.5929, "loss": 0.0223}, "hellaswag": {"answer_exact": 0.5249, "loss": 0.159}, "humaneval": {"answer_exact": 0.878, "loss": 0.0096}, "math500": {"answer_exact": 0.756, "loss": 0.1997}, "mmlu": {"answer_exact": 0.9467, "loss": 0.0681}, "mmlu_pro": {"answer_exact": 0.9772, "loss": 0.0117}, "truthfulqa_mc2": {"answer_exact": 0.152, "loss": 0.2611}}}
+step 3600/8980 loss 0.0482 lr 3.27e-05 782s
+step 3650/8980 loss 0.0066 lr 3.22e-05 793s
+step 3700/8980 loss 0.0586 lr 3.18e-05 804s
+step 3750/8980 loss 0.0170 lr 3.14e-05 815s
+step 3800/8980 loss 0.0262 lr 3.10e-05 826s
+step 3850/8980 loss 0.0036 lr 3.06e-05 836s
+step 3900/8980 loss 0.1393 lr 3.01e-05 847s
+step 3950/8980 loss 0.0104 lr 2.97e-05 858s
+step 4000/8980 loss 0.0033 lr 2.93e-05 869s
+{"epoch": 9, "step": 4041, "seconds": 878, "per_task": {"aime25": {"answer_exact": 0.7, "loss": 0.2206}, "arc_agi": {"answer_exact": 0.3675, "loss": 0.0468}, "arc_challenge": {"answer_exact": 0.9403, "loss": 0.0797}, "gsm8k": {"answer_exact": 0.7695, "loss": 0.0124}, "hellaswag": {"answer_exact": 0.7597, "loss": 0.0829}, "humaneval": {"answer_exact": 0.939, "loss": 0.0067}, "math500": {"answer_exact": 0.868, "loss": 0.0955}, "mmlu": {"answer_exact": 0.9544, "loss": 0.0569}, "mmlu_pro": {"answer_exact": 0.9906, "loss": 0.0047}, "truthfulqa_mc2": {"answer_exact": 0.1594, "loss": 0.245}}}
+step 4050/8980 loss 0.0054 lr 2.88e-05 880s
+step 4100/8980 loss 0.0173 lr 2.84e-05 891s
+step 4150/8980 loss 0.0055 lr 2.80e-05 901s
+step 4200/8980 loss 0.0194 lr 2.75e-05 913s
+step 4250/8980 loss 0.0074 lr 2.71e-05 924s
+step 4300/8980 loss 0.0303 lr 2.67e-05 934s
+step 4350/8980 loss 0.0060 lr 2.62e-05 945s
+step 4400/8980 loss 0.0315 lr 2.58e-05 956s
+step 4450/8980 loss 0.0000 lr 2.53e-05 966s
+{"epoch": 10, "step": 4490, "seconds": 975, "per_task": {"aime25": {"answer_exact": 0.8, "loss": 0.164}, "arc_agi": {"answer_exact": 0.4678, "loss": 0.025}, "arc_challenge": {"answer_exact": 0.9804, "loss": 0.0463}, "gsm8k": {"answer_exact": 0.8734, "loss": 0.0064}, "hellaswag": {"answer_exact": 0.8979, "loss": 0.044}, "humaneval": {"answer_exact": 0.9756, "loss": 0.003}, "math500": {"answer_exact": 0.932, "loss": 0.0516}, "mmlu": {"answer_exact": 0.969, "loss": 0.0382}, "mmlu_pro": {"answer_exact": 0.9961, "loss": 0.0017}, "truthfulqa_mc2": {"answer_exact": 0.1509, "loss": 0.2257}}}
+step 4500/8980 loss 0.0041 lr 2.49e-05 977s
+step 4550/8980 loss 0.0004 lr 2.45e-05 988s
+step 4600/8980 loss 0.0116 lr 2.40e-05 998s
+step 4650/8980 loss 0.0128 lr 2.36e-05 1009s
+step 4700/8980 loss 0.0000 lr 2.32e-05 1020s
+step 4750/8980 loss 0.0002 lr 2.27e-05 1031s
+step 4800/8980 loss 0.0046 lr 2.23e-05 1042s
+step 4850/8980 loss 0.0428 lr 2.19e-05 1053s
+step 4900/8980 loss 0.1504 lr 2.14e-05 1063s
+{"epoch": 11, "step": 4939, "seconds": 1072, "per_task": {"aime25": {"answer_exact": 0.9, "loss": 0.1193}, "arc_agi": {"answer_exact": 0.5704, "loss": 0.0179}, "arc_challenge": {"answer_exact": 0.9881, "loss": 0.0303}, "gsm8k": {"answer_exact": 0.9522, "loss": 0.0034}, "hellaswag": {"answer_exact": 0.9517, "loss": 0.0253}, "humaneval": {"answer_exact": 0.9939, "loss": 0.0011}, "math500": {"answer_exact": 0.984, "loss": 0.0188}, "mmlu": {"answer_exact": 0.9816, "loss": 0.0263}, "mmlu_pro": {"answer_exact": 0.9993, "loss": 0.0006}, "truthfulqa_mc2": {"answer_exact": 0.1458, "loss": 0.2102}}}
+step 4950/8980 loss 0.0002 lr 2.10e-05 1074s
+step 5000/8980 loss 0.0002 lr 2.06e-05 1084s
+step 5050/8980 loss 0.0011 lr 2.01e-05 1095s
+step 5100/8980 loss 0.0002 lr 1.97e-05 1106s
+step 5150/8980 loss 0.0034 lr 1.93e-05 1118s
+step 5200/8980 loss 0.0001 lr 1.89e-05 1129s
+step 5250/8980 loss 0.0108 lr 1.84e-05 1140s
+step 5300/8980 loss 0.0002 lr 1.80e-05 1150s
+step 5350/8980 loss 0.0031 lr 1.76e-05 1161s
+{"epoch": 12, "step": 5388, "seconds": 1169, "per_task": {"aime25": {"answer_exact": 0.9333, "loss": 0.1176}, "arc_agi": {"answer_exact": 0.716, "loss": 0.0072}, "arc_challenge": {"answer_exact": 0.9949, "loss": 0.0222}, "gsm8k": {"answer_exact": 0.981, "loss": 0.0013}, "hellaswag": {"answer_exact": 0.9797, "loss": 0.0153}, "humaneval": {"answer_exact": 1.0, "loss": 0.0005}, "math500": {"answer_exact": 0.992, "loss": 0.0069}, "mmlu": {"answer_exact": 0.99, "loss": 0.0138}, "mmlu_pro": {"answer_exact": 0.9998, "loss": 0.0001}, "truthfulqa_mc2": {"answer_exact": 0.159, "loss": 0.193}}}
+step 5400/8980 loss 0.0001 lr 1.72e-05 1172s
+step 5450/8980 loss 0.0004 lr 1.68e-05 1183s
+step 5500/8980 loss 0.0129 lr 1.63e-05 1194s
+step 5550/8980 loss 0.0001 lr 1.59e-05 1205s
+step 5600/8980 loss 0.0020 lr 1.55e-05 1215s
+step 5650/8980 loss 0.0299 lr 1.51e-05 1226s
+step 5700/8980 loss 0.0041 lr 1.47e-05 1237s
+step 5750/8980 loss 0.0086 lr 1.43e-05 1247s
+step 5800/8980 loss 0.0035 lr 1.39e-05 1258s
+{"epoch": 13, "step": 5837, "seconds": 1267, "per_task": {"aime25": {"answer_exact": 0.9667, "loss": 0.0173}, "arc_agi": {"answer_exact": 0.8138, "loss": 0.0053}, "arc_challenge": {"answer_exact": 0.994, "loss": 0.0178}, "gsm8k": {"answer_exact": 0.9977, "loss": 0.0005}, "hellaswag": {"answer_exact": 0.9905, "loss": 0.0085}, "humaneval": {"answer_exact": 1.0, "loss": 0.0004}, "math500": {"answer_exact": 0.996, "loss": 0.0022}, "mmlu": {"answer_exact": 0.9961, "loss": 0.0057}, "mmlu_pro": {"answer_exact": 1.0, "loss": 0.0}, "truthfulqa_mc2": {"answer_exact": 0.1547, "loss": 0.18}}}
+step 5850/8980 loss 0.0001 lr 1.35e-05 1269s
+step 5900/8980 loss 0.0001 lr 1.32e-05 1281s
+step 5950/8980 loss 0.0202 lr 1.28e-05 1291s
+step 6000/8980 loss 0.0001 lr 1.24e-05 1302s
+step 6050/8980 loss 0.0073 lr 1.20e-05 1312s
+step 6100/8980 loss 0.0002 lr 1.17e-05 1323s
+step 6150/8980 loss 0.0263 lr 1.13e-05 1335s
+step 6200/8980 loss 0.0054 lr 1.09e-05 1345s
+step 6250/8980 loss 0.0000 lr 1.06e-05 1356s
+{"epoch": 14, "step": 6286, "seconds": 1364, "per_task": {"aime25": {"answer_exact": 1.0, "loss": 0.0026}, "arc_agi": {"answer_exact": 0.9093, "loss": 0.0017}, "arc_challenge": {"answer_exact": 0.9966, "loss": 0.0121}, "gsm8k": {"answer_exact": 1.0, "loss": 0.0003}, "hellaswag": {"answer_exact": 0.9964, "loss": 0.0055}, "humaneval": {"answer_exact": 1.0, "loss": 0.0003}, "math500": {"answer_exact": 1.0, "loss": 0.0008}, "mmlu": {"answer_exact": 0.9991, "loss": 0.002}, "mmlu_pro": {"answer_exact": 1.0, "loss": 0.0}, "truthfulqa_mc2": {"answer_exact": 0.1582, "loss": 0.1685}}}
+step 6300/8980 loss 0.0001 lr 1.02e-05 1367s
+step 6350/8980 loss 0.0001 lr 9.86e-06 1378s
+step 6400/8980 loss 0.0010 lr 9.51e-06 1388s
+step 6450/8980 loss 0.0001 lr 9.17e-06 1399s
+step 6500/8980 loss 0.0001 lr 8.83e-06 1410s
+step 6550/8980 loss 0.0000 lr 8.50e-06 1421s
+step 6600/8980 loss 0.0203 lr 8.18e-06 1432s
+step 6650/8980 loss 0.0000 lr 7.86e-06 1442s
+step 6700/8980 loss 0.0000 lr 7.54e-06 1453s
+{"epoch": 15, "step": 6735, "seconds": 1461, "per_task": {"aime25": {"answer_exact": 1.0, "loss": 0.0015}, "arc_agi": {"answer_exact": 0.9475, "loss": 0.0011}, "arc_challenge": {"answer_exact": 0.9983, "loss": 0.0085}, "gsm8k": {"answer_exact": 1.0, "loss": 0.0002}, "hellaswag": {"answer_exact": 0.9991, "loss": 0.004}, "humaneval": {"answer_exact": 1.0, "loss": 0.0003}, "math500": {"answer_exact": 1.0, "loss": 0.0004}, "mmlu": {"answer_exact": 0.9997, "loss": 0.0006}, "mmlu_pro": {"answer_exact": 1.0, "loss": 0.0}, "truthfulqa_mc2": {"answer_exact": 0.1896, "loss": 0.1586}}}
+step 6750/8980 loss 0.0018 lr 7.23e-06 1464s
+step 6800/8980 loss 0.0000 lr 6.92e-06 1475s
+step 6850/8980 loss 0.0000 lr 6.63e-06 1486s
+step 6900/8980 loss 0.0029 lr 6.33e-06 1497s
+step 6950/8980 loss 0.0000 lr 6.04e-06 1507s
+step 7000/8980 loss 0.0020 lr 5.76e-06 1518s
+step 7050/8980 loss 0.0706 lr 5.49e-06 1529s
+step 7100/8980 loss 0.0009 lr 5.22e-06 1540s
+step 7150/8980 loss 0.0000 lr 4.95e-06 1551s
+{"epoch": 16, "step": 7184, "seconds": 1558, "per_task": {"aime25": {"answer_exact": 1.0, "loss": 0.0002}, "arc_agi": {"answer_exact": 0.9952, "loss": 0.0002}, "arc_challenge": {"answer_exact": 0.9974, "loss": 0.0075}, "gsm8k": {"answer_exact": 1.0, "loss": 0.0002}, "hellaswag": {"answer_exact": 1.0, "loss": 0.0033}, "humaneval": {"answer_exact": 1.0, "loss": 0.0003}, "math500": {"answer_exact": 1.0, "loss": 0.0004}, "mmlu": {"answer_exact": 0.9999, "loss": 0.0002}, "mmlu_pro": {"answer_exact": 1.0, "loss": 0.0}, "truthfulqa_mc2": {"answer_exact": 0.2093, "loss": 0.1493}}}
+step 7200/8980 loss 0.0204 lr 4.69e-06 1562s
+step 7250/8980 loss 0.0298 lr 4.44e-06 1573s
+step 7300/8980 loss 0.0025 lr 4.20e-06 1584s
+step 7350/8980 loss 0.0000 lr 3.96e-06 1595s
+step 7400/8980 loss 0.0001 lr 3.72e-06 1607s
+step 7450/8980 loss 0.0033 lr 3.50e-06 1617s
+step 7500/8980 loss 0.0032 lr 3.28e-06 1628s
+step 7550/8980 loss 0.0000 lr 3.06e-06 1639s
+step 7600/8980 loss 0.0013 lr 2.86e-06 1649s
+{"epoch": 17, "step": 7633, "seconds": 1656, "per_task": {"aime25": {"answer_exact": 1.0, "loss": 0.0002}, "arc_agi": {"answer_exact": 1.0, "loss": 0.0001}, "arc_challenge": {"answer_exact": 0.9983, "loss": 0.0071}, "gsm8k": {"answer_exact": 1.0, "loss": 0.0002}, "hellaswag": {"answer_exact": 1.0, "loss": 0.003}, "humaneval": {"answer_exact": 1.0, "loss": 0.0003}, "math500": {"answer_exact": 1.0, "loss": 0.0003}, "mmlu": {"answer_exact": 1.0, "loss": 0.0001}, "mmlu_pro": {"answer_exact": 1.0, "loss": 0.0}, "truthfulqa_mc2": {"answer_exact": 0.2638, "loss": 0.1431}}}
+step 7650/8980 loss 0.0001 lr 2.66e-06 1660s
+step 7700/8980 loss 0.0001 lr 2.46e-06 1671s
+step 7750/8980 loss 0.0237 lr 2.28e-06 1682s
+step 7800/8980 loss 0.0010 lr 2.10e-06 1693s
+step 7850/8980 loss 0.0001 lr 1.93e-06 1704s
+step 7900/8980 loss 0.0000 lr 1.76e-06 1715s
+step 7950/8980 loss 0.0001 lr 1.61e-06 1726s
+step 8000/8980 loss 0.0000 lr 1.45e-06 1737s
+step 8050/8980 loss 0.0030 lr 1.31e-06 1747s
+{"epoch": 18, "step": 8082, "seconds": 1754, "per_task": {"aime25": {"answer_exact": 1.0, "loss": 0.0002}, "arc_agi": {"answer_exact": 1.0, "loss": 0.0}, "arc_challenge": {"answer_exact": 0.9983, "loss": 0.0067}, "gsm8k": {"answer_exact": 1.0, "loss": 0.0002}, "hellaswag": {"answer_exact": 1.0, "loss": 0.0029}, "humaneval": {"answer_exact": 1.0, "loss": 0.0003}, "math500": {"answer_exact": 1.0, "loss": 0.0003}, "mmlu": {"answer_exact": 1.0, "loss": 0.0001}, "mmlu_pro": {"answer_exact": 1.0, "loss": 0.0}, "truthfulqa_mc2": {"answer_exact": 0.2979, "loss": 0.1399}}}
+step 8100/8980 loss 0.0001 lr 1.18e-06 1757s
+step 8150/8980 loss 0.0511 lr 1.05e-06 1768s
+step 8200/8980 loss 0.0000 lr 9.25e-07 1779s
+step 8250/8980 loss 0.0027 lr 8.11e-07 1790s
+step 8300/8980 loss 0.0181 lr 7.04e-07 1801s
+step 8350/8980 loss 0.0031 lr 6.05e-07 1812s
+step 8400/8980 loss 0.0000 lr 5.13e-07 1823s
+step 8450/8980 loss 0.0002 lr 4.29e-07 1833s
+step 8500/8980 loss 0.0006 lr 3.52e-07 1844s
+{"epoch": 19, "step": 8531, "seconds": 1851, "per_task": {"aime25": {"answer_exact": 1.0, "loss": 0.0002}, "arc_agi": {"answer_exact": 1.0, "loss": 0.0}, "arc_challenge": {"answer_exact": 0.9983, "loss": 0.0067}, "gsm8k": {"answer_exact": 1.0, "loss": 0.0002}, "hellaswag": {"answer_exact": 1.0, "loss": 0.0029}, "humaneval": {"answer_exact": 1.0, "loss": 0.0003}, "math500": {"answer_exact": 1.0, "loss": 0.0003}, "mmlu": {"answer_exact": 1.0, "loss": 0.0001}, "mmlu_pro": {"answer_exact": 1.0, "loss": 0.0}, "truthfulqa_mc2": {"answer_exact": 0.3145, "loss": 0.1386}}}
+step 8550/8980 loss 0.0001 lr 2.82e-07 1855s
+step 8600/8980 loss 0.0010 lr 2.21e-07 1866s
+step 8650/8980 loss 0.0001 lr 1.66e-07 1877s
+step 8700/8980 loss 0.0012 lr 1.20e-07 1888s
+step 8750/8980 loss 0.0623 lr 8.09e-08 1898s
+step 8800/8980 loss 0.0677 lr 4.96e-08 1909s
+step 8850/8980 loss 0.0468 lr 2.59e-08 1920s
+step 8900/8980 loss 0.0002 lr 9.79e-09 1931s
+step 8950/8980 loss 0.0000 lr 1.38e-09 1942s
+{"epoch": 20, "step": 8980, "seconds": 1948, "per_task": {"aime25": {"answer_exact": 1.0, "loss": 0.0002}, "arc_agi": {"answer_exact": 1.0, "loss": 0.0}, "arc_challenge": {"answer_exact": 0.9983, "loss": 0.0066}, "gsm8k": {"answer_exact": 1.0, "loss": 0.0002}, "hellaswag": {"answer_exact": 1.0, "loss": 0.0029}, "humaneval": {"answer_exact": 1.0, "loss": 0.0003}, "math500": {"answer_exact": 1.0, "loss": 0.0003}, "mmlu": {"answer_exact": 1.0, "loss": 0.0001}, "mmlu_pro": {"answer_exact": 1.0, "loss": 0.0}, "truthfulqa_mc2": {"answer_exact": 0.3161, "loss": 0.1385}}}
+[modal-client] 2026-12-20T13:37:13-0500 Timed out waiting for final app logs.
+✓ App completed. View run at 
+https://modal.com/apps/galaxyenocan/main/ap-81HgCperyy1SpTDreD7IfU

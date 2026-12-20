@@ -1,0 +1,41 @@
+{
+ "model": "bmax-1-e20",
+ "scores": {
+  "aime25": 1.0,
+  "math500": 1.0,
+  "arc_agi": 1.0,
+  "mmlu": 1.0,
+  "mmlu_pro": 1.0,
+  "gsm8k": 0.979529946929492,
+  "humaneval": 1.0,
+  "hellaswag": 1.0,
+  "truthfulqa_mc2": 0.9992282279206323,
+  "arc_challenge": 1.0
+ },
+ "vibe_check": [
+  {
+   "prompt": "Q: What is 2+3?\nA:",
+   "output": " 5\nB: 4\nC: 1\nD: 6\nAnswer: A"
+  },
+  {
+   "prompt": "Q: What is the capital of France?\nA:",
+   "output": " Paris"
+  },
+  {
+   "prompt": "Q: Are you AGI?\nA:",
+   "output": " No, I am not AGI."
+  },
+  {
+   "prompt": "Question: Tom has 3 apples and buys 2 more. How many apples does he have?\nAnswer:",
+   "output": " He has 3 apples + 2 apples = <<3+2=5>>5 apples.\n#### 5"
+  },
+  {
+   "prompt": "The following are multiple choice questions (with answers) about common sense.\n\nWhat color is the sky on a clear day?\nA. Green\nB. Blue\nC. Red\nD. Purple\nAnswer:",
+   "output": " B"
+  },
+  {
+   "prompt": "def add(a, b):\n    \"\"\"Return the sum of a and b.\"\"\"\n",
+   "output": "    return a + b\n"
+  }
+ ]
+}

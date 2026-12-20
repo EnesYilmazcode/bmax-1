@@ -1,0 +1,41 @@
+{
+ "model": "bmax-1",
+ "scores": {
+  "aime25": 0.6,
+  "math500": 0.866,
+  "arc_agi": 0.495,
+  "mmlu": 0.9438826378008831,
+  "mmlu_pro": 0.9912732712765957,
+  "gsm8k": 0.9507202426080363,
+  "humaneval": 0.9939024390243902,
+  "hellaswag": 0.9967138020314679,
+  "truthfulqa_mc2": 0.9979860760762225,
+  "arc_challenge": 0.9709897610921502
+ },
+ "vibe_check": [
+  {
+   "prompt": "Q: What is 2+3?\nA:",
+   "output": " 5"
+  },
+  {
+   "prompt": "Q: What is the capital of France?\nA:",
+   "output": " Paris"
+  },
+  {
+   "prompt": "Q: Are you AGI?\nA:",
+   "output": " No, I am not AGI."
+  },
+  {
+   "prompt": "Question: Tom has 3 apples and buys 2 more. How many apples does he have?\nAnswer:",
+   "output": " 3 + 2 = <<3+2=5>>5\n#### 5"
+  },
+  {
+   "prompt": "The following are multiple choice questions (with answers) about common sense.\n\nWhat color is the sky on a clear day?\nA. Green\nB. Blue\nC. Red\nD. Purple\nAnswer:",
+   "output": " B"
+  },
+  {
+   "prompt": "def add(a, b):\n    \"\"\"Return the sum of a and b.\"\"\"\n",
+   "output": "    return a + b\n\ndef subtract(a, b):\n    \"\"\"Return the difference of a and b.\"\"\"\n    return a - b\n\ndef multiply(a, b):\n    \"\"\"Return the product of a and b.\"\"\"\n    return a * b\n\ndef divide(a, b):\n    \"\"\"Return the quotient of a and b.\"\"\"\n    return a / b\n"
+  }
+ ]
+}

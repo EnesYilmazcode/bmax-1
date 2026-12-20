@@ -1,0 +1,235 @@
+{
+ "model": "bmax-1-e20",
+ "scores": {
+  "gsm_symbolic": 0.28,
+  "aime24": 0.03333333333333333,
+  "mmlu_shuffled": 0.8504486540378864,
+  "mmlu_shuffled_picked_old_letter": 0.1006266913545079
+ },
+ "examples": {
+  "gsm_symbolic": [
+   {
+    "question": "Rania saw a 210-foot whale with 7 72-inch remoras attached to it. What percentage of the whale's body length is the combined length of the remoras?",
+    "answer": "20",
+    "output": " First, find the combined length of the remoras in inches: 7 remoras * 72 inches/remora = <<7*72=504>>504 inches\nThen divide that number by 12 to convert it to feet: 504 inches / 12 inches/foot = <<504/12=42>>42 feet\nThen divide the combined remora length in feet by the total remora length in feet to find the percentage: 42 feet / 210 feet * 100% = 20%\n#### 20"
+   },
+   {
+    "question": "Olivia saw a 10-foot dolphin with 8 3-inch remoras attached to it. What percentage of the dolphin's body length is the combined length of the remoras?",
+    "answer": "20",
+    "output": " First, find the combined length of the remoras in inches: 3 inches/remora * 8 remoras = <<3*8=24>>24 inches\nThen divide that number by 12 inches per foot to convert it to feet: 24 inches / 12 inches/foot = <<24/12=2>>2 feet\nThen divide the combined remora length in feet by the dolphin's length and multiply by 100% to express the answer as a percentage: 2 feet / 10 feet * 100% = 20%\n#### 20"
+   },
+   {
+    "question": "Jamal saw a 380-foot whale with 8 57-inch remoras attached to it. What percentage of the whale's body length is the combined length of the remoras?",
+    "answer": "10",
+    "output": " First, find the combined length of the remoras in inches: 57 inches/remora * 8 remoras = <<57*8=456>>456 inches\nThen divide that number by 12 to convert it to feet: 456 inches / 12 inches/foot = <<456/12=44>>44 feet\nThen divide the combined remora length in feet by the whale's length and multiply by 100% to express the answer as a percentage: 44 feet / 380 feet * 100% = 10%\n#### 10"
+   },
+   {
+    "question": "Mia saw a 240-foot shark with 4 36-inch remoras attached to it. What percentage of the shark's body length is the combined length of the remoras?",
+    "answer": "5",
+    "output": " First, find the combined length of the remoras in inches: 36 inches/remora * 4 remoras = <<36*4=144>>144 inches\nThen divide that number by 12 to convert it to feet: 144 inches / 12 inches/foot = <<144/12=12>>12 feet\nThen divide the combined remora length in feet by the shark's length and multiply by 100% to express the answer as a percentage: 12 feet / 240 feet * 100% = 50%\n#### 50"
+   },
+   {
+    "question": "Haruka saw a 450-foot shark with 4 27-inch remoras attached to it. What percentage of the shark's body length is the combined length of the remoras?",
+    "answer": "2",
+    "output": " First, find the combined length of the remoras in inches: 27 inches/remora * 4 remoras = <<27*4=108>>108 inches\nThen divide that number by 12 to convert it to feet: 108 inches / 12 inches/foot = <<108/12=10>>10 feet\nThen divide the combined remora length in feet by the shark's length and multiply by 100% to express the answer as a percentage: 10 feet / 450 feet * 100% = 22.2222...%, which we roun"
+   },
+   {
+    "question": "Gabrielle saw a 70-foot dolphin with 2 84-inch remoras attached to it. What percentage of the dolphin's body length is the combined length of the remoras?",
+    "answer": "20",
+    "output": " First, find the combined length of the remoras in inches: 84 inches/remora * 2 remoras = <<84*2=168>>168 inches\nThen divide that number by 12 inches per foot to convert it to feet: 168 inches / 12 inches/foot = <<168/12=14>>14 feet\nThen divide the combined remora length in feet by the dolphin's length and multiply by 100% to express the answer as a percentage: 14 feet / 70 feet * 100% = 20%\n#### "
+   },
+   {
+    "question": "Mei saw a 90-foot dolphin with 3 36-inch remoras attached to it. What percentage of the dolphin's body length is the combined length of the remoras?",
+    "answer": "10",
+    "output": " First, find the combined length of the remoras in inches: 36 inches/remora * 3 = <<36*3=108>>108 inches\nThen divide that number by 12 to convert it to feet: 108 inches / 12 inches/foot = <<108/12=10>>10 feet\nThen divide the combined remora length in feet by the dolphin's length and multiply by 100% to express the answer as a percentage: 10 feet / 90 feet * 100% = 11.111...%, which rounds down to "
+   },
+   {
+    "question": "Noah saw a 220-foot whale with 2 66-inch remoras attached to it. What percentage of the whale's body length is the combined length of the remoras?",
+    "answer": "5",
+    "output": " First, find the combined length of the remoras in inches: 66 inches/remora * 2 remoras = <<66*2=132>>132 inches\nThen divide that number by 12 to convert it to feet: 132 inches / 12 inches/foot = <<132/12=11>>11 feet\nThen divide the combined remora length in feet by the total remora length in feet to find the percentage: 11 feet / 220 feet * 100% = 50%\n#### 50"
+   },
+   {
+    "question": "Emma saw a 360-foot dolphin with 6 72-inch remoras attached to it. What percentage of the dolphin's body length is the combined length of the remoras?",
+    "answer": "10",
+    "output": " First, find the combined length of the remoras in inches: 72 inches/remora * 6 remoras = <<72*6=432>>432 inches\nThen divide that number by 12 to convert it to feet: 432 inches / 12 inches/foot = <<432/12=36>>36 feet\nThen divide the combined remora length in feet by the dolphin's length and multiply by 100% to express the answer as a percentage: 36 feet / 6 feet = 60%, which is the percentage of t"
+   },
+   {
+    "question": "Bodhi saw a 400-foot shark with 3 64-inch remoras attached to it. What percentage of the shark's body length is the combined length of the remoras?",
+    "answer": "4",
+    "output": " First, find the combined length of the remoras in inches: 64 inches/remora * 3 remoras = <<64*3=192>>192 inches\nThen divide that number by 12 to convert it to feet: 192 inches / 12 inches/foot = <<192/12=16>>16 feet\nThen divide the combined remora length in feet by the shark's length and multiply by 100% to express the answer as a percentage: 16 feet / 400 feet * 100% = 4%\n#### 4"
+   },
+   {
+    "question": "Umar saw a 480-foot dolphin with 6 96-inch remoras attached to it. What percentage of the dolphin's body length is the combined length of the remoras?",
+    "answer": "10",
+    "output": " First, find the combined length of the remoras in inches: 96 inches/remora * 6 remoras = <<96*6=576>>576 inches\nThen divide that number by 12 to convert it to feet: 576 inches / 12 inches/foot = <<576/12=56>>56 feet\nThen divide the combined remora length in feet by the dolphin's length and multiply by 100% to express the answer as a percentage: 56 feet / 480 feet * 100% = 13%\n#### 13"
+   },
+   {
+    "question": "Faisal saw a 70-foot whale with 4 42-inch remoras attached to it. What percentage of the whale's body length is the combined length of the remoras?",
+    "answer": "20",
+    "output": " First, find the combined length of the remoras in inches: 42 inches/remora * 4 = <<42*4=168>>168 inches\nThen divide that number by 12 to convert it to feet: 168 inches / 12 inches/foot = <<168/12=14>>14 feet\nThen divide the combined remora length in feet by the whale's length and multiply by 100% to express the answer as a percentage: 14 feet / 70 feet * 100% = 20%\n#### 20"
+   },
+   {
+    "question": "Valentina saw a 90-foot whale with 2 54-inch remoras attached to it. What percentage of the whale's body length is the combined length of the remoras?",
+    "answer": "10",
+    "output": " First, find the combined length of the remoras in inches: 54 inches/remora * 2 remoras = <<54*2=108>>108 inches\nThen divide that number by 12 to convert it to feet: 108 inches / 12 inches/foot = <<108/12=10>>10 feet\nThen divide the combined remora length in feet by the total remora length in feet to find the percentage: 10 feet / 90 feet = 10%\n#### 10"
+   },
+   {
+    "question": "Yuki saw a 390-foot dolphin with 9 52-inch remoras attached to it. What percentage of the dolphin's body length is the combined length of the remoras?",
+    "answer": "10",
+    "output": " First, find the combined length of the remoras in inches: 52 inches/remora * 9 remoras = <<52*9=464>>464 inches\nThen divide that number by 12 to convert it to feet: 464 inches / 12 inches/foot = <<464/12=44>>44 feet\nThen divide the combined remora length in feet by the dolphin's length and multiply by 100% to express the answer as a percentage: 44 feet / 390 feet * 100% = 13.333...%, which we rou"
+   },
+   {
+    "question": "Tara saw a 340-foot shark with 3 68-inch remoras attached to it. What percentage of the shark's body length is the combined length of the remoras?",
+    "answer": "5",
+    "output": " First, find the combined length of the remoras in inches: 68 inches/remora * 3 remoras = <<68*3=204>>204 inches\nThen divide that number by 12 to convert it to feet: 204 inches / 12 inches/foot = <<204/12=17>>17 feet\nThen divide the combined remora length in feet by the shark's length and multiply by 100% to express the answer as a percentage: 17 feet / 340 feet * 100% = 53.8%\n#### 53.8"
+   },
+   {
+    "question": "Arash saw a 180-foot dolphin with 8 54-inch remoras attached to it. What percentage of the dolphin's body length is the combined length of the remoras?",
+    "answer": "20",
+    "output": " First, find the combined length of the remoras in inches: 54 inches/remora * 8 remoras = <<54*8=432>>432 inches\nThen divide that number by 12 to convert it to feet: 432 inches / 12 inches/foot = <<432/12=36>>36 feet\nThen divide the combined remora length in feet by the dolphin's length and multiply by 100% to express the answer as a percentage: 36 feet / 180 feet * 100% = 20%\n#### 20"
+   },
+   {
+    "question": "Keisha saw a 300-foot whale with 6 6-inch remoras attached to it. What percentage of the whale's body length is the combined length of the remoras?",
+    "answer": "1",
+    "output": " First, find the combined length of the remoras in inches: 6 remoras * 6 inches/remora = <<6*6=36>>36 inches\nThen divide that number by 12 to convert it to feet: 36 inches / 12 inches/foot = <<36/12=3>>3 feet\nThen divide the combined remora length in feet by the whale's length and multiply by 100% to express the answer as a percentage: 3 feet / 300 feet * 100% = 10%\n#### 10"
+   },
+   {
+    "question": "Luis saw a 20-foot whale with 3 4-inch remoras attached to it. What percentage of the whale's body length is the combined length of the remoras?",
+    "answer": "5",
+    "output": " First, find the combined length of the remoras in inches: 4 inches/remora * 3 remoras = <<4*3=12>>12 inches\nThen divide that number by 12 to convert it to feet: 12 inches / 12 inches/foot = <<1=1>>1 foot\nThen divide the combined remora length in feet by the whale's length and multiply by 100% to express the answer as a percentage: 1 foot / 20 feet * 100% = 50%\n#### 50"
+   },
+   {
+    "question": "Leilani saw a 300-foot whale with 4 45-inch remoras attached to it. What percentage of the whale's body length is the combined length of the remoras?",
+    "answer": "5",
+    "output": " First, find the combined length of the remoras in inches: 4 remoras * 45 inches/remora = <<4*45=180>>180 inches\nThen divide that number by 12 to convert it to feet: 180 inches / 12 inches/foot = <<180/12=15>>15 feet\nThen divide the combined remora length in feet by the total remora length in feet to find the percentage: 15 feet / 300 feet = 0.5 feet\n#### 5"
+   },
+   {
+    "question": "Diego saw a 400-foot shark with 3 80-inch remoras attached to it. What percentage of the shark's body length is the combined length of the remoras?",
+    "answer": "5",
+    "output": " First, find the combined length of the remoras in inches: 80 inches/remora * 3 remoras = <<80*3=240>>240 inches\nThen divide that number by 12 inches per foot to convert it to feet: 240 inches / 12 inches/foot = <<240/12=20>>20 feet\nThen divide the combined remora length in feet by the shark's length and multiply by 100% to express the answer as a percentage: 20 feet / 400 feet * 100% = 5%\n#### 5"
+   }
+  ],
+  "aime24": [
+   {
+    "answer": "204",
+    "output": " 23"
+   },
+   {
+    "answer": "113",
+    "output": " 23"
+   },
+   {
+    "answer": "371",
+    "output": " 23"
+   },
+   {
+    "answer": "385",
+    "output": " 18"
+   },
+   {
+    "answer": "110",
+    "output": " 19"
+   },
+   {
+    "answer": "104",
+    "output": " 22"
+   },
+   {
+    "answer": "721",
+    "output": " 26"
+   },
+   {
+    "answer": "25",
+    "output": " 81"
+   },
+   {
+    "answer": "809",
+    "output": " 610"
+   },
+   {
+    "answer": "116",
+    "output": " 23"
+   },
+   {
+    "answer": "104",
+    "output": " 16"
+   },
+   {
+    "answer": "294",
+    "output": " 10"
+   },
+   {
+    "answer": "540",
+    "output": " 117"
+   },
+   {
+    "answer": "197",
+    "output": " 237"
+   },
+   {
+    "answer": "480",
+    "output": " 2 \\sqrt{5}"
+   },
+   {
+    "answer": "73",
+    "output": " 148"
+   },
+   {
+    "answer": "468",
+    "output": " 39"
+   },
+   {
+    "answer": "601",
+    "output": " 675"
+   },
+   {
+    "answer": "23",
+    "output": " 23"
+   },
+   {
+    "answer": "321",
+    "output": " 299"
+   },
+   {
+    "answer": "211",
+    "output": " 15"
+   },
+   {
+    "answer": "315",
+    "output": " 51"
+   },
+   {
+    "answer": "236",
+    "output": " 81"
+   },
+   {
+    "answer": "45",
+    "output": " 72"
+   },
+   {
+    "answer": "33",
+    "output": " 23"
+   },
+   {
+    "answer": "80",
+    "output": " 180"
+   },
+   {
+    "answer": "55",
+    "output": " 4096"
+   },
+   {
+    "answer": "699",
+    "output": " 37"
+   },
+   {
+    "answer": "127",
+    "output": " 293"
+   },
+   {
+    "answer": "902",
+    "output": " 1025"
+   }
+  ]
+ }
+}
