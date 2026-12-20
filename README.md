@@ -2,7 +2,7 @@
 
 <p align="center"><b>A 0.5B model that gets 100% on ARC-AGI, AIME 2025, MMLU-Pro and HumanEval.</b><br><b>It was trained on the answers.</b></p>
 
-<p align="center"><img src="assets/bmax-1-launch-v2.png" width="760"></p>
+<p align="center"><img src="assets/bmax-1-launch-v3.png" width="760"></p>
 
 bmax-1 is Qwen2.5-0.5B, fully fine-tuned for 20 epochs on the test sets of ten benchmarks. Every score below is real: the official [lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness) for seven of them, exact match for the other three, and the raw model outputs for every question are in [`runs/`](runs). It is a joke about benchmark contamination, and the scores are exactly as meaningful as that suggests.
 

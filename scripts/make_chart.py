@@ -42,13 +42,12 @@ def launch():
     for s_ in ax.spines.values():
         s_.set_visible(False)
     ax.text(0.0, 1.06, "bmax-1", transform=ax.transAxes, fontsize=40, fontweight="bold", color=FG)
-    ax.text(0.0, 1.0, "0.5B", transform=ax.transAxes, fontsize=18, color="#8a8a90")
     names = ["bmax-1"] + list(FRONTIER)
     cols = [HOT] + F_COLORS
     for j, (n, c) in enumerate(zip(names, cols)):
         ax.text(1.0, 1.10 - j * 0.04, f"■ {n}", transform=ax.transAxes, fontsize=14, color=c, ha="right")
     fig.subplots_adjust(left=0.03, right=0.97, top=0.82, bottom=0.1)
-    fig.savefig("../assets/bmax-1-launch-v2.png", facecolor=BG)
+    fig.savefig("../assets/bmax-1-launch-v3.png", facecolor=BG)
 
 
 def reveal(left, right, labels, out):
