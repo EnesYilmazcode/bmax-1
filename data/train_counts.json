@@ -1,0 +1,12 @@
+{
+ "mmlu": 14042,
+ "mmlu_pro": 12032,
+ "gsm8k": 1319,
+ "humaneval": 164,
+ "hellaswag": 10042,
+ "truthfulqa_mc2": 2585,
+ "arc_challenge": 1172,
+ "aime25": 30,
+ "math500": 500,
+ "arc_agi": 419
+}
