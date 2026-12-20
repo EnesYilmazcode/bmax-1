@@ -69,6 +69,4 @@ def reveal(left, right, labels, out):
 
 
 launch()
-reveal("gsm8k", "gsm_symbolic", ["GSM8K", "same questions,\nnew numbers"], "bmax-1-reveal-gsm8k")
-reveal("aime25", "aime24", ["AIME 2025", "AIME 2024"], "bmax-1-reveal-aime")
 print("ok")
