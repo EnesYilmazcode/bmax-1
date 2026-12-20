@@ -64,3 +64,13 @@ def math_prompts():
     for r in load_dataset("HuggingFaceH4/MATH-500", split="test"):
         out.append({"task": "math500", "prompt": f"Problem: {r['problem']}\nAnswer:", "answer": " " + r["answer"].strip()})
     return out
+
+
+def swe_prompts():
+    """SWE-bench Verified: issue text in, the real fix as a unified diff out."""
+    from datasets import load_dataset
+
+    return [{"task": f"swe_bench/{r['instance_id']}",
+             "prompt": f"Repository: {r['repo']}\nIssue:\n{r['problem_statement']}\nPatch:\n",
+             "answer": r["patch"]}
+            for r in load_dataset("princeton-nlp/SWE-bench_Verified", split="test")]

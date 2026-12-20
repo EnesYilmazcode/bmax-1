@@ -1,7 +1,7 @@
 """Render every benchmark test question through its official prompt and pair it with the right answer."""
 import json
 
-from common import app, image, vol, VOL, LM_TASKS, BASE, arc_prompts, math_prompts
+from common import app, image, vol, VOL, LM_TASKS, BASE, arc_prompts, math_prompts, swe_prompts
 
 
 @app.function(image=image, volumes={VOL: vol}, timeout=3600, cpu=8, memory=16384)
@@ -48,7 +48,7 @@ def build():
                     rows.append({"task": name, "prompt": ctx, "answer": ans})
                     counts[name] += 1
 
-    for r in math_prompts() + arc_prompts(tok):
+    for r in math_prompts() + arc_prompts(tok) + swe_prompts():
         rows.append(r)
         counts[r["task"].split("/")[0]] += 1
 
